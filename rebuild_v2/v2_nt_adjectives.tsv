@@ -1,0 +1,26 @@
+lexeme	count	action	ntype	EN	TC	note
+Ἰουδαῖος	194	include	person	Jews	猶太人	R RCUV 猶太人 (Mt 2:2 是猶太人之王; Mt 27:11); BSB Jews/Jewish; 22-file: Jew gentilic
+Ῥωμαῖος	12	include	person	Romans	羅馬人	RCUV 羅馬人 (Jn 11:48; Acts 16:21 传布我們羅馬人…); 22 provisional Romaios ignored per BSB-first
+Ναζαρηνός	6	include	person	Nazarene	拿撒勒人	RCUV 拿撒勒人 (Mk 1:24; 14:67); absent from 22
+Αἰγύπτιος	5	include	person	Egyptian	埃及人	RCUV 埃及人 (Acts 7:22,24); absent from 22
+Ἐφέσιος	5	include	person	Ephesians	以弗所人	RCUV 以弗所人 (Acts 19:28..21:29); absent from 22
+Στωϊκός	1	include	person	Stoic	斯多亞	RCUV 斯多亞 (Acts 17:18); parallel to v1 Ἐπικούρειوس person 伊壁鳩魯
+Ἰταλικός	1	include	person	Italian	義大利	RCUV 義大利營 (Acts 10:1 Italian cohort); 22 provisional Italikos ignored
+Ἀθηναῖος	2	include	person	Athenians	雅典人	RCUV 雅典人 (Acts 17:21,22); absent from 22
+Σιδώνιος	2	include	person	Sidonian	西頓	RCUV 西頓 (Lk 4:26; Acts 12:20); 22 provisional
+Χανααναῖος	1	include	person	Canaanite	迦南	RCUV 迦南婦人 (Mt 15:22); 22 provisional
+Βεροιαῖος	1	include	person	Berean	庇哩亞	RCUV 庇哩亞人 (Acts 20:4); absent from 22
+Ἰτουραΐα	1	include	place	Ituraea	以土利亞	RCUV 以土利亞 (Lk 3:1); 22 place provisional
+Τραχωνῖτις	1	include	place	Trachonitis	特拉可尼	RCUV 特拉可尼 (Lk 3:1); 22 matches
+προβατικός	1	include	place	Sheep Gate	羊門	RCUV 羊門 (Jn 5:2 pool area)
+Ἀδραμυττηνός	1	include	place	Adramyttium	亞大米田	RCUV 亞大米田的船 (Acts 27:2); 22 provisional
+Ἀλεξανδρῖνος	2	include	place	Alexandrian	亞歷山大	RCUV 亞歷山大的船 (Acts 27:6; 28:11)
+Γαλατικός	2	include	place	Galatian	加拉太	RCUV 加拉太一帶 (Acts 16:6; 18:23)
+ἐθνικός	4	exclude				generic category 外邦人/pagans, not a proper name (BSB pagans)
+Ἑβραΐς	3	exclude				language name 希伯來話 (Hebrew tongue) — NameType person|place cannot host; out of scope
+Ἑλληνικός	1	exclude				language name 希臘話 (Rev 9:11)
+Ἰουδαϊκός	1	exclude				common qualifier 猶太人無稽的傳說 (Titus 1:14)
+Λευϊτικός	1	exclude				qualifier 利未人的祭司職任 (Heb 7:11)
+θεοστυγής	1	exclude				qualifier 怨恨神的 (Rom 1:30)
+φιλόθεος	1	exclude				qualifier 不愛神 (2 Tim 3:4)
+θεόπνευστος	1	exclude				qualifier 神所默示 (2 Tim 3:16)

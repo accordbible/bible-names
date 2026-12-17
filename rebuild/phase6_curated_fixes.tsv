@@ -1,0 +1,20 @@
+lexeme	book	chapter	verse	action	EN	TC	note
+אֵפֹד	4	34	23	fix_tc		以弗	Num 34:23 Hanniel son of Ephod = PERSON; RCUV 以弗的兒子漢尼業
+אֵפֹד				exclude			ephod = priestly garment 以弗得 common noun in all other verses (RCUV verified 38/39); NOT a name
+כְּרוּב				exclude_with_en	cherubim		EN 'cherubim' = common noun, not a name; person-Cherub rows (EN 'Cherub') kept
+עִבְרִי				fix_tc		希伯來人	BSB 'Hebrew'; RCUV 希伯來(人) — replaces wrong master TC 伊比利
+אֲרֹודִי	4	26	17	fix_tc		亞律	RCUV Num 26:17 亞律
+חַגִּי	4	26	15	fix_tc		哈基	RCUV Num 26:15 哈基 (distinct from prophet 哈該)
+מַחְלִי	4	26	58	fix_tc		瑪利	RCUV Num 26:58 瑪利族
+שֶׁלַח	16	3	15	fix_tc		西羅亞	RCUV Neh 3:15 西羅亞 (Siloam channel)
+מַחֲלַת	19	53	1	fix_tc		麻哈拉	RCUV Ps 53:1 title 麻哈拉
+מַחֲלַת	19	88	1	fix_tc		麻哈拉	RCUV Ps 88:1 title 麻哈拉
+הַגְרִי	13	5	10	fix_tc		夏甲人	RCUV 1Chr 5:10 夏甲人
+הַגְרִי	13	5	19	fix_tc		夏甲人	RCUV 1Chr 5:19
+הַגְרִי	13	5	20	fix_tc		夏甲人	RCUV 1Chr 5:20
+הַגְרִי	13	27	31	fix_tc		夏甲人	BHS split: RCUV 27:30 管理羊群的是夏甲人雅悉
+הַגְרִי	19	83	6	fix_tc		夏甲人	psalm-title shift zone: RCUV 83:6 摩押和夏甲人
+פַּלְטִי	10	23	26	fix_tc		帕勒提人	RCUV 2Sam 23:26 帕勒提人
+אֵלָה	9	21	9	fix_tc		以拉谷	RCUV 1Sam 21:9 在以拉谷
+אֵפֹד	9	21	9	exclude			RCUV 以弗得後邊 — temple garment (superseded by lexeme-wide exclude)
+גִּבְעָה	9	10	5	escalate			BSB Gibeah; RCUV renders 神的山 descriptively (Gibeah of God) — user to pick

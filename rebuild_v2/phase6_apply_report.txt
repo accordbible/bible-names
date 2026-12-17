@@ -1,0 +1,2 @@
+appliedTC rows: 297
+excluded: 201

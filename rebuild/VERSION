@@ -1,0 +1,4 @@
+version-1
+This directory is the FROZEN canonical version of the name-master rebuild (NT adjectives excluded per plan Q2).
+Do not modify; further work happens in rebuild_v2/.
+See ../README.md for which files to use in production.

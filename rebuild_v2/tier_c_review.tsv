@@ -1,0 +1,6 @@
+lexeme	count	books	sample_EN	sample_TC	sample_evidence
+פַּרְעֹה	4	13,2	Pharaoh	法老	curated;token:Pharaoh;row-rcuv2011t;exlb-id
+אָדָם	2	1	Adam	亞當	curated;default-22;lexeme-tc-seed;kind22
+תָּרְמָה	1	7	Torma		code;default-22;none;kind22
+גִּבְעָה	1	9	Gibeah	基比亞	curated;default-22;lexeme-tc-seed;kind22;phase6-escalate
+פִּלְחָא	1	16	Hananiah		code;default-22;none;kind22

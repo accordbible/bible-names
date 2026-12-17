@@ -1,0 +1,4 @@
+version-2
+Baseline = copy of version-1 (rebuild/) as of 2026-12-17 (38,299 rows, all phase7 assertions passing).
+Purpose: extend the map with a curated subset of NT name-bearing adjectives (plan Q2 deferred follow-up).
+Rules: existing 38,299 rows must remain byte-identical (assert); only added rows differ.

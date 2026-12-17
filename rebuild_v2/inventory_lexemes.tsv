@@ -1,0 +1,3085 @@
+lexeme	testament	word_count	verse_count	attached_exlb_ids	kind22	english22	src	notes
+Αἰγύπτιος	NT	5	5				code	
+Αἰθίοψ	NT	2	1	BL312	gentilic	Aithiops	code+22	
+Αἰνέας	NT	2	2	BP106	person	Aeneas	code+22	
+Αἰνών	NT	1	1	BL33	place	Aenon	code+22	
+Αἴγυπτος	NT	25	23	BL362	place	Egypt	code+22	
+Αὔγουστος	NT	1	1	BP366	person	Augustus	code+22	
+Βάαλ	NT	1	1	BP573	title	Baal	code+22	
+Βέροια	NT	2	2	BL177	place	Berea	code+22	
+Βαβυλών	NT	12	11	BL151	place	Babylon	code+22	
+Βαλάκ	NT	1	1	BP387	person	Balak	code+22	
+Βαλαάμ	NT	3	3	BP593;BP682	person	Balaam	code+22	
+Βαράκ	NT	1	1	BP401	person	Barak	code+22	
+Βαραββᾶς	NT	11	10	BP399	person	Barabbas	code+22	
+Βαραχίας	NT	1	1		person	Berechiah	code+22	
+Βαρθολομαῖος	NT	4	4	BP405	person	Bartholomaios	code+22	
+Βαριησοῦς	NT	1	1		person	Bariesous	code+22	
+Βαριωνᾶς	NT	1	1		person	Barionas	code+22	
+Βαρνάβας	NT	28	27	BL1045	person	Barnabas	code+22	
+Βαρσαβᾶς	NT	2	2		person	Barsabbas	code+22	
+Βαρτιμαῖος	NT	1	1	BP406	person	Bartimaeus	code+22	
+Βεελζεβούλ	NT	7	7		title	Beelzebul	code+22	
+Βελίαλ	NT	1	1		title	Belial	code+22	
+Βενιαμίν	NT	4	4	BP463	person	Beniamin	code+22	
+Βερνίκη	NT	3	3	BP482	person	Bernice	code+22	
+Βεροιαῖος	NT	1	1				code	
+Βηθανία	NT	12	12	BL186	place	Bethany	code+22	
+Βηθεσδά	NT	1	1		place	Bethesda	code+22	
+Βηθλεέμ	NT	8	8	BL218	place	Bethlehem	code+22	
+Βηθσαϊδά	NT	7	7	BL231	place	Bethsaida	code+22	
+Βηθφαγή	NT	3	3	BL229	place	Bethphage	code+22	
+Βιθυνία	NT	2	2	BL250	place	Bithynia	code+22	
+Βλάστος	NT	1	1	BL1184;BP518	person	Blastos	code+22	
+Βοανεργές	NT	1	1		person	Boanerges	code+22	
+Βοσόρ, Βεώρ	NT	1	1	BP466	person	Beor	code+22	
+Βοόζ	NT	3	2	BP519	person	Boaz	code+22	
+Γάδ	NT	1	1	BP1262	person	Gad	code+22	
+Γάζα	NT	1	1	BL446	place	Gaza	code+22	
+Γάϊος	NT	5	5	BP1272	person	Gaius	code+22	
+Γαβριήλ	NT	2	2	BP1261	title	Gabriel	code+22	
+Γαδαρηνός	NT	1	1		gentilic	Gadarenos	code+22	
+Γαλάτης	NT	1	1	BL431	gentilic	Galatians	code+22	
+Γαλατία	NT	4	4	BL431	place	Galatia	code+22	
+Γαλατικός	NT	2	2		gentilic	Galatikos	code+22	
+Γαλιλαία	NT	61	60	BL433	place	Galilee	code+22	
+Γαλιλαῖος	NT	11	10		gentilic	Galilaios	code+22	
+Γαλλίων	NT	3	3	BP1275	person	Gallio	code+22	
+Γαμαλιήλ	NT	2	2	BP1277	person	Gamaliel	code+22	
+Γεδεών	NT	1	1	BP1314	person	Gideon	code+22	
+Γεθσημανῆ	NT	2	2	BL462	place	Gethsemane	code+22	
+Γεννησαρέτ	NT	3	3	BL458	place	Gennesaret	code+22	
+Γεργεσηνός, Γερασηνός	NT	3	3		gentilic	Gergesenos	code+22	
+Γολγοθᾶ	NT	3	3	BL487	place	Golgotha	code+22	
+Γόμορρα	NT	4	4	BL489	place	Gomorra	code+22	
+Γώγ	NT	1	1	BP1326	place	Gog	code+22	
+Δάμαρις	NT	1	1	BP972	person	Damaris	code+22	
+Δέρβη	NT	3	3	BL330	place	Derbe	code+22	
+Δίδυμος	NT	3	3		person	Didumos	code+22	
+Δαλμανουθά	NT	1	1	BL320	place	Dalmanutha	code+22	
+Δαλματία	NT	1	1	BL321	place	Dalmatia	code+22	
+Δαμασκός	NT	15	15	BL322	place	Damascus	code+22	
+Δανιήλ	NT	1	1	BP975	person	Daniel	code+22	
+Δαυείδ, Δαυίδ, Δαβίδ	NT	59	54	BP7200;BP994	person	David	code+22	
+Δεκάπολις	NT	3	3	BL328	place	Decapolis	code+22	
+Δημήτριος	NT	3	3	BP1007	person	Demetrius	code+22	
+Δημᾶς	NT	3	3	BP1006	person	Demas	code+22	
+Διονύσιος	NT	1	1	BP1013	person	Dionysius	code+22	
+Διοτρεφής	NT	1	1	BP1014	person	Diotrephes	code+22	
+Διόσκουροι	NT	1	1		title	Dioskouroi	code+22	
+Δορκάς	NT	2	2	BP2781	person	Dorcas	code+22	
+Δρούσιλλα	NT	1	1	BP1024	person	Drusilla	code+22	
+Εὐνίκη	NT	1	1	BP1228	person	Eunice	code+22	
+Εὐοδία	NT	1	1	BP1229	person	Euodia	code+22	
+Εὐροκλύδων	NT	1	1		title	Northeaster	code+22	
+Εὐφράτης	NT	2	2	BL421	place	Euphrates	code+22	
+Εὔβουλος	NT	1	1	BP1227	person	Eubulus	code+22	
+Εὔτυχος	NT	1	1	BP1230	person	Eutychus	code+22	
+Εὖα	NT	2	2	BP1231	person	Eve	code+22	
+Ζαβουλών	NT	3	3	BP3002	place	Zaboulon	code+22	
+Ζακχαῖος	NT	3	3	BP2961	person	Zacchaeus	code+22	
+Ζαρά	NT	1	1	BP3043	person	Zerah	code+22	
+Ζαχαρίας	NT	11	11	BP3025	person	Zechariah	code+22	
+Ζεβεδαῖος	NT	12	11	BP2998	person	Zebedee	code+22	
+Ζεύς, Δίς	NT	2	2		title	Zeus	code+22	
+Ζηνᾶς	NT	1	1	BP3038	person	Zenas	code+22	
+Ζοροβάβελ	NT	3	3	BP3106	person	Zerubbabel	code+22	
+Θάμαρ	NT	1	1	BP2792	person	Tamar	code+22	
+Θάρα	NT	1	1	BP2841	person	Terah	code+22	
+Θαδδαῖος	NT	2	2	BP1815	person	Thaddaeus	code+22	
+Θεσσαλονίκη	NT	5	5	BL1158	place	Thessalonike	code+22	
+Θεσσαλονικεύς	NT	4	4	BL1158	gentilic	Thessalonikeus	code+22	
+Θευδᾶς	NT	1	1	BP2850	person	Theudas	code+22	
+Θεόφιλος	NT	2	2	BP2849	person	Theophilus	code+22	
+Θυάτειρα	NT	4	4	BL1160	place	Thuateira	code+22	
+Θωμᾶς	NT	11	11	BP2851	person	Thomas	code+22	
+Κάρπος	NT	1	1		person	Carpus	code+22	
+Κάϊν	NT	3	3	BP533	person	Cain	code+22	
+Κίς	NT	1	1	BP1784	person	Kish	code+22	
+Καισάρεια	NT	17	17	BL266	place	Caesarea	code+22	
+Κανανίτης, Καναναῖος	NT	2	2		title	Zealot	code+22	
+Κανδάκη	NT	1	1	BP916	title	Candace	code+22	
+Κανᾶ	NT	4	4	BL271	place	Kana	code+22	
+Καπερναούμ	NT	16	16	BL274	place	Capernaum	code+22	
+Καππαδοκία	NT	2	2	BL276	place	Cappadocia	code+22	
+Καϊάφας	NT	9	9	BP532	person	Caiaphas	code+22	
+Καϊνάν, Καϊνάμ	NT	2	2	BP534;BP535	person	Cainan	code+22	
+Καῖσαρ	NT	29	23		title	Caesar	code+22	
+Κεγχρεαί	NT	2	2	BL281	place	Cenchrea	code+22	
+Κηφᾶς	NT	9	9		person	Cephas	code+22	
+Κιλικία, Κιλικία	NT	8	8	BL300;BP1277	place	Kilikia	code+22	
+Κλήμης	NT	1	1		person	Klemes	code+22	
+Κλαυδία	NT	1	1	BP946	person	Claudia	code+22	
+Κλαύδη, Καῦδα	NT	1	1	BL280	place	Cauda	code+22	
+Κλαύδιος	NT	3	3	BP947;BP948	person	Claudius	code+22	
+Κλεόπας	NT	1	1	BP950	person	Cleopas	code+22	
+Κλωπᾶς	NT	1	1	BP950	person	Clopas	code+22	
+Κνίδος	NT	1	1	BL304	place	Cnidus	code+22	
+Κολοσσαί, Κολασσαί	NT	1	1	BL305	place	Colossae	code+22	
+Κορέ	NT	1	1	BP1794	person	Korah	code+22	
+Κορίνθιος	NT	2	2	BL306	gentilic	Corinthians	code+22	
+Κορνήλιος	NT	8	8	BP956	person	Cornelius	code+22	
+Κούαρτος	NT	1	1	BP2378	person	Quartus	code+22	
+Κρής	NT	2	2	BL310	gentilic	Cretans	code+22	
+Κρήσκης	NT	1	1	BP960	person	Crescens	code+22	
+Κρήτη	NT	5	5	BL310	place	Crete	code+22	
+Κρίσπος	NT	2	2	BP961	person	Crispus	code+22	
+Κυρήνη	NT	1	1	BL317	place	Kurene	code+22	
+Κυρήνιος	NT	1	1	BP967	person	Quirinius	code+22	
+Κυρηναῖος	NT	6	6	BL317	gentilic	Cyrene	code+22	
+Κωσάμ	NT	1	1	BP957	person	Cosam	code+22	
+Κόρινθος	NT	6	6	BL306	place	Corinth	code+22	
+Κύπριος	NT	3	3	BL316	gentilic	Kuprios	code+22	
+Κύπρος	NT	5	5	BL316	place	Kupros	code+22	
+Κώς	NT	1	1	BL308	place	Cos	code+22	
+Λάζαρος	NT	15	15	BP1811;BP1812	person	Lazarus	code+22	
+Λάμεχ	NT	1	1	BP1808	person	Lamech	code+22	
+Λίνος	NT	1	1	BP1826	person	Linus	code+22	
+Λαοδίκεια	NT	6	6	BL716	place	Laodicea	code+22	
+Λαοδικεύς	NT	1	1	BL716	gentilic	Laodiceans	code+22	
+Λασαία	NT	1	1	BL717	place	Lasea	code+22	
+Λευΐ	NT	8	8	BP1820;BP1822	person	Levi	code+22	
+Λευΐτης	NT	3	3	BP1822			code	
+Λιβερτῖνος	NT	1	1		title	Libertinos	code+22	
+Λιβύη	NT	1	1	BL730	place	Libue	code+22	
+Λουκᾶς	NT	3	3	BP1836	person	Luke	code+22	
+Λούκιος	NT	2	2	BP1833	person	Lucius	code+22	
+Λυδία	NT	2	2	BP1837	person	Lydia	code+22	
+Λυκία	NT	1	1	BL740	place	Lukia	code+22	
+Λυκαονία	NT	1	1	BL739	place	Lycaonian	code+22	
+Λυσίας	NT	2	2	BP948	person	Lysias	code+22	
+Λυσανίας	NT	1	1	BP1838	person	Lusanias	code+22	
+Λωΐς	NT	1	1	BP1828	person	Lois	code+22	
+Λύδδα	NT	3	3	BL741	place	Lydda	code+22	
+Λύστρα	NT	6	6	BL742	place	Lystra	code+22	
+Λώτ	NT	4	4	BP1830	person	Lot	code+22	
+Μάλχος	NT	1	1	BP1916	person	Malchus	code+22	
+Μάρθα	NT	13	12	BP1937	person	Martha	code+22	
+Μάρκος	NT	8	8		person	Mark	code+22	
+Μίλητος	NT	3	3	BL801	place	Miletus	code+22	
+Μαάθ	NT	1	1	BP1871	person	Maath	code+22	
+Μαγδαλά, Μαγαδάν	NT	1	1	BL753	place	Magadan	code+22	
+Μαγδαληνή	NT	12	12		gentilic	Magdalene	code+22	
+Μαγώγ	NT	1	1	BL754	place	Magog	code+22	
+Μαδιάν	NT	1	1	BL796	place	Midian	code+22	
+Μαθουσάλα	NT	1	1	BP2042	person	Methuselah	code+22	
+Μακεδονία	NT	22	20	BL747	place	Macedonia	code+22	
+Μακεδών	NT	5	5	BL747	gentilic	Makedon	code+22	
+Μαλελεήλ	NT	1	1	BP1886	person	Mahalalel	code+22	
+Μαναήν	NT	1	1	BP1926	person	Manaen	code+22	
+Μανασσῆς	NT	3	2	BP1929	person	Manasses	code+22	
+Μαρία	NT	54	46	BP1938;BP1940;BP1942	person	Mary	code+22	
+Ματθάν	NT	2	1	BP1968	person	Matthan	code+22	
+Ματθάτ, Μαθθάτ	NT	2	2	BP1969;BP1970	person	Matthat	code+22	
+Ματθίας, Μαθθίας	NT	2	2	BP1972	person	Matthias	code+22	
+Ματθαῖος	NT	5	5	BP1971	person	Matthaios	code+22	
+Ματταθά	NT	1	1	BP1961	person	Mattatha	code+22	
+Ματταθίας	NT	2	2	BP1963	person	Mattathias	code+22	
+Μαϊνάν	NT	1	1	BP1997	person	Menna	code+22	
+Μελίτη	NT	1	1	BL761	place	Malta	code+22	
+Μελεᾶς	NT	1	1	BP1992	person	Melea	code+22	
+Μελχί	NT	2	2	BP1987	person	Melchi	code+22	
+Μελχισεδέκ	NT	8	8	BP1991	person	Melchizedek	code+22	
+Μεσοποταμία	NT	2	2	BL790	place	Mesopotamia	code+22	
+Μεσσίας	NT	2	2		title	Messiah	code+22	
+Μιτυλήνη	NT	1	1	BL808	place	Mitylene	code+22	
+Μιχαήλ	NT	2	2	BP2067	person	Michael	code+22	
+Μνάσων	NT	1	1	BP2102	person	Mnason	code+22	
+Μολόχ	NT	1	1		title	Molech	code+22	
+Μυσία	NT	2	2	BL865	place	Mysia	code+22	
+Μωϋσῆς, Μωσῆς	NT	80	79	BP2108	person	Moses	code+22	
+Μύρα	NT	1	1		place	Mura	code+22	
+Μῆδος	NT	1	1	BL776	gentilic	Medes	code+22	
+Νάρκισσος	NT	1	1	BP2151	person	Narcissus	code+22	
+Νίγερ	NT	1	1		person	Niger	code+22	
+Ναΐν	NT	1	1	BL872	place	Nain	code+22	
+Ναασσών	NT	3	2	BP2144	person	Nahshon	code+22	
+Ναγγαί	NT	1	1	BP2132	person	Naggai	code+22	
+Ναζαρέθ, Ναζαρά	NT	12	12	BL878	place	Nazareth	code+22	
+Ναζαρηνός	NT	6	6				code	
+Ναζωραῖος	NT	13	13	BL878	gentilic	Nazareth	code+22	
+Ναθάν	NT	1	1	BP2152	person	Nathan	code+22	
+Ναθαναήλ	NT	6	6	BP2158	person	Nathanael	code+22	
+Ναούμ	NT	1	1	BP2145	person	Nahum	code+22	
+Ναχώρ	NT	1	1	BP2143	person	Nahor	code+22	
+Νεεμάν, Ναιμάν	NT	1	1	BP2121	person	Naaman	code+22	
+Νεφθαλείμ	NT	3	3	BP2149			code	
+Νηρί	NT	1	1	BP2185	person	Neri	code+22	
+Νηρεύς	NT	1	1	BP2182	person	Nereus	code+22	
+Νικάνωρ	NT	1	1	BP2203	person	Nikanor	code+22	
+Νικολαΐτης	NT	2	2	BP2205	gentilic	Nicolaitans	code+22	
+Νικόδημος	NT	5	5	BP2204	person	Nicodemus	code+22	
+Νικόλαος	NT	1	1	BP2205	person	Nikolaos	code+22	
+Νικόπολις	NT	1	1	BL894	place	Nicopolis	code+22	
+Νινευΐτης	NT	3	3	BL899	gentilic	Nineuites	code+22	
+Νυμφᾶς	NT	1	1		person	Nympha	code+22	
+Νῶε	NT	8	8	BP2210	person	Noah	code+22	
+Οὐρίας	NT	1	1	BP2898	person	Uriah	code+22	
+Οὐρβανός	NT	1	1	BP2894	person	Ourbanos	code+22	
+Πάρθος	NT	1	1		gentilic	Parthians	code+22	
+Πάταρα	NT	1	1	BL924	place	Patara	code+22	
+Πάτμος	NT	1	1	BL926	place	Patmos	code+22	
+Πάφος	NT	2	2	BL919	place	Paphos	code+22	
+Πέργαμος	NT	2	2	BL937	place	Pergamos	code+22	
+Πέργη	NT	3	3	BL936	place	Perga	code+22	
+Πέτρος	NT	156	151	BP2745	person	Peter	code+22	
+Παμφυλία	NT	5	5	BL918	place	Pamphulia	code+22	
+Παρμενᾶς	NT	1	1	BP2272	person	Parmenas	code+22	
+Πατροβᾶς	NT	1	1	BP2289	person	Patrobas	code+22	
+Παῦλος	NT	158	154	BP2479	person	Paul	code+22	
+Περσίς	NT	1	1	BP2317	person	Persis	code+22	
+Πιλᾶτος	NT	55	53	BP2365	person	Pilate	code+22	
+Πισιδία	NT	2	2	BL952	place	Pisidia	code+22	
+Ποτίολοι	NT	1	1	BL963	place	Puteoli	code+22	
+Πούδης	NT	1	1	BP2375	person	Pudens	code+22	
+Πρίσκα	NT	3	3	BP2370	person	Prisca	code+22	
+Πρίσκιλλα	NT	3	3	BP2370	person	Priscilla	code+22	
+Πρόχορος	NT	1	1	BP2371	person	Prochoros	code+22	
+Πτολεμαΐς	NT	1	1	BL959	place	Ptolemais	code+22	
+Πόντιος	NT	3	3		person	Pontios	code+22	
+Πόντος	NT	2	2	BL956	place	Pontus	code+22	
+Πόπλιος	NT	2	2	BP2374	person	Publius	code+22	
+Πόρκιος	NT	1	1	BP2367	person	Porcius	code+22	
+Πύρρος	NT	1	1	BL108	person	Pyrrhus	code+22	
+Σάμος	NT	1	1	BL1024	place	Samos	code+22	
+Σάρδεις	NT	3	3	BL1027	place	Sardeis	code+22	
+Σάρεπτα	NT	1	1	BL1242	place	Sarepta	code+22	
+Σάρρα	NT	4	4	BP2473	person	Sarra	code+22	
+Σάρων	NT	1	1	BL1063	place	Sharon	code+22	
+Σέργιος	NT	1	1		person	Sergius	code+22	
+Σήθ	NT	1	1	BP2504	person	Seth	code+22	
+Σήμ	NT	1	1	BP2613	person	Shem	code+22	
+Σίλας	NT	12	12	BP2740	person	Silas	code+22	
+Σίμων	NT	75	69	BP2745;BP2746;BP2747;BP2748;BP2749;BP2750	person	Simon	code+22	
+Σαδδουκαῖος	NT	14	14		title	Sadducees	code+22	
+Σαδώκ	NT	2	1	BP2973	person	Zadok	code+22	
+Σαλά	NT	2	2	BL1237;BP2593	person	Sala	code+22	
+Σαλήμ	NT	2	2	BL1018	place	Salem	code+22	
+Σαλαθιήλ	NT	3	2	BP2456	person	Shealtiel	code+22	
+Σαλαμίς	NT	1	1	BL1016	place	Salamis	code+22	
+Σαλείμ	NT	1	1	BL1019	place	Salim	code+22	
+Σαλμών	NT	2	2	BP2463	person	Salmon	code+22	
+Σαλμώνη	NT	1	1	BL1020	place	Salmone	code+22	
+Σαλώμη	NT	2	2	BP2464	person	Salome	code+22	
+Σαμάρεια	NT	11	11	BL1022	place	Samaria	code+22	
+Σαμαρείτης	NT	9	9	BL1022	gentilic	Samareites	code+22	
+Σαμαρεῖτις	NT	2	1		gentilic	Samareitis	code+22	
+Σαμοθρᾴκη	NT	1	1	BL1025	place	Samothrace	code+22	
+Σαμουήλ	NT	3	3	BP2469	person	Samuel	code+22	
+Σαμψών	NT	1	1	BP2468	person	Samson	code+22	
+Σαούλ	NT	9	6	BP2478	person	Saul	code+22	
+Σαπφείρη	NT	1	1	BP2472	person	Sapphira	code+22	
+Σαρούχ	NT	1	1	BP2503	person	Serug	code+22	
+Σατανᾶς	NT	36	33	BP2476	title	Satan	code+22	
+Σαῦλος	NT	15	15	BP2478	person	Saul	code+22	
+Σεκοῦνδος	NT	1	1	BP2482	person	Secundus	code+22	
+Σελεύκεια	NT	1	1		place	Barnabas, Seleucia	code+22	
+Σεμεΐ	NT	1	1	BP2488	person	Semein	code+22	
+Σιδών	NT	9	9	BL1093	place	Sidon	code+22	
+Σιδώνιος	NT	2	2		gentilic	Sidonios	code+22	
+Σιλουανός	NT	4	4	BL1044	person	Silouanos	code+22	
+Σιλωάμ	NT	3	3	BL1096	place	Siloam	code+22	
+Σινᾶ	NT	4	4	BL855	place	Sina	code+22	
+Σιών	NT	7	7	BL1263	place	Zion	code+22	
+Σκευᾶς	NT	1	1	BP2480	person	Sceva	code+22	
+Σκύθης	NT	1	1		gentilic	Scythian	code+22	
+Σμύρνα	NT	2	2	BL1103	place	Smurna	code+22	
+Σολομών, Σαλωμών	NT	12	10	BP2762	person	Solomon	code+22	
+Σουσάννα	NT	1	1	BP2775	person	Susanna	code+22	
+Σπανία	NT	2	2	BL1111	place	Spain	code+22	
+Στάχυς	NT	1	1		person	Stachus	code+22	
+Στέφανος	NT	6	6		person	Stephanos	code+22	
+Στεφανᾶς	NT	3	3	BP2801	person	Stephanas	code+22	
+Στωϊκός	NT	1	1				code	
+Συμεών	NT	7	7	BP2741;BP2742;BP2743	person	Sumeon	code+22	
+Συντύχη	NT	1	1	BP2777	person	Syntyche	code+22	
+Συράκουσαι	NT	1	1	BL1121	place	Syracuse	code+22	
+Συρία	NT	8	8	BL1122	place	Suria	code+22	
+Συροφοίνισσα	NT	1	1		gentilic	Syrophoenician	code+22	
+Συχάρ	NT	1	1	BL1119	place	Sychar	code+22	
+Συχέμ	NT	2	1	BL1069	place	Shechem	code+22	
+Σωσίπατρος	NT	1	1		person	Sosipater	code+22	
+Σωσθένης	NT	2	2	BP2772	person	Sosthenes	code+22	
+Σόδομα	NT	9	9	BL1107	place	Sodom	code+22	
+Σύρος	NT	1	1		gentilic	Syrian	code+22	
+Σώπατρος	NT	1	1	BP2479	person	Paul, Sopater	code+22	
+Τέρτιος	NT	1	1	BP2843	person	Tertius	code+22	
+Τέρτυλλος	NT	2	2	BP2844	person	Tertullus	code+22	
+Τίμων	NT	1	1	BP2862	person	Timon	code+22	
+Τίτος	NT	13	12	BP2869	person	Titus	code+22	
+Ταβέρναι	NT	1	1		place	Tabernai	code+22	
+Ταβιθά	NT	2	2	BP2781	person	Tabitha	code+22	
+Ταρσεύς	NT	2	2	BL1140	place	Tarsus	code+22	
+Ταρσός	NT	3	3	BL1140	place	Tarsos	code+22	
+Τιβέριος	NT	1	1	BP2852	person	Tiberios	code+22	
+Τιβεριάς	NT	3	3	BL1161	place	Tiberias	code+22	
+Τιμαῖος	NT	1	1	BP2858	person	Timaeus	code+22	
+Τιμόθεος	NT	24	24	BP2863	person	Timothy	code+22	
+Τιτίος	NT	1	1		person	Titus	code+22	
+Τραχωνῖτις	NT	1	1		place	Trachonitis	code+22	
+Τρυφῶσα	NT	1	1	BP2882	person	Tryphosa	code+22	
+Τρωάς	NT	6	6	BL1182	place	Troas	code+22	
+Τρόφιμος	NT	3	3	BP2880	person	Trophimus	code+22	
+Τρύφαινα	NT	1	1	BP2881	person	Tryphena	code+22	
+Τυχικός	NT	5	5	BP2885	person	Tychicus	code+22	
+Τύραννος	NT	1	1	BP2886	person	Tyrannus	code+22	
+Τύριος	NT	1	1	BL1184	gentilic	Turios	code+22	
+Τύρος	NT	11	11	BL1184	place	Tyre	code+22	
+Φάλεκ	NT	1	1	BP2308	person	Peleg	code+22	
+Φάρες	NT	3	2	BP2338	person	Perez	code+22	
+Φίλητος	NT	1	1	BP2343	person	Philetus	code+22	
+Φίλιπποι	NT	4	4	BL942	place	Philippoi	code+22	
+Φίλιππος	NT	36	35	BL942;BP2344;BP2346	person	Philip	code+22	
+Φανουήλ	NT	1	1	BP2327	person	Phanuel	code+22	
+Φαραώ	NT	5	5	BP2328	title	Pharaoh	code+22	
+Φαρισαῖος	NT	98	93		title	Pharisees	code+22	
+Φιλήμων	NT	1	1	BP2342	person	Philemon	code+22	
+Φιλαδέλφεια	NT	2	2	BL941	place	Philadelpheia	code+22	
+Φιλιππήσιος	NT	1	1		gentilic	Philippians	code+22	
+Φιλόλογος	NT	1	1	BP2348	person	Philologus	code+22	
+Φλέγων	NT	1	1	BP2352	person	Phlegon	code+22	
+Φοίβη	NT	1	1	BP2340	person	Phoebe	code+22	
+Φοινίκη	NT	3	3	BL944	place	Phoinike	code+22	
+Φορτουνᾶτος	NT	1	1	BP1258	person	Fortunatus	code+22	
+Φοῖνιξ	NT	1	1		place	Phoenix	code+22	
+Φρυγία	NT	3	3	BL946	place	Phrugia	code+22	
+Φόρον	NT	1	1	BL427	place	Phoron	code+22	
+Φύγελλος	NT	1	1	BP2356	person	Phygelus	code+22	
+Φῆλιξ	NT	9	8	BP1257	person	Felix	code+22	
+Φῆστος	NT	13	13	BP2367	person	Festus	code+22	
+Χίος	NT	1	1	BL296	place	Chios	code+22	
+Χαλδαῖος	NT	1	1	BL282	gentilic	Chaldeans	code+22	
+Χαναάν	NT	2	2	BP914	place	Canaan	code+22	
+Χανααναῖος	NT	1	1		gentilic	Chanaanaios	code+22	
+Χαρράν	NT	2	2	BP1407	place	Haran	code+22	
+Χλόη	NT	1	1	BP943	person	Chloe	code+22	
+Χοραζίν	NT	2	2	BL299	place	Chorazin	code+22	
+Χουζᾶς	NT	1	1	BP945	person	Chuza	code+22	
+Χριστιανός	NT	3	3		title	Christianos	code+22	
+Χριστός	NT	529	499	BP7200	title	Christ	code+22	
+γέεννα	NT	12	12		title	Geenna	code+22	
+γαββαθά	NT	1	1	BL430	place	Gabbatha	code+22	
+ζηλωτής	NT	8	8		title	Zelotes	code+22	
+θάλασσα	NT	2	2		place	Thalassa	code+22	
+κέδρος	NT	1	1	BL687	place	Kidron	code+22	
+κορβᾶν	NT	1	1		title	Corban	code+22	
+προβατικός	NT	1	1				code	
+σαβαώθ	NT	2	2		title	Hosts	code+22	
+σύρτις	NT	1	1		place	Syrtis	code+22	
+χερουβίμ	NT	1	1		title	Cheroubim	code+22	
+אֱדֹום	OT	100	93	BL357	person	Edom	code+22	
+אֱוִי	OT	2	2	BP1232	person	Evi	code+22	
+אֱוִיל מְרֹדַךְ	OT	2	2		person	Ewilmerodak	code+22	
+אֱלִיָּתָה	OT	1	1	BP1102	person	Eliathah	code+22	
+אֱלִיאֵל	OT	10	10	BP1104;BP1105;BP1106;BP1107;BP1108;BP1109;BP1110;BP1111	person	Eliel	code+22	
+אֱלִיאָב	OT	21	20	BP1073;BP1074;BP1075;BP1076;BP1077	person	Eliab	code+22	
+אֱלִיאָתָה	OT	1	1	BP1102	person	Eliata	code+22	
+אֱלִידָד	OT	1	1	BP1103	person	Elidad	code+22	
+אֱלִיהוּ	OT	2	2	BP1130	person	Elihu	code+22	
+אֱלִיהוּא	OT	9	9	BP1130	person	Elihu	code+22	
+אֱלִיחֹרֶף	OT	1	1	BP1125	person	Elihoreph	code+22	
+אֱלִימֶלֶךְ	OT	6	6	BP1134	person	Elimelech	code+22	
+אֱלִיעֵנַי	OT	1	1	BP1112	person	Elienai	code+22	
+אֱלִיעֶזֶר	OT	14	13	BP1113;BP1114;BP1115;BP1116;BP1117;BP1118;BP1119;BP1121;BP1122	person	Eliezer	code+22	
+אֱלִיעָם	OT	2	2	BP1089;BP1090	person	Eliam	code+22	
+אֱלִיפְלֵהוּ	OT	2	2	BP1146	person	Elipelehu	code+22	
+אֱלִיפֶלֶט	OT	8	8	BP1143;BP1147;BP1148;BP1149;BP1150;BP1151	person	Eliphelet	code+22	
+אֱלִיפַז	OT	15	14	BP1144;BP1145	person	Eliphaz	code+22	
+אֱלִיפַל	OT	1	1	BP1142	person	Eliphal	code+22	
+אֱלִיצָפָן	OT	4	4	BP1165;BP1189	person	Elizaphan	code+22	
+אֱלִיצוּר	OT	5	5	BP1166	person	Elizur	code+22	
+אֱלִיקָא	OT	1	1	BP1133	person	Elika	code+22	
+אֱלִישֶׁבַע	OT	1	1	BP1162	person	Elisheba	code+22	
+אֱלִישָׁה	OT	3	3	BP1154	person	Elishah	code+22	
+אֱלִישָׁמָע	OT	17	17	BP1155;BP1156;BP1160	person	Elishama	code+22	
+אֱלִישָׁע	OT	58	52	BP1153	person	Elisha	code+22	
+אֱלִישָׁפָט	OT	1	1	BP1161	person	Elishaphat	code+22	
+אֱלִישׁוּעַ	OT	2	2	BP1163	person	Elishua	code+22	
+אֱלוּל	OT	1	1	BL375	person	Elul	code+22	
+אֱנֹושׁ	OT	7	7	BP1193	person	Enosh	code+22	
+אֲבִי	OT	1	1	BP14	person	Abi	code+22	
+אֲבִי עַלְבֹון	OT	1	1		person	Abialebon	code+22	
+אֲבִיָּה	OT	23	23	BP15;BP17;BP35;BP36;BP37	person	Abijah	code+22	
+אֲבִיָּהוּ	OT	2	2	BP36	person	Abijah	code+22	
+אֲבִיָּם	OT	5	4	BP38	person	Abijam	code+22	
+אֲבִיאֵל	OT	3	3	BP18;BP23	person	Abiel	code+22	
+אֲבִיאָסָף	OT	1	1	BP19	person	Abiasaph	code+22	
+אֲבִיגַיִל	OT	17	17	BP26;BP27	person	Abigail	code+22	
+אֲבִידָן	OT	5	5	BP22	person	Abidan	code+22	
+אֲבִידָע	OT	2	2	BP21	person	Abida	code+22	
+אֲבִיהַיִל	OT	2	2	BP29;BP31	person	Abihail	code+22	
+אֲבִיהוּא	OT	12	12	BP33	person	Abihu	code+22	
+אֲבִיהוּד	OT	1	1	BP34	person	Abihud	code+22	
+אֲבִיחַיִל	OT	4	4	BP28;BP30;BP32	person	Abihayil	code+22	
+אֲבִיטָל	OT	2	2	BP54	person	Abital	code+22	
+אֲבִיטוּב	OT	1	1	BP55	person	Abitub	code+22	
+אֲבִימֶלֶךְ	OT	67	62	BP149;BP40;BP41	person	Abimelech	code+22	
+אֲבִימָאֵל	OT	2	2	BP39	person	Abimael	code+22	
+אֲבִינָדָב	OT	13	12	BP43;BP44	person	Abinadab	code+22	
+אֲבִינֹעַם	OT	4	4	BP46	person	Abinoam	code+22	
+אֲבִיעֶזֶר	OT	7	7	BP24;BP25	person	Abiezer	code+22	
+אֲבִירָם	OT	11	9	BP47;BP48	person	Abiram	code+22	
+אֲבִישַׁג	OT	5	5	BP49	person	Abisag	code+22	
+אֲבִישַׁי	OT	19	18	BP50	person	Abishai	code+22	
+אֲבִישָׁלֹום	OT	2	2	BP59	person	Abishalom	code+22	
+אֲבִישׁוּעַ	OT	5	5	BP51;BP52	person	Abisua	code+22	
+אֲבִישׁוּר	OT	2	2	BP53	person	Abishur	code+22	
+אֲבַגְתָא	OT	1	1	BP3	person	Abagtha	code+22	
+אֲגַג	OT	8	6	BP109	person	Agag	code+22	
+אֲדַד	OT	1	1	BP1339	person	Hadad	code+22	
+אֲדַלְיָא	OT	1	1	BP77	person	Adalia	code+22	
+אֲדָמִי הַנֶּקֶב	OT	1	1		person	Adamihaneqeb	code+22	
+אֲדָמָה	OT	3	3	BL22	person	Adamah	code+22	
+אֲדָר	OT	9	9	BL24	person	Adar	code+22	
+אֲדֹורַיִם	OT	1	1	BL28	person	Adoraim	code+22	
+אֲדֹנִי בֶזֶק	OT	3	3	BL245	person	Adonibezeq	code+22	
+אֲדֹנִי צֶדֶק	OT	2	2		person	Adonitsedeq	code+22	
+אֲדֹנִיָּה	OT	7	7	BP97;BP99	person	Adonijah	code+22	
+אֲדֹנִיָּהוּ	OT	19	19	BP97;BP98	person	Adonijah	code+22	
+אֲדֹנִיקָם	OT	3	3	BP100	person	Adonikam	code+22	
+אֲדֹנִירָם	OT	2	2		person	Adoniram	code+22	
+אֲדֹנָי	OT	438	423	BP7000	person	Lord	code+22	
+אֲדֹרָם	OT	2	2	BP102	person	Adoram	code+22	
+אֲזַנְיָה	OT	1	1	BP368	person	Azanya	code+22	
+אֲחִי	OT	2	2	BP124	person	Ahi	code+22	
+אֲחִיָּה	OT	19	19	BP126;BP127;BP128;BP135;BP136;BP137;BP138;BP139;BP140;BP163	person	Ahijah	code+22	
+אֲחִיָּהוּ	OT	5	5	BP135	person	Ahijah	code+22	
+אֲחִיאָם	OT	2	2	BP129	person	Ahiam	code+22	
+אֲחִיהוּד	OT	1	1	BP133	person	Ahihud	code+22	
+אֲחִיחֻד	OT	1	1	BP134	person	Ahihud	code+22	
+אֲחִיטוּב	OT	15	15	BP163;BP164;BP165	person	Ahitub	code+22	
+אֲחִילוּד	OT	5	5	BP142	person	Ahilud	code+22	
+אֲחִימֶלֶךְ	OT	17	16	BP148;BP149	person	Ahimelech	code+22	
+אֲחִימַן	OT	4	4	BP146;BP147	person	Ahiman	code+22	
+אֲחִימַעַץ	OT	15	15	BP143;BP144;BP145	person	Ahimaaz	code+22	
+אֲחִימֹות	OT	1	1	BP150	person	Malchijah	code+22	
+אֲחִינָדָב	OT	1	1	BP151	person	Ahinadab	code+22	
+אֲחִינֹעַם	OT	7	7	BP152;BP153	person	Ahinoam	code+22	
+אֲחִיסָמָךְ	OT	3	3	BP159	person	Ahisamach	code+22	
+אֲחִיעֶזֶר	OT	6	6	BP131;BP132	person	Ahiezer	code+22	
+אֲחִיקָם	OT	20	20	BP141	person	Ahikam	code+22	
+אֲחִירַע	OT	5	5	BP157	person	Ahira	code+22	
+אֲחִירָם	OT	1	1	BP158	person	Ahiram	code+22	
+אֲחִישָׁחַר	OT	1	1	BP160	person	Ahishahar	code+22	
+אֲחִישָׁר	OT	1	1	BP161	person	Ahishar	code+22	
+אֲחִיתֹפֶל	OT	20	17	BP162	person	Ahithophel	code+22	
+אֲחַזְיָה	OT	7	7	BP120;BP121	person	Ahazya	code+22	
+אֲחַזְיָהוּ	OT	30	25	BP120;BP121	person	Ahaziah	code+22	
+אֲחַסְבַּי	OT	1	1	BP116	person	Ahasbai	code+22	
+אֲחַרְחֵל	OT	1	1	BP115	person	Aharhel	code+22	
+אֲחַשְׁוֵרֹושׁ	OT	31	30	BP117	person	Xerxes	code+22	
+אֲחֹוחַ	OT	1	1	BP168	person	Ahoah	code+22	
+אֲחֻזַּת	OT	1	1	BP176	person	Ahuzzath	code+22	
+אֲחֻזָּם	OT	1	1	BP175	person	Ahuzam	code+22	
+אֲחוּמַי	OT	1	1	BP174	person	Ahumai	code+22	
+אֲמִתַּי	OT	2	2	BP219	person	Amitay	code+22	
+אֲמַצְיָה	OT	9	9	BP214;BP215;BP217	person	Amatsya	code+22	
+אֲמַצְיָהוּ	OT	31	30	BP214	person	Amaziah	code+22	
+אֲמַרְיָה	OT	13	11	BP199;BP200;BP203;BP204;BP205;BP206	person	Amarya	code+22	
+אֲמַרְיָהוּ	OT	3	3	BP200;BP201;BP204	person	Amariah	code+22	
+אֲמָם	OT	1	1	BL54	person	Amam	code+22	
+אֲמָנָה	OT	2	2	BL55	person	Amana	code+22	
+אֲנִיעָם	OT	1	1	BP267	person	Aniam	code+22	
+אֲנָחֲרַת	OT	1	1	BL61	person	Anaharath	code+22	
+אֲפִיחַ	OT	1	1	BP274	person	Aphiah	code+22	
+אֲפִיק	OT	1	1	BL75	person	Aphik	code+22	
+אֲפֵק	OT	8	8	BL71;BL72;BL73	person	Aphek	code+22	
+אֲפֵקָה	OT	1	1	BL74	person	Aphekah	code+22	
+אֲצַלְיָהוּ	OT	2	2	BP367	person	Azaliah	code+22	
+אֲרִדַי	OT	1	1	BP299	person	Aridai	code+22	
+אֲרִיאֵל	OT	8	6	BL89;BP302	person	Ariel	code+22	
+אֲרִידָתָא	OT	1	1	BP300	person	Aridatha	code+22	
+אֲרִיסַי	OT	1	1	BP305	person	Arisai	code+22	
+אֲרַב	OT	1	1	BL78	person	Arab	code+22	
+אֲרַוְנָה	OT	9	7	BP289	person	Araunah	code+22	
+אֲרַם מַעֲכָה	OT	1	1		person	Arammaaka	code+22	
+אֲרַם נַהֲרַיִם	OT	5	5	BL85	person	Aram-naharaim	code+22	
+אֲרָא	OT	1	1	BP280	person	Ara	code+22	
+אֲרָם	OT	143	128	BL1122;BL357;BL82;BL85;BL916;BP285;BP286	person	Aram	code+22	
+אֲרָן	OT	2	2	BP288	person	Aran	code+22	
+אֲרָרַט	OT	4	4	BL86	person	Ararat	code+22	
+אֲרֹוד	OT	1	1		person	Arod	code+22	
+אֲרֹודִי	OT	2	2	BP311	person	Arodi	code+22	curated-additions
+אֲרֻבֹּות	OT	1	1	BL97	person	Arubboth	code+22	
+אֲרוּמָה	OT	1	1	BL98	person	Arumah	code+22	
+אֲשִׁימָא	OT	1	1		person	Asima	code+22	
+אֲשֵׁרָה	OT	40	40		person	Asherah	curated+22	curated-additions
+אֲשַׂרְאֵל	OT	1	1	BP333	person	Asarel	code+22	
+אֲשַׂרְאֵלָה	OT	1	1	BP334	person	Asarelah	code+22	
+אֲתָרִים	OT	1	1	BL117	person	Atharim	code+22	
+אִבְצָן	OT	2	2	BP1588	person	Ibtsan	code+22	
+אִדֹּו	OT	2	1	BP1594	person	Iddo	code+22	
+אִיֹּוב	OT	58	52	BP1638	person	Job	code+22	
+אִיזֶבֶל	OT	22	19	BP1605	person	Jezebel	code+22	
+אִיכָבֹוד	OT	2	2	BP1589	person	Ikabod	code+22	
+אִיעֶזֶר	OT	1	1	BP763	person	Iezer	code+22	
+אִישׁ בֹּשֶׁת	OT	11	10		person	Isboset	code+22	
+אִישְׁהֹוד	OT	1	1	BP638	person	Ishhod	code+22	
+אִיתִיאֵל	OT	3	2	BP650	person	Itiel	code+22	
+אִיתָמָר	OT	21	20	BP649	person	Ithamar	code+22	
+אִמְרִי	OT	2	2	BP604;BP605	person	Imri	code+22	
+אִמֵּר	OT	10	10	BL596;BP599;BP600	person	Immer	code+22	
+אִתַּי	OT	9	8	BP656;BP657	person	Itay	code+22	
+אֵהוּד	OT	9	8	BP1039;BP1040	person	Ehud	code+22	
+אֵחִי	OT	1	1	BP1038	person	Ehi	code+22	
+אֵחוּד	OT	1	1	BP1039	person	Ehud	code+22	
+אֵיל פָּארָן	OT	1	1		person	El-paran	code+22	
+אֵילִם	OT	6	4	BL369	person	Eylima	code+22	
+אֵילַת	OT	8	6	BL366;BL375	person	Eylat	code+22	
+אֵילֹון	OT	6	6	BL373;BL374;BP1182;BP1184	person	Elon	code+22	
+אֵימִים	OT	3	3		person	Emites	code+22	
+אֵיתָן	OT	8	8	BP1222;BP1223;BP1224	person	Eytan	code+22	
+אֵל בְּרִית	OT	1	1		person	Elberit	code+22	
+אֵלִיָּה	OT	8	8	BP1081;BP1082;BP1131;BP1132	person	Eliya	code+22	
+אֵלִיָּהוּ	OT	63	57	BP1131	person	Elijah	code+22	
+אֵלָא	OT	1	1	BP1044	person	Ela	code+22	
+אֵלָה	OT	16	15	BP1043;BP1045;BP1046;BP1047;BP1048	person	Elah	code+22	curated-additions
+אֵלֹון	OT	2	2	BP1183	person	Elon	code+22	
+אֵסַר חַדֹּן	OT	3	3		person	Esarhadon	code+22	
+אֵפֹד	OT	50	40	BP1205	person	Ephod	code+22	curated-additions
+אֵצֶר	OT	5	5	BP1238	person	Ezer	code+22	
+אֵתָם	OT	4	4	BL417	person	Etam	code+22	
+אֶבְיָסָף	OT	3	3		person	Ebyasap	code+22	
+אֶבְיָתָר	OT	30	28	BP20	person	Abiathar	code+22	
+אֶבֶן הָעֵזֶר	OT	3	3		person	Haebenhaezer	code+22	
+אֶגְלַיִם	OT	1	1	BL359	person	Eglayim	code+22	
+אֶדְרֶעִי	OT	8	8	BL358	person	Edrei	code+22	
+אֶזְבָּי	OT	1	1	BP1234	person	Ezbai	code+22	
+אֶזֶל	OT	1	1		person	Azel	code+22	
+אֶלְדָּד	OT	2	2	BP1058	person	Eldad	code+22	
+אֶלְדָּעָה	OT	2	2	BP1057	person	Eldaah	code+22	
+אֶלְזָבָד	OT	2	2	BP1187;BP1188	person	Elzabad	code+22	
+אֶלְחָנָן	OT	4	4	BP1070;BP1071	person	Elhanan	code+22	
+אֶלְיְהֹועֵינַי	OT	2	2	BP1124;BP1141	person	Elyehoeynay	code+22	
+אֶלְיַחְבָּא	OT	2	2	BP1083	person	Eliahba	code+22	
+אֶלְיָדָע	OT	4	4	BP1078;BP1079;BP1080	person	Elyada	code+22	
+אֶלְיָסָף	OT	6	6	BP1091;BP1092	person	Eliasaph	code+22	
+אֶלְיָקִים	OT	12	12	BP1084;BP1085;BP1086	person	Eliakim	code+22	
+אֶלְיָשִׁיב	OT	17	15	BP1095;BP1099;BP1100;BP1101	person	Eliashib	code+22	
+אֶלְיֹועֵינַי	OT	7	7	BP1141	person	Elioenai	code+22	
+אֶלְנָעַם	OT	1	1	BP1176	person	Elnaam	code+22	
+אֶלְנָתָן	OT	7	5	BP1178;BP1181	person	Elnathan	code+22	
+אֶלְעָד	OT	1	1	BP1059	person	Elead	code+22	
+אֶלְעָדָה	OT	1	1	BP1042	person	Eleadah	code+22	
+אֶלְעָזָר	OT	72	70	BP1062;BP1063;BP1064;BP1065;BP1066;BP1067;BP1068	person	Eleazar	code+22	
+אֶלְעָלֵה	OT	5	5	BL368	person	Elale	code+22	
+אֶלְעָשָׂה	OT	6	6	BP1055;BP1056;BP1060;BP1061	person	Elasa	code+22	
+אֶלְעוּזַי	OT	1	1	BP1186	person	Eluzay	code+22	
+אֶלְפֶּלֶט	OT	1	1		person	Elpelet	code+22	
+אֶלְפָּעַל	OT	3	3	BP1185	person	Elpaal	code+22	
+אֶלְצָפָן	OT	2	2	BP1189	person	Elzaphan	code+22	
+אֶלְקָנָה	OT	21	20	BP1168;BP1169;BP1173	person	Elkanah	code+22	
+אֶלְתְּקֵא	OT	2	2	BL377	person	Eltekeh	code+22	
+אֶלְתְּקֹן	OT	1	1	BL379	person	Eltekon	code+22	
+אֶלְתֹּולַד	OT	2	2	BL380	person	Eltolad	code+22	
+אֶלֶף	OT	1	1		person	Elep	code+22	
+אֶלָּסָר	OT	2	2	BL372	person	Ellasar	code+22	
+אֶסְתֵּר	OT	55	45		person	Esther	code+22	
+אֶפְלָל	OT	2	1	BP1204	person	Ephlal	code+22	
+אֶפְרַיִם	OT	180	164	BP1206	person	Ephraim	code+22	
+אֶפְרָת	OT	5	4	BL403;BP1207	person	Ephrath	code+22	
+אֶפְרָתָה	OT	6	6	BL403;BL404;BP1207;BP537	person	Eprata	code+22	
+אֶפֶס דַּמִּים	OT	2	2		person	Epesdamim	code+22	
+אֶצְבֹּון	OT	2	2	BP1235;BP1236	person	Ezbon	code+22	
+אֶרֶךְ	OT	1	1	BL407	person	Erech	code+22	
+אֶשְׁבַּעַל	OT	2	2		person	Esbaal	code+22	
+אֶשְׁבָּן	OT	2	2	BP1217	person	Hemdan, Eshban	code+22	
+אֶשְׁכֹּל	OT	6	6	BL1202;BL762;BP1218	person	Eshcol	code+22	
+אֶשְׁעָן	OT	1	1	BL410	person	Eshan	code+22	
+אֶשְׁתְּמֹעַ	OT	6	6	BL412;BL413;BP1219	person	Eshtemoh	code+22	
+אֶשְׁתָּאֹל	OT	7	7	BL411	person	Eshtaol	code+22	
+אֶשְׁתֹּון	OT	2	2	BP1220	person	Eshton	code+22	
+אֶתְבַּעַל	OT	1	1	BP1225	person	Etbaal	code+22	
+אֶתְנִי	OT	1	1		person	Etni	code+22	
+אֶתְנָן	OT	1	1		person	Etnan	code+22	
+אַבְנֵר	OT	63	53	BP57	person	Abner	code+22	
+אַבְרָהָם	OT	175	159	BP58	person	Abraham	code+22	
+אַבְרָם	OT	61	50	BP58	person	Abram	code+22	
+אַבְשַׁי	OT	6	6	BP50	person	Absay	code+22	
+אַבְשָׁלֹום	OT	109	90	BP59	person	Absalom	code+22	
+אַדְבְּאֵל	OT	2	2	BP79	person	Adbeel	code+22	
+אַדְמָה	OT	5	5	BL27	person	Admah	code+22	
+אַדְמָתָא	OT	1	1	BP91	person	Admatha	code+22	
+אַדְרַמֶּלֶךְ	OT	3	3	BP103;BP104	person	Adramelek	code+22	
+אַדָּן	OT	1	1	BL25	person	Adan	code+22	
+אַדָּר	OT	2	2	BP80	person	Adara	code+22	
+אַדֹּון	OT	1	1	BL25	person	Adon	code+22	
+אַהֲוָא	OT	3	3	BL34	person	Ahava	code+22	
+אַהֲרֹן	OT	347	328	BP1	person	Aaron	code+22	
+אַזְנֹות תָּבֹור	OT	1	1		person	Aznottabor	code+22	
+אַחְאָב	OT	93	81	BP113;BP114	person	Ahab	code+22	
+אַחְבָּן	OT	1	1	BP122	person	Ahban	code+22	
+אַחְזַי	OT	1	1		person	Ahzai	code+22	
+אַחְיָן	OT	1	1	BP130	person	Ahian	code+22	
+אַחְיֹו	OT	6	6	BP154;BP155;BP156	person	Ahio	code+22	
+אַחְלָב	OT	1	1	BL35	person	Ahlab	code+22	
+אַחְלָי	OT	2	2	BP166;BP167	person	Ahlai	code+22	
+אַחְמְתָא	OT	1	1	BL353	person	Ecbatana	code+22	
+אַחְרַח	OT	1	1		person	Aharah	code+22	
+אַחֵר	OT	1	1	BP123	person	Aher	code+22	
+אַיָּה	OT	6	6	BP177	person	Aiah	code+22	
+אַיָּלֹון	OT	10	10	BL1197;BL40	person	Aijalon	code+22	
+אַכְזִיב	OT	4	4	BL18;BL19	person	Achzib	code+22	
+אַכְשָׁף	OT	3	3	BL17	person	Achshaph	code+22	
+אַכַּד	OT	1	1	BL14	person	Accad	code+22	
+אַלְמֹודָד	OT	2	2	BP191	person	Almodad	code+22	
+אַלַּמֶּלֶךְ	OT	1	1	BL47	person	Allammelech	code+22	
+אַלֹּון	OT	1	1	BP190	person	Allon	code+22	
+אַמְנֹון	OT	28	22	BP232;BP233	person	Amnon	code+22	
+אַמְצִי	OT	2	2	BP245;BP246	person	Amtsi	code+22	
+אַמְרָפֶל	OT	2	2	BP244	person	Amraphel	code+22	
+אַמָּה	OT	1	1	BL57	person	Ama	code+22	
+אַסְנָה	OT	1	1	BP345	person	Asna	code+22	
+אַסְפָּתָא	OT	1	1	BP347	person	Aspatha	code+22	
+אַסִּיר	OT	4	4	BP351	person	Assir	code+22	
+אַסִּר	OT	1	1		person	Asir	code+22	
+אַפָּיִם	OT	2	2	BP277	person	Appaim	code+22	
+אַרְאֵלִי	OT	3	2	BP296	person	Areli	code+22	curated-additions
+אַרְגֹּב	OT	5	5	BL88;BP298	person	Argob	code+22	
+אַרְדְּ	OT	2	2	BP293	person	Ard	code+22	
+אַרְדֹּון	OT	1	1	BP295	person	Ardon	code+22	
+אַרְוַד	OT	2	2	BL99	person	Arvad	code+22	
+אַרְיֵה	OT	1	1	BP301	person	Arieh	code+22	
+אַרְיֹוךְ	OT	7	6	BP303;BP304	person	Arioch	code+22	
+אַרְמֹנִי	OT	1	1	BP309	person	Armoni	code+22	
+אַרְנָן	OT	1	1	BP310	person	Arnan	code+22	
+אַרְנֹון	OT	25	23	BL1225;BL92	person	Arnon	code+22	
+אַרְפַּד	OT	6	6	BL96	person	Arpad	code+22	
+אַרְפַּכְשָׁד	OT	9	9	BP312	person	Arphaxad	code+22	
+אַרְצָא	OT	1	1	BP317	person	Arza	code+22	
+אַרְתַּחְשַׁסְתְּא	OT	7	7	BP314	person	Artaxerxes	code+22	
+אַרְתַּחְשַׁשְׂתְּא	OT	6	6	BP313;BP314	person	Artahsaste	code+22	
+אַרְתַּחְשַׁשְׂתָּא	OT	2	1	BP313	person	Artaxerxes	code+22	
+אַשְׁבֵּל	OT	3	3	BP336	person	Ashbel	code+22	
+אַשְׁבֵּעַ	OT	1	1		person	Asbea	code+22	
+אַשְׁדֹּוד	OT	17	15	BL101	person	Ashdod	code+22	
+אַשְׁחוּר	OT	2	2	BP342	person	Ashhur	code+22	
+אַשְׁכֲּנַז	OT	3	3	BP338	person	Ashkenaz	code+22	
+אַשְׁנָה	OT	2	2	BL105	person	Ashnah	code+22	
+אַשְׁפְּנַז	OT	1	1	BP339	person	Ashpenaz	code+22	
+אַשְׁקְלֹון	OT	12	11	BL103	person	Ashkelon	code+22	
+אַשּׁוּר	OT	151	138	BL111;BP349	person	Assyria	code+22	
+אַשּׁוּרִים	OT	1	1	BP350	person	Asshurites	code+22	
+אַשְׂרִיאֵל	OT	3	3	BP348	person	Asriel	code+22	
+אָבֵל	OT	3	3	BL221;BL4	person	Abela	code+22	
+אָבֵל בֵּית מַעֲכָה	OT	2	2		person	Abelbeytmaaka	code+22	
+אָבֵל הַשִּׁטִּים	OT	1	1	BL815	person	Abelhasittim	code+22	
+אָבֵל כְּרָמִים	OT	1	1		person	Abelkeramim	code+22	
+אָבֵל מְחֹולָה	OT	3	3		person	Abelmehola	code+22	
+אָבֵל מִצְרַיִם	OT	1	1		person	Abel-mizraim	code+22	
+אָבֵל מָיִם	OT	1	1		person	Abelmayim	code+22	
+אָבֶץ	OT	1	1	BL351	person	Ebez	code+22	
+אָגֵא	OT	1	1	BP110	person	Agee	code+22	
+אָגוּר	OT	1	1	BP112	person	Agur	code+22	
+אָדָם	OT	14	14	BL21;BP78	person	Adam	code+22	curated-additions
+אָהֳלִיאָב	OT	5	5	BP170	person	Oholiab	code+22	
+אָהֳלִיבָה	OT	6	5	BP171	person	Oholibah	code+22	
+אָהֳלִיבָמָה	OT	8	7	BP1216;BP172;BP173	person	Oholibamah	code+22	
+אָהֳלָה	OT	5	4	BP169	person	Oholah	code+22	
+אָוֶן	OT	1	1	BP2247	person	Awen	code+22	
+אָזְנִי	OT	2	1		person	Ozni	code+22	curated-additions
+אָחָז	OT	41	39	BP118;BP119	person	Ahaz	code+22	
+אָטֵר	OT	5	5	BP355;BP356	person	Ater	code+22	
+אָכִישׁ	OT	21	20	BP66	person	Achish	code+22	
+אָלוּשׁ	OT	2	2	BL51	person	Alush	code+22	
+אָמִי	OT	1	1	BP218	person	Ami	code+22	
+אָמֹון	OT	18	18	BP236	person	Amon	code+22	
+אָמֹוץ	OT	13	13	BP240	person	Amoz	code+22	
+אָסְנַפַּר	OT	1	1	BP346	person	Osnappar	code+22	
+אָסְנַת	OT	3	3	BP335	person	Asenath	code+22	
+אָסָא	OT	58	52	BP318;BP319	person	Asa	code+22	
+אָסָף	OT	46	41	BP329;BP330;BP331;BP332	person	Asaph	code+22	
+אָצֵל	OT	6	4	BP551	person	Azel	code+22	
+אָצַל	OT	1	1	BL126	person	Azal	code+22	
+אָרְנָן	OT	12	10		person	Ornan	code+22	
+אָרַח	OT	4	4	BP282;BP283	person	Arah	code+22	
+אָשֵׁר	OT	43	41	BP337	person	Asher	code+22	
+אֹבֹת	OT	4	4	BL906	person	Oboth	code+22	
+אֹהֶל	OT	1	1	BP2240	person	Ohel	code+22	
+אֹהַד	OT	2	2	BP2239	person	Ohad	code+22	
+אֹובִיל	OT	1	1	BP2234	person	Obil	code+22	
+אֹומָר	OT	3	3	BP2242	person	Omar	code+22	
+אֹון	OT	1	1	BL908	person	On	code+22	
+אֹונָם	OT	4	4	BP2248	person	Onam	code+22	
+אֹונָן	OT	8	6	BP2250	person	Onan	code+22	
+אֹונֹו	OT	5	5	BL909	person	Ono	code+22	
+אֹופִיר	OT	13	12	BL911;BP2253	person	Ophir	code+22	
+אֹן	OT	3	3	BL908	person	On	code+22	
+אֹצֶם	OT	2	2	BP2261	person	Ozem	code+22	
+אֹרֶן	OT	1	1	BP2256	person	Oren	code+22	
+אֻזֵּן שֶׁאֱרָה	OT	1	1	BP2666	person	Uzenseera	code+22	
+אֻרִי	OT	1	1	BP2896	person	Uri	code+22	
+אוּאֵל	OT	1	1	BP2888	person	Uel	code+22	
+אוּזַי	OT	1	1	BP2910	person	Uzai	code+22	
+אוּזָל	OT	3	3	BP2911	person	Uzal	code+22	
+אוּלַי	OT	2	2	BL1185	person	Ulai	code+22	
+אוּלָם	OT	4	4	BP2889	person	Ulam	code+22	
+אוּפָז	OT	2	2	BL1187	person	Uphaz	code+22	
+אוּר	OT	5	5	BL1189;BL282	person	Ur	code+22	
+אוּרִי	OT	7	6	BP2896	person	Uri	code+22	
+אוּרִיָּה	OT	36	30	BP2898	person	Uriah	code+22	
+אוּרִיָּהוּ	OT	3	3	BP2898	person	Uriyahu	code+22	
+אוּרִיאֵל	OT	4	4	BP2900	person	Uriel	code+22	
+בְּאֵר	OT	2	2		person	Beera	code+22	
+בְּאֵר אֵילִים	OT	1	1		person	Beereylim	code+22	
+בְּאֵרִי	OT	2	2	BP432;BP433	person	Beeri	code+22	
+בְּאֵרָא	OT	1	1	BP430	person	Beera	code+22	
+בְּאֵרָה	OT	1	1	BP431	person	Beera	code+22	
+בְּאֵרֹות	OT	5	5	BL168	person	Beeroth	code+22	
+בְּאֵרֹת בְּנֵי יַעֲקָן	OT	1	1		person	Beerotbeneyyaaqan	code+22	
+בְּדַד	OT	2	2	BP426	person	Bedad	code+22	
+בְּדָן	OT	2	2	BP427;BP428	person	Bedan	code+22	
+בְּטֹנִים	OT	1	1	BL243	person	Betonim	code+22	
+בְּכֹורַת	OT	1	1	BP425	person	Becorath	code+22	
+בְּנִינוּ	OT	1	1	BP457	person	Shebaniah	code+22	
+בְּנֵי בְרַק	OT	1	1		person	Beneyberaq	code+22	
+בְּנֵי יַעֲקָן	OT	2	2		person	Beneyyaaqan	code+22	
+בְּנָיָה	OT	11	11	BP439;BP440;BP441;BP444;BP446;BP450	person	Benaiah	code+22	
+בְּנָיָהוּ	OT	31	30	BP439;BP440;BP442;BP443;BP445;BP450	person	Benaiah	code+22	
+בְּסֹודְיָה	OT	1	1		person	Besodeya	code+22	
+בְּעֶלְיָדָע	OT	1	1		person	Beeliada	code+22	
+בְּעֶשְׁתְּרָה	OT	1	1	BL171	person	Beeshterah	code+22	
+בְּעַלְיָה	OT	1	1	BP419	person	Bealya	code+22	
+בְּעָלֹות	OT	2	2	BL161;BL162	person	Bealoth	code+22	
+בְּעֹור	OT	10	10	BP465;BP466	person	Beor	code+22	
+בְּעֹן	OT	1	1	BL176	person	Beon	code+22	
+בְּצַלְאֵל	OT	9	9	BP490;BP491	person	Bezalel	code+22	
+בְּרִיעָה	OT	11	10	BP478;BP479;BP480;BP481	person	Beriah	code+22	
+בְּרָאיָה	OT	1	1	BP470	person	Beraiah	code+22	
+בְּרָכָה	OT	3	2	BP468	person	Beracah	code+22	curated-additions
+בְּרֹאדַךְ בַּלְאֲדָן	OT	1	1	BP594	person	Berodakbaladon	code+22	
+בְּשֹׂור	OT	3	3	BL181	person	Besor	code+22	
+בְּתוּאֵל	OT	11	11	BL240;BL241;BL710;BP487	person	Bethul	code+22	
+בִּגְוַי	OT	6	6	BP496;BP497	person	Bigvai	code+22	
+בִּגְתָא	OT	1	1	BP494	person	Bigtha	code+22	
+בִּגְתָן	OT	2	2	BP495	person	Bigetan	code+22	
+בִּדְקַר	OT	1	1		person	Bidkar	code+22	
+בִּזְיֹותְיָה	OT	1	1	BL251	person	Biziothiah	code+22	
+בִּזְּתָא	OT	1	1	BP517	person	Biztha	code+22	
+בִּכְרִי	OT	8	8	BP493	person	Bikri	code+22	
+בִּלְגַּי	OT	1	1	BP501	person	Abijah	code+22	
+בִּלְגָּה	OT	3	3	BP500	person	Bilgah	code+22	
+בִּלְדַּד	OT	5	5	BP499	person	Bildad	code+22	
+בִּלְהָה	OT	11	11	BL249;BP2149;BP502;BP973	person	Bilhah	code+22	
+בִּלְהָן	OT	4	3	BP503;BP504	person	Bilhan	code+22	
+בִּלְעָם	OT	61	57	BL248;BP593	person	Balaam	code+22	
+בִּלְשָׁן	OT	2	2	BP505	person	Bilshan	code+22	
+בִּמְהָל	OT	1	1	BP506	person	Bimhal	code+22	
+בִּנְיָמִן	OT	166	159	BP458;BP460;BP463	person	Benjamin	code+22	
+בִּנְעָא	OT	2	2	BP507	person	Binea	code+22	
+בִּנּוּי	OT	7	7	BP508;BP509;BP510;BP512	person	Binuy	code+22	
+בִּקְעַת אָוֶן	OT	1	1		person	Biqatawen	code+22	
+בִּרְזַיִת	OT	1	1		person	Birzayit	code+22	
+בִּרְשַׁע	OT	1	1	BP513	person	Birsha	code+22	
+בִּשְׁלָם	OT	1	1	BP515	person	Bishlam	code+22	
+בִּתְיָה	OT	1	1	BP836	person	Bitya	code+22	
+בֵּבַי	OT	6	5	BP420	person	Bebai	code+22	
+בֵּדְיָה	OT	1	1	BP429	person	Bedeiah	code+22	
+בֵּית אֵל	OT	72	65		person	Bethel	code+22	
+בֵּית אַרְבֵאל	OT	1	1		person	Beytarebel	code+22	
+בֵּית אָוֶן	OT	7	7		person	Beytawen	code+22	
+בֵּית בִּרְאִי	OT	1	1		person	Beytbiri	code+22	
+בֵּית בַּעַל מְעֹון	OT	1	1		person	Beytbaalmeon	code+22	
+בֵּית בָּרָה	OT	2	1		person	Beytbara	code+22	
+בֵּית גָּדֵר	OT	1	1		person	Beytgader	code+22	
+בֵּית גָּמוּל	OT	1	1		person	Beytgamul	code+22	
+בֵּית דִּבְלָתָיִם	OT	1	1		person	Beytdiblatayim	code+22	
+בֵּית דָּגֹון	OT	2	2		person	Beytdagon	code+22	
+בֵּית הַגִּלְגָּל	OT	1	1		person	Beythagilgal	code+22	
+בֵּית הַגָּן	OT	1	1		person	Beythagan	code+22	
+בֵּית הַיְשִׁמֹות	OT	4	4		person	Beythaysimot	code+22	
+בֵּית הַכֶּרֶם	OT	2	2		person	Beythakarem	code+22	
+בֵּית הַמַּרְכָּבֹות	OT	1	1		person	Beythamarkabot	code+22	
+בֵּית הַשִּׁטָּה	OT	1	1		person	Beythasitta	code+22	
+בֵּית הָאֵצֶל	OT	1	1		person	Beythaetsel	code+22	
+בֵּית הָעֲרָבָה	OT	3	3		person	Beythaaraba	code+22	
+בֵּית הָעֵמֶק	OT	1	1		person	Beythaemeq	code+22	
+בֵּית הָרָם	OT	1	1		person	Beythorom	code+22	
+בֵּית הָרָן	OT	1	1		person	Beytharan	code+22	
+בֵּית חָגְלָה	OT	3	3		person	Beythogla	code+22	
+בֵּית חָנָן	OT	1	1	BL374	person	Beythanans	code+22	
+בֵּית חֹורֹון	OT	14	13		person	Beythoron	code+22	
+בֵּית כָּר	OT	1	1		person	Beytkar	code+22	
+בֵּית לְבָאֹות	OT	1	1		person	Beytlebaot	code+22	
+בֵּית לֶחֶם	OT	41	39		person	Bethlehem	code+22	
+בֵּית מְעֹון	OT	1	1		person	Beytmeon	code+22	
+בֵּית מַרְכָּבֹות	OT	1	1		person	Beytmarkabot	code+22	
+בֵּית נִמְרָה	OT	2	2		person	Beytnimra	code+22	
+בֵּית עֲנָת	OT	3	2		person	Beytanat	code+22	
+בֵּית עֲנֹות	OT	1	1		person	Beytanot	code+22	
+בֵּית עֵקֶד	OT	1	1		person	Beyteqed	code+22	
+בֵּית עֵקֶד הָרֹעִים	OT	1	1		person	Beyteqedharoim	code+22	
+בֵּית עֶדֶן	OT	1	1		person	Beyteden	code+22	
+בֵּית עַזְמָוֶת	OT	1	1		person	Beytazmawet	code+22	
+בֵּית פְּעֹור	OT	4	4		person	Beth Peor	code+22	
+בֵּית פֶּלֶט	OT	2	2		person	Beytpalet	code+22	
+בֵּית פַּצֵּץ	OT	1	1		person	Beytpatsets	code+22	
+בֵּית צוּר	OT	4	4		person	Beyttsur	code+22	
+בֵּית רְחֹוב	OT	2	2		person	Beytrehob	code+22	
+בֵּית שְׁאָן	OT	9	8		person	Beytsean	code+22	
+בֵּית שֶׁמֶשׁ	OT	20	18		person	Beytsemes	code+22	
+בֵּית תַּפּוּחַ	OT	1	1		person	Beyttappuah	code+22	
+בֵּל	OT	3	3		person	Bel	code+22	
+בֵּלְאשַׁצַּר	OT	1	1	BP437	person	Belshazzar	code+22	
+בֵּלְטְשַׁאצַּר	OT	10	8		person	Beletsatsar	code+22	
+בֵּלְשַׁאצַּר	OT	7	7	BP437	person	Belshazzar	code+22	
+בֵּן	OT	1	1		person	Ben	code+22	
+בֵּסַי	OT	2	2	BP484	person	Besay	code+22	
+בֵּצָי	OT	3	3	BP488	person	Betsay	code+22	
+בֵּרִי	OT	1	1	BP477	person	Beri	code+22	
+בֵּרֹותָה	OT	1	1	BL179	person	Berota	code+22	
+בֵּרֹתַי	OT	1	1	BL180	person	Berothai	code+22	
+בֶּזֶק	OT	3	3	BL245;BL246	person	Bezek	code+22	
+בֶּטֶן	OT	1	1	BL183	person	Beten	code+22	
+בֶּטַח	OT	1	1	BL182	person	Betah	code+22	
+בֶּכֶר	OT	5	4	BP423;BP424	person	Becher	code+22	
+בֶּלַע	OT	14	14	BL172;BL357;BP434;BP435;BP436;BP463	person	Bela	code+22	
+בֶּן אֹונִי	OT	1	1		person	Ben-oni	code+22	
+בֶּן הֲדַד	OT	25	24		person	Benhadad	code+22	
+בֶּן הִנֹּם	OT	9	9	BL1196;BL1207	person	Benhinom	code+22	
+בֶּן זֹוחֵת	OT	1	1	BP3103	person	Benzohet	code+22	
+בֶּן חַיִל	OT	1	1		person	Benhayil	code+22	
+בֶּן חָנָן	OT	1	1		person	Benhanan	code+22	
+בֶּן עַמִּי	OT	1	1		person	Ben-ammi	code+22	
+בֶּצֶר	OT	5	5	BL247;BP492	person	Bezer	code+22	
+בֶּרֶד	OT	2	2	BL178;BP476	person	Bered	code+22	
+בֶּרֶכְיָה	OT	7	7	BP469;BP471;BP472;BP474;BP475	person	Berechiah	code+22	
+בֶּרֶכְיָהוּ	OT	4	4	BP469;BP473;BP475	person	Berekyahu	code+22	
+בֶּרַע	OT	1	1	BP467	person	Bera	code+22	
+בַּוַּי	OT	1	1	BP512	person	Binnui	code+22	
+בַּחַן	OT	1	1		person	Bahan	code+22	
+בַּחֻרִים	OT	5	5	BL154	person	Bahurim	code+22	
+בַּלְאֲדָן	OT	2	2	BP594	person	Baladan	code+22	
+בַּעְשָׁא	OT	28	26	BP589	person	Baasha	code+22	
+בַּעֲלִיס	OT	1	1	BP578	person	Baalis	code+22	
+בַּעֲלֵי יְהוּדָה	OT	1	1		person	Baaleyyehuda	code+22	
+בַּעֲלַת	OT	3	3	BL136;BL137	person	Baalath	code+22	
+בַּעֲלַת בְּאֵר	OT	1	1		person	Ramah	code+22	
+בַּעֲלָה	OT	5	5	BL134;BL135;BL830	person	Baalah	code+22	
+בַּעֲנָא	OT	3	3	BP580;BP581;BP584	person	Baana	code+22	
+בַּעֲנָה	OT	9	9	BP582;BP583;BP585	person	Baana	code+22	
+בַּעֲרָא	OT	1	1	BP587	person	Baara	code+22	
+בַּעֲשֵׂיָה	OT	1	1	BP588	person	Baaseya	code+22	
+בַּעַל	OT	167	151	BP573;BP574	person	Baal	code+22	curated-additions
+בַּעַל בְּרִית	OT	2	2	BP573	person	Baalberit	code+22	
+בַּעַל גָּד	OT	3	3		person	Baalgod	code+22	
+בַּעַל הָמֹון	OT	1	1		person	Baalhamon	code+22	
+בַּעַל חֶרְמֹון	OT	2	2	BL841	person	Baalhermon	code+22	
+בַּעַל חָנָן	OT	5	5		person	Baal-hanan	code+22	
+בַּעַל חָצֹור	OT	1	1		person	Baalhatsor	code+22	
+בַּעַל מְעֹון	OT	3	3		person	Baalmeon	code+22	
+בַּעַל פְּעֹור	OT	6	5		person	Baalpeor	code+22	
+בַּעַל פְּרָצִים	OT	4	2		person	Baalperatsim	code+22	
+בַּעַל צְפֹן	OT	3	3		person	Baal-zephon	code+22	
+בַּעַל שָׁלִשָׁה	OT	1	1		person	Baalsalisa	code+22	
+בַּעַל תָּמָר	OT	1	1		person	Baaltamar	code+22	
+בַּצְלוּת	OT	2	2	BP418	person	Batslut	code+22	
+בַּקְבַּקַּר	OT	1	1	BP590	person	Bakbakkar	code+22	
+בַּקְבֻּקְיָה	OT	3	3	BP592	person	Bakbukiah	code+22	
+בַּקְבּוּק	OT	2	2	BP591	person	Bakbuk	code+22	
+בַּרְזִלַּי	OT	12	10	BP411;BP412;BP413	person	Barzillai	code+22	
+בַּרְקֹוס	OT	2	2	BP404	person	Barkos	code+22	
+בַּרַכְאֵל	OT	2	2	BP400	person	Barachel	code+22	
+בַּת רַבִּים	OT	1	1		person	Batrabim	code+22	
+בַּת שֶׁבַע	OT	11	11		person	Batseba	code+22	
+בַּת שׁוּעַ	OT	1	1		person	Batsua	code+22	
+בָּבֶל	OT	287	254	BL150;BL151;BL152	person	Babylon	code+22	
+בָּגֹוד	OT	2	2		person	Bagoda	code+22	
+בָּלָה	OT	1	1	BL155	person	Balah	code+22	
+בָּלָק	OT	43	40	BP387	person	Balak	code+22	
+בָּמֹות	OT	2	2	BL157	person	Bamoth	code+22	
+בָּמֹות בַּעַל	OT	2	2		person	Bamotbaal	code+22	
+בָּנִי	OT	15	14	BP388;BP390;BP391;BP394;BP395;BP398	person	Bani	code+22	
+בָּעַל	OT	1	1	BL133	person	Baal	code+22	
+בָּצְקַת	OT	2	2	BL255	person	Bozkath	code+22	
+בָּצְרָה	OT	8	8	BL256	person	Bozrah	code+22	
+בָּרִיחַ	OT	1	1	BP402	person	Bariah	code+22	
+בָּרָק	OT	13	12	BP401	person	Barak	code+22	
+בָּרוּךְ	OT	26	24	BP407;BP408;BP409;BP410	person	Baruch	code+22	
+בָּשָׁן	OT	60	53	BL159	person	Bashan	code+22	
+בָּשְׂמַת	OT	7	7	BP414;BP415	person	Basemath	code+22	
+בֹּהַן	OT	2	2	BP521	person	Bohan	code+22	
+בֹּוצֵץ	OT	1	1	BL254	person	Bozez	code+22	
+בֹּור עָשָׁן	OT	1	1		person	Borasan	code+22	
+בֹּכְרוּ	OT	2	2	BP520	person	Bocheru	code+22	
+בֹּכִים	OT	2	2	BL252	person	Bochim	code+22	
+בֹּעַז	OT	24	22	BP519	person	Boaz	code+22	
+בֻּנִּי	OT	2	2	BP526;BP527	person	Buni	code+22	
+בֻּקִּי	OT	5	4	BP522;BP523	person	Buqi	code+22	
+בֻּקִּיָּהוּ	OT	2	2	BP524	person	Buqiyahu	code+22	
+בּוּז	OT	3	3	BL262	person	Buz	code+22	
+בּוּזִי	OT	1	1	BP531	person	Buzi	code+22	
+בּוּל	OT	1	1		person	Bul	code+22	
+בּוּנָה	OT	1	1	BP525	person	Bunah	code+22	
+בּוּנִּי	OT	1	1	BP527	person	Bunni	code+22	
+גְּאוּאֵל	OT	1	1	BP1309	person	Geuel	code+22	
+גְּבַל	OT	1	1		person	Gebal	code+22	
+גְּבָל	OT	1	1		person	Gebal	code+22	
+גְּדֵרָה	OT	2	2	BL452	person	Gederah	code+22	
+גְּדֵרֹות	OT	2	2	BL453	person	Gederoth	code+22	
+גְּדֵרֹתָיִם	OT	1	1	BL454	person	Gederothaim	code+22	
+גְּדַלְיָה	OT	6	6	BP1287;BP1289;BP1291	person	Gedalya	code+22	
+גְּדַלְיָהוּ	OT	26	25	BP1287;BP1288;BP1290	person	Gedaliah	code+22	
+גְּדֹור	OT	3	3	BP1292	person	Gedor	code+22	
+גְּדֹר	OT	4	4	BL455;BL456;BP1292	person	Gedor	code+22	
+גְּלִילֹות	OT	1	1	BL457	person	Geliloth	code+22	
+גְּמַלִּי	OT	1	1	BP1294	person	Gemalli	code+22	
+גְּמַרְיָה	OT	1	1	BP1295	person	Gemarya	code+22	
+גְּמַרְיָהוּ	OT	4	4	BP1296	person	Gemaryahu	code+22	
+גְּנֻבַת	OT	2	1	BP1297	person	Genubat	code+22	
+גְּרִזִים	OT	4	4	BL836	person	Gerizim	code+22	
+גְּרָר	OT	10	10	BL459	person	Gerar	code+22	
+גְּשׁוּר	OT	9	9	BL461	person	Geshur	code+22	
+גִּבְעַת	OT	1	1	BL466	person	Gibeah	code+22	
+גִּבְעָא	OT	1	1	BL467	person	Gibea	code+22	
+גִּבְעָה	OT	45	44	BL466;BL467	person	Gibeah	code+22	curated-additions
+גִּבְעֹון	OT	37	35	BL470;BL57	person	Gibeon	code+22	
+גִּבְּתֹון	OT	6	5	BL465	person	Gibbethon	code+22	
+גִּבָּר	OT	1	1	BP1310	person	Gibbar	code+22	
+גִּדְגָּד	OT	2	1		person	Gudgoda	code+22	
+גִּדְעֹון	OT	39	37	BP1314	person	Gideon	code+22	
+גִּדְעֹם	OT	1	1	BL471	person	Gidom	code+22	
+גִּדְעֹנִי	OT	5	5	BP1315	person	Gideoni	code+22	
+גִּדֵּל	OT	4	4	BP1312;BP1313	person	Gidel	code+22	
+גִּדַּלְתִּי	OT	2	2	BP1311	person	Gidalti	code+22	
+גִּיחַ	OT	1	1	BL464	person	Giah	code+22	
+גִּיחֹון	OT	6	6	BL473	person	Gihon	code+22	
+גִּינַת	OT	2	2	BP1320	person	Ginath	code+22	
+גִּלְבֹּעַ	OT	8	8	BL474;BL837	person	Gilboa	code+22	
+גִּלְגָּל	OT	40	38	BL476;BL477	person	Gilgal	code+22	
+גִּלְעָד	OT	134	123	BL475;BL838;BL984;BP1317;BP1319	person	Gilead	code+22	
+גִּלֲלַי	OT	1	1	BP1316	person	Gilalai	code+22	
+גִּלֹה	OT	2	2	BL479	person	Giloh	code+22	
+גִּמְזֹו	OT	1	1	BL480	person	Gimzo	code+22	
+גִּנְּתֹוי	OT	1	1	BP1321	person	Ginnethon	code+22	
+גִּנְּתֹון	OT	2	2	BP1321	person	Gineton	code+22	
+גִּשְׁפָּא	OT	1	1	BP1323	person	Gishpa	code+22	
+גִּתַּיִם	OT	2	2	BL481	person	Gitayema	code+22	
+גֵּבִים	OT	1	1	BL450	person	Gebim	code+22	
+גֵּיא מֶלַח	OT	2	2		person	Geymelah	code+22	
+גֵּיחֲזִי	OT	12	12	BP1293	person	Gehazi	code+22	
+גֵּישָׁן	OT	1	1	BP1306	person	Geshan	code+22	
+גֵּרְשֹׁון	OT	17	17	BP1305	person	Gershon	code+22	
+גֵּרְשֹׁם	OT	14	14	BP1302;BP1303;BP1304;BP1305	person	Gershom	code+22	
+גֵּרָא	OT	9	9	BP1298;BP1299;BP1300;BP1301	person	Gera	code+22	
+גֶּבֶר	OT	2	2	BP1286	person	Geber	code+22	
+גֶּבַע	OT	19	19	BL447;BL448;BL466	person	Geba	code+22	
+גֶּדֶר	OT	1	1	BL451	person	Geder	code+22	
+גֶּזֶר	OT	15	14	BL463	person	Gezer	code+22	
+גֶּשֶׁם	OT	3	3	BP1307	person	Gesem	code+22	
+גֶּתֶר	OT	2	2	BP1308	person	Gether	code+22	
+גַּבְרִיאֵל	OT	2	2	BP1261	person	Gabriel	code+22	
+גַּבַּי	OT	1	1	BP1260	person	Gabay	code+22	
+גַּד	OT	1	1		person	Gad	code+22	
+גַּדִּי	OT	1	1	BP1264	person	Gaddi	code+22	
+גַּדִּיאֵל	OT	1	1	BP1265	person	Gaddiel	code+22	
+גַּזָּם	OT	2	2	BP1284	person	Gazzam	code+22	
+גַּחַם	OT	1	1	BP1267	person	Gaham	code+22	
+גַּחַר	OT	2	2	BP1268	person	Gahar	code+22	
+גַּלְעֵד	OT	2	2	BL432	person	Galeed	code+22	
+גַּלִּים	OT	2	2	BL434	person	Gallim	code+22	
+גַּמְלִיאֵל	OT	5	5	BP1276	person	Gamaliel	code+22	
+גַּמָּדִים	OT	1	1	BL435	person	Gammad	code+22	
+גַּעְתָּם	OT	3	3	BP1281	person	Gatam	code+22	
+גַּעַל	OT	9	9	BP1259	person	Gaal	code+22	
+גַּעַשׁ	OT	4	4	BL429	person	Gaash	code+22	
+גַּשְׁמוּ	OT	1	1	BP1307	person	Geshem	code+22	
+גַּת	OT	33	31	BL442	person	Gath	code+22	
+גַּת הַחֵפֶר	OT	1	1		person	Gathaheper	code+22	
+גַּת רִמֹּון	OT	4	4		person	Gatrimon	code+22	
+גָּד	OT	72	69	BP1262;BP1263	person	Gad	code+22	
+גָּדִי	OT	2	2	BP1266	person	Gadi	code+22	
+גָּזֵז	OT	2	1	BP1282	person	Gazez	code+22	
+גָּלְיָת	OT	6	6	BP1327	person	Golyat	code+22	
+גָּלִיל	OT	6	6	BL433	person	Galilee	code+22	curated-additions
+גָּלָל	OT	3	3	BP1273;BP1274	person	Galal	code+22	
+גָּמוּל	OT	1	1	BP1278	person	Gamul	code+22	
+גָּרֵב	OT	3	3	BP1279	person	Gareb	code+22	
+גֹּוב	OT	2	2	BL483	person	Gob	code+22	
+גֹּוג	OT	12	9	BL1205;BP1325;BP1326	person	Gog	code+22	
+גֹּוזָן	OT	5	5	BL492	person	Gozan	code+22	
+גֹּויִם	OT	3	3		person	Goiim	code+22	
+גֹּולָן	OT	4	4	BL486	person	Golan	code+22	
+גֹּמֶר	OT	6	6	BP1328;BP1329	person	Gomer	code+22	
+גֹּעָה	OT	1	1		person	Goata	code+22	
+גֹּשֶׁן	OT	15	14	BL490;BL491	person	Goshen	code+22	
+גּוּנִי	OT	4	4	BP1330;BP1331	person	Guni	code+22	
+גּוּר בָּעַל	OT	1	1		person	Gurbaal	code+22	
+דְּבִיר	OT	1	1	BP995	person	Debir	code+22	
+דְּבִר	OT	12	10	BL325	person	Debira	code+22	
+דְּבֹורָה	OT	10	10	BP996;BP997	person	Deborah	code+22	
+דְּדָן	OT	11	10	BL329;BP998;BP999	person	Dedan	code+22	
+דְּלִילָה	OT	6	6	BP1005	person	Delilah	code+22	
+דְּלָיָה	OT	4	4	BP1002;BP1003;BP970	person	Delaya	code+22	
+דְּלָיָהוּ	OT	3	3	BP1001;BP1004	person	Delaiah	code+22	
+דְּעוּאֵל	OT	4	4		person	Deuel	code+22	
+דִּבְלָה	OT	1	1		person	Diblata	code+22	
+דִּבְלָיִם	OT	1	1	BP1009	person	Diblaim	code+22	
+דִּבְרִי	OT	1	1	BP1010	person	Dibri	code+22	
+דִּי זָהָב	OT	1	1		person	Dizahab	code+22	
+דִּיבֹן	OT	11	11	BL331;BL332;BL333	person	Dibon	code+22	
+דִּימֹון	OT	2	1		person	Dimon	code+22	
+דִּימֹונָה	OT	1	1	BL336	person	Dimonah	code+22	
+דִּינָה	OT	8	8	BP1012	person	Dinah	code+22	
+דִּיפַת	OT	1	1	BP2443	person	Riphath	code+22	
+דִּישָׁן	OT	5	5	BP1015;BP1016	person	Dishan	code+22	
+דִּישֹׁון	OT	7	6	BP1016;BP1017	person	Dishon	code+22	
+דִּלְעָן	OT	1	1	BL334	person	Dilan	code+22	
+דִּמְנָה	OT	1	1	BL335	person	Dimnah	code+22	
+דִּנְהָבָה	OT	2	2	BL337	person	Dinhabah	code+22	
+דִּקְלָה	OT	2	2	BP1011	person	Diklah	code+22	
+דֶּקֶר	OT	1	1		person	Deqer	code+22	
+דַּבֶּשֶׁת	OT	1	1	BL318	person	Dabbesheth	code+22	
+דַּלְפֹון	OT	1	1	BP971	person	Dalphon	code+22	
+דַּמֶּשֶׂק	OT	38	34	BL322	person	Damascus	code+22	
+דַּנָּה	OT	1	1	BL324	person	Dannah	code+22	
+דַּרְדַּע	OT	1	1	BP977	person	Darda	code+22	
+דַּרְמֶשֶׂק	OT	6	6	BL322	person	Damascus	code+22	
+דַּרְקֹון	OT	2	2	BP981	person	Darkon	code+22	
+דָּבְרַת	OT	3	3	BL319	person	Daberath	code+22	
+דָּגֹון	OT	13	7	BP969	person	Dagon	code+22	
+דָּוִד	OT	1075	910	BP994	person	David	code+22	
+דָּן	OT	70	63	BL323;BP973	person	Dan	code+22	
+דָּנִיֵּאל	OT	81	71	BP974;BP975	person	Daniel	code+22	
+דָּפְקָה	OT	2	2	BL340	person	Dophkah	code+22	
+דָּרְיָוֶשׁ	OT	25	25	BP978;BP979;BP980	person	Darius	code+22	
+דָּרַע	OT	1	1	BP976	person	Dara	code+22	
+דָּתָן	OT	10	8	BP982	person	Dathan	code+22	
+דֹּאֵג	OT	6	5	BP1023	person	Doeg	code+22	
+דֹּאר	OT	2	2	BL341	person	Dor	code+22	
+דֹּדָוָהוּ	OT	1	1	BP1019	person	Dodavahu	code+22	
+דֹּדָנִים	OT	1	1		person	Rodanites	code+22	
+דֹּודַי	OT	1	1		person	Dodai	code+22	
+דֹּודֹו	OT	5	5	BP1020;BP1021;BP1022	person	Dodo	code+22	
+דֹּור	OT	5	4	BL341	person	Dor	code+22	
+דֹּתָן	OT	3	2	BL342	person	Dothan	code+22	
+דּוּמָה	OT	3	3	BP1025	person	Dumah	code+22	
+דּוּמֶּשֶׂק	OT	1	1	BL322	person	Dumeseq	code+22	
+דּוּרָא	OT	1	1	BL347	person	Dura	code+22	
+הֲדַד	OT	12	11	BP1338;BP1339	person	Hadad	code+22	
+הֲדַד רִמֹּון	OT	1	1		person	Hadadrimon	code+22	
+הֲדַדְעֶזֶר	OT	21	18	BP1340	person	Hadadezer	code+22	
+הֲדַסָּה	OT	1	1	BP1343	person	Hadassah	code+22	
+הֲדַר	OT	1	1	BP1339	person	Hadad	code+22	
+הֲדֹורָם	OT	4	4	BP102;BP1345	person	Hadoram	code+22	
+הֲמֹונָה	OT	1	1	BL521	person	Hamonah	code+22	
+הֲתָךְ	OT	4	4	BP1452	person	Hatak	code+22	
+הִדַּי	OT	1	1	BP1521	person	Hiddai	code+22	
+הִלֵּל	OT	2	2	BP1530	person	Hillel	code+22	
+הִנֹּם	OT	4	4	BL1207;BL1226	person	Hinnom	code+22	
+הֵגַי	OT	4	3	BP1477	person	Hege	code+22	
+הֵימָם	OT	1	1		person	Hemam	code+22	
+הֵימָן	OT	17	15	BP1488;BP1490	person	Heman	code+22	
+הֵלֶם	OT	1	1	BP1479	person	Helem	code+22	
+הֵנַע	OT	3	3	BL560	person	Hena	code+22	
+הֶבֶל	OT	8	5	BP13	person	Abel	code+22	
+הַגְרִי	OT	6	6	BP1350	person	Hagri	code+22	curated-additions
+הַחִירֹות	OT	1	1		person	Hahirot	code+22	
+הַמְּדָתָא	OT	5	5	BP1362	person	Hammedatha	code+22	
+הַפִּצֵּץ	OT	1	1		person	Happitsets	code+22	
+הַצְלֶלְפֹּונִי	OT	1	1	BP1466	person	Hazzelelponi	code+22	
+הַצֹּבֵבָה	OT	1	1		person	Hatsobeba	code+22	
+הַר חֶרֶס	OT	1	1		person	Harheres	code+22	
+הַרְמֹון	OT	1	1		person	Harmona	code+22	
+הָגָר	OT	12	10	BP1348	person	Hagar	code+22	
+הָם	OT	1	1	BL514	person	Ham	code+22	
+הָמָן	OT	54	45	BP1360	person	Haman	code+22	
+הָרָא	OT	1	1		person	Hara	code+22	
+הָרָן	OT	7	6	BP1407;BP1409	person	Haran	code+22	
+הָרֹאֶה	OT	1	1	BP1421	person	Haroeh	code+22	
+הָרוּם	OT	1	1	BP1423	person	Harum	code+22	
+הָשֵׁם	OT	1	1		person	Hasem	code+22	
+הֹדּוּ	OT	2	2	BL597	person	India	code+22	
+הֹוד	OT	1	1	BP1538	person	Hod	code+22	
+הֹודְוָה	OT	1	1	BP512	person	Hodevah	code+22	
+הֹודִיָּה	OT	6	6	BP1544;BP1545	person	Hodiya	code+22	
+הֹודַוְיָה	OT	3	3	BP1540;BP1541;BP1542	person	Hodaviah	code+22	
+הֹודַוְיָהוּ	OT	1	1		person	Hodawyahu	code+22	
+הֹוהָם	OT	1	1	BP1549	person	Hoham	code+22	
+הֹומָם	OT	1	1	BP1487	person	Homam	code+22	
+הֹושֵׁעַ	OT	16	15	BP1555;BP1559;BP1560;BP1561;BP1729	person	Hoshea	code+22	
+הֹושַׁעְיָה	OT	3	3	BP1556;BP1557	person	Hoshaiah	code+22	
+הֹושָׁמָע	OT	1	1	BP1558	person	Hoshama	code+22	
+הֹותִיר	OT	2	2	BP1564	person	Hotir	code+22	
+הֹר	OT	12	12	BL842;BL843	person	Hor	code+22	
+הֹרָם	OT	1	1	BP1551	person	Horam	code+22	
+וְדָן	OT	1	1	BP744;BP973	person	Wedan	code+22	
+וַיְזָתָא	OT	1	1	BP2935	person	Vaizatha	code+22	
+וַנְיָה	OT	1	1	BP2936	person	Vaniah	code+22	
+וַשְׁתִּי	OT	10	10	BP2937	person	Vashti	code+22	
+וָהֵב	OT	1	1		person	Waheb	code+22	
+וָפְסִי	OT	1	1	BP2938	person	Vophsi	code+22	
+ושׁני֜	OT	1	1		person	Gershom	code+22	
+זְאֵב	OT	6	3	BP3033	person	Zeeb	code+22	
+זְבִינָא	OT	1	1	BP2999	person	Zebina	code+22	
+זְבַדְיָה	OT	6	6	BP2990	person	Zebadya	code+22	
+זְבַדְיָהוּ	OT	3	3	BP2990	person	Zebadyahu	code+22	
+זְבֻל	OT	6	5	BP3001	person	Zebul	code+22	
+זְבוּדָּה	OT	1	1		person	Zebuda	code+22	
+זְבוּלֻן	OT	45	43	BL433;BP2149;BP3002	person	Zebulun	code+22	
+זְכַרְיָה	OT	27	27	BP3010;BP3018;BP3019;BP3025	person	Zechariah	code+22	
+זְכַרְיָהוּ	OT	16	16	BP3010;BP3025	person	Zechariah	code+22	
+זְמִירָה	OT	1	1	BP3037	person	Zemirah	code+22	
+זְרַחְיָה	OT	5	4	BP3047	person	Zerahya	code+22	
+זְרֻבָּבֶל	OT	22	21	BP3054	person	Zerubbabel	code+22	
+זִו	OT	2	2	BL1266	person	Ziv	code+22	
+זִיזָא	OT	2	2	BP3097;BP3098	person	Ziza	code+22	
+זִיזָה	OT	1	1	BP3097	person	Zizah	code+22	
+זִינָא	OT	1	1	BP3090	person	Zina	code+22	
+זִיעַ	OT	1	1	BP3059	person	Zia	code+22	
+זִיף	OT	10	9	BL1266;BL1267;BP3091;BP3092	person	Ziph	code+22	
+זִיפָה	OT	1	1	BP3091;BP3092	person	Ziphah	code+22	
+זִכְרִי	OT	12	12	BP3065;BP3067	person	Zichri	code+22	
+זִלְפָּה	OT	7	7	BP3081	person	Zilpah	code+22	
+זִמְרִי	OT	15	13	BP3087;BP3088;BP3089	person	Zimri	code+22	
+זִמְרָן	OT	2	2	BP3086	person	Zimran	code+22	
+זִמָּה	OT	3	3	BP3084;BP3085	person	Zima	code+22	
+זִפְרֹון	OT	1	1		person	Ziprona	code+22	
+זֵיתָן	OT	1	1	BP3057	person	Zethan	code+22	
+זֵכֶר	OT	1	1	BP2972	person	Zecher	code+22	
+זֵתַר	OT	1	1	BP3058	person	Zethar	code+22	
+זֵתָם	OT	2	2	BP3056	person	Zetam	code+22	
+זֶבַח	OT	12	9	BP2997	person	Zebah	code+22	
+זֶרֶד	OT	4	3	BL1253	person	Zered	code+22	
+זֶרֶשׁ	OT	4	3	BP3049	person	Zeres	code+22	
+זֶרַח	OT	21	21	BL1196;BP3043	person	Zerah	code+22	
+זַבְדִּי	OT	6	6	BP2955;BP2956	person	Zabdi	code+22	
+זַבְדִּיאֵל	OT	2	2	BP2957	person	Zabdiel	code+22	
+זַבַּי	OT	1	1	BP2951	person	Zabbai	code+22	
+זַכָּי	OT	3	3	BP2960	person	Zakay	code+22	
+זַכּוּר	OT	10	10	BP2968	person	Zaccur	code+22	
+זַמְזֻמִּים	OT	1	1		person	Zamzummites	code+22	
+זַעֲוָן	OT	2	2	BP2944	person	Zaavan	code+22	
+זַתּוּא	OT	4	4	BP2986	person	Zatu	code+22	
+זָבָד	OT	8	8	BP2945	person	Zabad	code+22	
+זָבוּד	OT	1	1	BP2959	person	Zabud	code+22	
+זָהַם	OT	1	1	BP2980	person	Zaham	code+22	
+זָזָא	OT	1	1	BP2987	person	Zaza	code+22	
+זָנֹוחַ	OT	5	5	BL1239;BL1240	person	Zanoah	code+22	
+זֹוחֵת	OT	1	1	BP3103	person	Zohet	code+22	
+זֹחֶלֶת	OT	1	1		person	Zohelet	code+22	
+זוּזִים	OT	1	1		person	Zuzim	code+22	
+חֲבַצִּנְיָה	OT	1	1	BP1335	person	Habazziniah	code+22	
+חֲבַקּוּק	OT	2	2	BP1334	person	Habaquq	code+22	
+חֲגָבָה	OT	2	2	BP1347	person	Hagabah	code+22	
+חֲדַד	OT	2	2	BP1339	person	Hadad	code+22	
+חֲדָשָׁה	OT	1	1	BL502	person	Hadashah	code+22	
+חֲוִילָה	OT	7	7	BL534;BP1461;BP1462	person	Havilah	code+22	
+חֲזִיאֵל	OT	1	1	BP1467	person	Haziel	code+22	
+חֲזָאֵל	OT	23	21	BP1463	person	Hazael	code+22	
+חֲזָיָה	OT	1	1	BP1464	person	Hazaya	code+22	
+חֲזֹו	OT	1	1	BP1468	person	Hazo	code+22	
+חֲטִיטָא	OT	2	2	BP1455	person	Hatita	code+22	
+חֲטִיפָא	OT	2	2	BP1454	person	Hatipha	code+22	
+חֲכִילָה	OT	3	3	BL500	person	Hakila	code+22	
+חֲכַלְיָה	OT	2	2	BP1336	person	Hakalya	code+22	
+חֲלִי	OT	1	1	BL510	person	Hali	code+22	
+חֲלַח	OT	3	3	BL508	person	Helah	code+22	
+חֲמָת	OT	36	34	BL516;BL723	person	Hamath	code+22	
+חֲמָת צֹובָא	OT	1	1		person	Hamattsoba	code+22	
+חֲמֹור	OT	13	12	BP1365	person	Hamor	code+22	
+חֲמוּטַל	OT	3	3	BP1368	person	Hamutal	code+22	
+חֲנַמְאֵל	OT	4	4	BP1369	person	Hanamel	code+22	
+חֲנַנְאֵל	OT	4	4	BL1177	person	Hananels	code+22	
+חֲנַנְיָה	OT	26	25	BP1380;BP1382;BP1384;BP1385;BP1386;BP1388;BP1389;BP1390;BP1391;BP1392;BP1393;BP1394;BP1395;BP1397;BP1398	person	Hananiah	code+22	
+חֲנַנְיָהוּ	OT	3	3	BP1386;BP1387;BP1396	person	Hananiah	code+22	
+חֲנָנִי	OT	11	11	BP1379;BP1380;BP1381;BP1382;BP1383;BP1386;BP1391	person	Hanani	code+22	
+חֲנֹוךְ	OT	16	15	BP1192;BP1402;BP1403	person	Enoch	code+22	
+חֲסַדְיָה	OT	1	1	BP1426	person	Hasadya	code+22	
+חֲפָרַיִם	OT	1	1	BL524	person	Hapharaim	code+22	
+חֲצִי הַמְּנֻחֹות	OT	1	1		person	Hatsihamenuhot	code+22	
+חֲצֵרֹות	OT	6	5	BL544	person	Hazeroth	code+22	
+חֲצַר אַדָּר	OT	1	1		person	Hatsaradar	code+22	
+חֲצַר גַּדָּה	OT	1	1		person	Hatsargada	code+22	
+חֲצַר סוּסִים	OT	1	1		person	Hatsarsusim	code+22	
+חֲצַר סוּסָה	OT	1	1		person	Hatsarsusa	code+22	
+חֲצַר עֵינָן	OT	3	3		person	Hatsareynan	code+22	
+חֲצַר עֵינֹון	OT	1	1		person	Hatsareynon	code+22	
+חֲצַר שׁוּעָל	OT	4	4		person	Hatsarsual	code+22	
+חֲצַרְמָוֶת	OT	2	2	BP1465	person	Hazarmaveth	code+22	
+חֲקוּפָא	OT	2	2	BP1356	person	Hakupha	code+22	
+חֲרָדָה	OT	2	2	BL526	person	Haradah	code+22	
+חֲרֹשֶׁת הַגֹּויִם	OT	3	3		person	Harosethagoyim	code+22	
+חֲרוּמַף	OT	1	1	BP1424	person	Harumaph	code+22	
+חֲשַׁבְיָה	OT	12	12	BP1429;BP1430;BP1432;BP1434;BP1435;BP1436;BP1437	person	Hashabiah	code+22	
+חֲשַׁבְיָהוּ	OT	3	3	BP1430;BP1431;BP1433	person	Hashabiah	code+22	
+חֲשַׁבְנְיָה	OT	2	2	BP1439;BP1440	person	Hashabneiah	code+22	
+חֲשַׁבְנָה	OT	1	1	BP1438	person	Shobek	code+22	
+חֲשֻׁבָה	OT	1	1	BP1445	person	Hasuba	code+22	
+חֲשׂוּפָא	OT	2	2	BP1451	person	Hasupha	code+22	
+חֲתַת	OT	1	1	BP1453	person	Hathath	code+22	
+חֳבַיָּה	OT	2	2	BP1333	person	Hobaiah	code+22	
+חֳרֵם	OT	1	1	BL577	person	Horem	code+22	
+חִדֶּקֶל	OT	2	2	BL1163	person	Hiddekel	code+22	
+חִזְקִי	OT	1	1	BP1511	person	Hizki	code+22	
+חִזְקִיָּה	OT	13	11	BP1512;BP1513;BP1514;BP1535	person	Hezekiah	code+22	
+חִזְקִיָּהוּ	OT	74	67	BP1512	person	Hezekiah	code+22	
+חִיאֵל	OT	1	1	BP1522	person	Hiel	code+22	
+חִילֵז	OT	1	1	BL570	person	Ramoth	code+22	
+חִירָה	OT	2	2	BP1531	person	Hirah	code+22	
+חִירָם	OT	32	27	BP1532;BP1533	person	Hiram	code+22	
+חִלְקִיָּה	OT	15	14	BP1523;BP1524;BP1527;BP1528	person	Hilkiah	code+22	
+חִלְקִיָּהוּ	OT	19	18	BP1523;BP1524;BP1526;BP1529	person	Hilkiah	code+22	
+חֵזִיר	OT	2	2	BP1516;BP1517	person	Hezir	code+22	
+חֵילֵךְ	OT	1	1	BP1481	person	Helech	code+22	
+חֵילָם	OT	2	2	BL552	person	Heylam	code+22	
+חֵלֶב	OT	1	1	BP1480	person	Heleb	code+22	
+חֵלֶד	OT	1	1	BP1480	person	Heled	code+22	
+חֵלֶם	OT	1	1		person	Helem	code+22	
+חֵלֶף	OT	1	1	BL556	person	Heleph	code+22	
+חֵלֶק	OT	2	2	BP1481	person	Helek	code+22	
+חֵלֹן	OT	5	5	BP1486	person	Helon	code+22	
+חֵן	OT	1	1		person	Hen	code+22	
+חֵנָדָד	OT	4	4	BP1493;BP1494;BP1495	person	Henadad	code+22	
+חֵפֶר	OT	10	10	BL443;BL561;BP1317;BP1496;BP1497;BP1498	person	Hepher	code+22	
+חֵת	OT	14	12	BP1510	person	Heth	code+22	
+חֶבְרֹון	OT	71	66	BL551;BP1475;BP1476	person	Hebron	code+22	
+חֶבֶר	OT	11	10	BP1469;BP1470;BP1471;BP1473	person	Heber	code+22	
+חֶזְיֹון	OT	1	1	BP1515	person	Hezyon	code+22	
+חֶלְאָה	OT	2	2	BP1478	person	Helah	code+22	
+חֶלְבָּה	OT	1	1	BL553	person	Helbah	code+22	
+חֶלְבֹּון	OT	1	1	BL554	person	Helbon	code+22	
+חֶלְדַּי	OT	2	2	BP1479	person	Heldai	code+22	
+חֶלְקַי	OT	1	1	BP1485	person	Helkai	code+22	
+חֶלְקַת	OT	2	2	BL558	person	Helqat	code+22	
+חֶלְקַת הַצּוּרִים	OT	1	1		person	Helqathatsurim	code+22	
+חֶלֶץ	OT	5	4	BP1482;BP1483	person	Helez	code+22	
+חֶמְדָּן	OT	1	1	BP1217;BP1492	person	Hemdan	code+22	
+חֶסֶד	OT	1	1		person	Hesed	code+22	
+חֶפְצִי בָהּ	OT	1	1		person	Heptsibah	code+22	
+חֶצְרַי	OT	1	1	BP1518	person	Hezro	code+22	
+חֶצְרֹו	OT	1	1		person	Hezro	code+22	
+חֶצְרֹון	OT	18	17	BL568;BP1519;BP1520	person	Hezron	code+22	
+חֶרְמֹון	OT	13	13	BL564;BL841	person	Hermon	code+22	
+חֶרֶשׁ	OT	1	1	BP1500	person	Heresh	code+22	
+חֶרֶת	OT	1	1	BL563	person	Hereth	code+22	
+חֶשְׁבֹּון	OT	38	37	BL565	person	Heshbon	code+22	
+חֶשְׁמֹון	OT	1	1	BL566	person	Heshmon	code+22	
+חֶתְלֹן	OT	2	2	BL567	person	Hethlon	code+22	
+חַגִּי	OT	3	2	BP1351	person	Haggi	code+22	curated-additions
+חַגִּיָּה	OT	1	1	BP1352	person	Amaziah	code+22	
+חַגִּית	OT	5	5	BP1353	person	Hagit	code+22	
+חַגַּי	OT	11	11	BP1349	person	Haggai	code+22	
+חַדְלָי	OT	1	1	BP1344	person	Hadlai	code+22	
+חַדְרָךְ	OT	1	1	BL504	person	Hadrach	code+22	
+חַוְרָן	OT	2	2	BL532	person	Hawran	code+22	
+חַוָּה	OT	2	2	BP1231	person	Eve	code+22	
+חַטִּיל	OT	2	2	BP1456	person	Hattil	code+22	
+חַטּוּשׁ	OT	5	5	BP1457;BP1459;BP1460	person	Hattus	code+22	
+חַכְמֹונִי	OT	2	2	BP1337	person	Hachmoni	code+22	
+חַלְחוּל	OT	1	1	BL509	person	Halhul	code+22	
+חַמְרָן	OT	1	1	BP1217	person	Hamran	code+22	
+חַמַּת	OT	2	2	BL518	person	Hammath	code+22	
+חַמֹּון	OT	2	2	BL519	person	Hammon	code+22	
+חַמֹּת דֹּאר	OT	1	1		person	Hamotdor	code+22	
+חַמּוּאֵל	OT	1	1	BP1366	person	Hammuel	code+22	
+חַנִּיאֵל	OT	2	2	BP1399;BP1401	person	Hanniel	code+22	
+חַנָּה	OT	13	11	BP1400	person	Hannah	code+22	
+חַנָּתֹן	OT	1	1	BL523	person	Hannathon	code+22	
+חַסְרָה	OT	1	1		person	Hasrah	code+22	
+חַצְצֹן תָּמָר	OT	2	2		person	Hatsatson-tamar	code+22	
+חַרְבֹונָא	OT	1	1	BP1410	person	Harbona	code+22	
+חַרְבֹונָה	OT	1	1	BP1411	person	Harbonah	code+22	
+חַרְהֲיָה	OT	1	1	BP1413	person	Harhaiah	code+22	
+חַרְחַס	OT	1	1	BP1414	person	Harhas	code+22	
+חַרְחוּר	OT	2	2	BP1415	person	Harhur	code+22	
+חַרְנֶפֶר	OT	1	1	BP1420	person	Harnepher	code+22	
+חַרְשָׁא	OT	2	2	BP1422	person	Harsha	code+22	
+חַשְׁבַּדָּנָה	OT	1	1	BP1441;BP1447	person	Hash	code+22	
+חַשְׁמֹנָה	OT	2	2	BL531	person	Hashmonah	code+22	
+חַשּׁוּב	OT	5	5	BP1442;BP1443;BP1444;BP1450	person	Hasub	code+22	
+חָבֹור	OT	3	3	BL499	person	Habor	code+22	
+חָגְלָה	OT	4	4	BP1548	person	Hoglah	code+22	
+חָגָב	OT	1	1	BP1346	person	Hagab	code+22	
+חָדִיד	OT	3	3	BL503	person	Hadid	code+22	
+חָם	OT	16	15	BP1359	person	Ham	code+22	
+חָמוּל	OT	3	3	BP1367	person	Hamul	code+22	
+חָנֵס	OT	1	1	BL522	person	Hanes	code+22	
+חָנָן	OT	12	12	BP1370;BP1371;BP1372;BP1373;BP1374;BP1375;BP1376;BP1377;BP1378	person	Hanan	code+22	
+חָנוּן	OT	11	10	BP1404;BP1405;BP1406	person	Hanun	code+22	
+חָפְנִי	OT	5	5	BP1550	person	Hophni	code+22	
+חָפְרַע	OT	1	1	BP2333	person	Hopra	code+22	
+חָצֵר	OT	1	1		person	Hatser	code+22	
+חָצֹור	OT	18	17	BL545;BL546;BL547;BL548	person	Hazor	code+22	
+חָצֹור חֲדַתָּה	OT	1	1	BL547	person	Hatsorhadata	code+22	
+חָרְמָה	OT	9	9	BL580	person	Hormah	code+22	
+חָרִיף	OT	2	2	BP1419	person	Harip	code+22	
+חָרִם	OT	11	11	BP1416;BP1417;BP1418	person	Harim	code+22	
+חָרֵף	OT	1	1	BP1412	person	Harep	code+22	
+חָרָן	OT	12	11	BP1407;BP1408	person	Haran	code+22	
+חָרוּץ	OT	1	1	BP1425	person	Haruz	code+22	
+חָשֻׁם	OT	5	5	BP1441;BP1446;BP1447	person	Hasum	code+22	
+חֹבָב	OT	2	2	BP1537	person	Hobab	code+22	
+חֹדֶשׁ	OT	1	1	BP1543	person	Hodesh	code+22	
+חֹובָה	OT	1	1	BL571	person	Hobah	code+22	
+חֹותָם	OT	2	2	BP1562;BP1563	person	Hotham	code+22	
+חֹלֹן	OT	3	3	BL572;BL573	person	Holon	code+22	
+חֹסָה	OT	5	5	BL583;BP1554	person	Hosah	code+22	
+חֹר הַגִּדְגָּד	OT	2	2		person	Horhagidgad	code+22	
+חֹרְשָׁה	OT	4	4		person	Horesas	code+22	
+חֹרִי	OT	3	3	BP1552;BP1553	person	Hori	code+22	
+חֹרֵב	OT	17	17	BL576;BL844	person	Horeb	code+22	
+חֹרֹונָיִם	OT	4	4	BL581	person	Horonayim	code+22	
+חֻבָּה	OT	1	1		person	Huba	code+22	
+חֻלְדָּה	OT	2	2	BP1567	person	Huldah	code+22	
+חֻמְטָה	OT	1	1	BL588	person	Humtah	code+22	
+חֻפִּים	OT	3	3	BP1569	person	Huppites	code+22	
+חֻפָּה	OT	1	1	BP1568	person	Huppah	code+22	
+חֻקֹּק	OT	1	1		person	Huqoqa	code+22	
+חֻשִׁם	OT	1	1	BP1579	person	Husim	code+22	
+חֻשָׁם	OT	4	4	BP1578	person	Husham	code+22	
+חוּל	OT	2	2	BP1565	person	Hul	code+22	
+חוּפָם	OT	1	1		person	Hupham	code+22	
+חוּקֹק	OT	1	1	BL587	person	Huqoq	code+22	
+חוּר	OT	16	16	BP1571;BP1573;BP1574	person	Hur	code+22	
+חוּרִי	OT	1	1	BP1576	person	Huri	code+22	
+חוּרַי	OT	1	1		person	Hurai	code+22	
+חוּרָם	OT	3	3	BP1533;BP1575	person	Huram	code+22	
+חוּשִׁים	OT	3	3	BP1579;BP1580	person	Hushim	code+22	
+חוּשַׁי	OT	14	13	BP1577	person	Hushai	code+22	
+חוּשָׁה	OT	1	1		person	Husa	code+22	
+טְבַלְיָהוּ	OT	1	1	BP2833	person	Tebaliah	code+22	
+טְלָאִים	OT	1	1	BL1144	person	Telaim	code+22	
+טִבְחַת	OT	1	1	BL1162	person	Tibhath	code+22	
+טֵבֵת	OT	1	1		person	Tebeth	code+22	
+טֶבַח	OT	1	1	BP2832	person	Tebah	code+22	
+טֶלֶם	OT	2	2	BL1146;BP2836	person	Telem	code+22	
+טַבְרִמֹּן	OT	1	1		person	Tabrimon	code+22	
+טַבָּעֹות	OT	2	2	BP2778	person	Tabbaoth	code+22	
+טַבָּת	OT	1	1	BL1126	person	Tabat	code+22	
+טַלְמֹון	OT	5	5	BP2791	person	Talmon	code+22	
+טָבְאֵל	OT	2	2	BP2779;BP2780	person	Tabeel	code+22	
+טָפַת	OT	1	1	BP2796	person	Taphath	code+22	
+טֹוב	OT	4	4	BL1172	person	Tob	code+22	
+טֹוב אֲדֹנִיָּה	OT	1	1	BP98	person	Tobadoniya	code+22	
+טֹובִיָּה	OT	17	16	BP2872;BP2874	person	Tobiah	code+22	
+טֹובִיָּהוּ	OT	1	1	BP2874	person	Tobiyahu	code+22	
+יְאָתְרַי	OT	1	1	BP746	person	Zephaniah	code+22	
+יְאֹר	OT	45	32	BL259	person	Nile	code+22	curated-additions
+יְבֶרֶכְיָהוּ	OT	1	1	BP747	person	Jeberekiah	code+22	
+יְבוּס	OT	4	4	BL629	person	Yebus	code+22	
+יְדִידְיָהּ	OT	1	1		person	Jedidiah	code+22	
+יְדִידָה	OT	1	1	BP761	person	Jedidah	code+22	
+יְדִיעֲאֵל	OT	6	6	BP757;BP758;BP759;BP760	person	Jediael	code+22	
+יְדַעְיָה	OT	11	11	BP752;BP755;BP756	person	Jedaiah	code+22	
+יְדָיָה	OT	2	2	BP751;BP752	person	Jedaiah	code+22	
+יְדוּתוּן	OT	17	14	BP762	person	Jeduthun	code+22	curated-additions
+יְהַלֶּלְאֵל	OT	2	2	BP764;BP765	person	Jehallelel	code+22	
+יְהֹואָחָז	OT	20	19	BP121;BP784	person	Jehoahaz	code+22	
+יְהֹואָשׁ	OT	17	16	BP1631;BP1632	person	Yehoas	code+22	
+יְהֹוזָבָד	OT	4	4	BP812;BP813;BP814	person	Yhozabad	code+22	
+יְהֹוחָנָן	OT	9	9	BP1673;BP1674;BP785;BP786;BP787;BP788;BP789;BP790	person	Jehohanan	code+22	
+יְהֹויָדָע	OT	51	48	BP792;BP793;BP794;BP796	person	Jehoiada	code+22	
+יְהֹויָכִין	OT	10	8	BP791	person	Yehoyakin	code+22	
+יְהֹויָקִים	OT	37	37	BP3031	person	Jehoiakim	code+22	
+יְהֹויָרִיב	OT	2	2	BP797	person	Jehoiarib	code+22	
+יְהֹונָדָב	OT	8	7	BP1688;BP799	person	Yehonadab	code+22	
+יְהֹונָתָן	OT	82	73	BP1691;BP1692;BP1693;BP1700;BP800;BP801;BP802	person	Jonathan	code+22	
+יְהֹוסֵף	OT	1	1	BP1714	person	Israel	code+22	
+יְהֹועַדָּה	OT	2	1	BP782	person	Jehoaddah	code+22	
+יְהֹועַדָּן	OT	2	2	BP783	person	Yehoadan	code+22	
+יְהֹוצָדָק	OT	8	8	BP815	person	Yehotsadaq	code+22	
+יְהֹורָם	OT	29	26	BP803;BP804;BP805	person	Jehoram	code+22	
+יְהֹושֶׁבַע	OT	1	1	BP811	person	Jehosheba	code+22	
+יְהֹושַׁבְעַת	OT	2	1	BP811	person	Jehoshabeath	code+22	
+יְהֹושָׁפָט	OT	84	75	BP806;BP807;BP808;BP809	person	Jehoshaphat	code+22	
+יְהֹושֻׁעַ	OT	218	199	BP1727;BP1728;BP1729	person	Joshua	code+22	
+יְהוָה	OT	6828	5788	BP1324;BP7000;BP7100	person	LORD	code+22	
+יְהוּד	OT	8	7	BL632;BL657	person	Jehud	code+22	
+יְהוּדִי	OT	4	3	BP823	person	Yehudi	code+22	
+יְהוּדִית	OT	1	1	BP1761	person	Judith	code+22	
+יְהוּדָה	OT	819	754	BL657;BP1542;BP1750;BP1751;BP1752;BP1753;BP1754	person	Judah	code+22	
+יְהוּכַל	OT	1	1	BP822	person	Jehucal	code+22	
+יְזִיאֵל	OT	1	1	BP1608	person	Jeziel	code+22	
+יְזַנְיָה	OT	1	1	BP667	person	Jezaniah	code+22	
+יְזַנְיָהוּ	OT	1	1	BP667	person	Yzanyahu	code+22	
+יְחִזְקִיָּה	OT	3	3	BP1512;BP1514	person	Hezekiah	code+22	
+יְחִזְקִיָּהוּ	OT	41	39	BP1512;BP781	person	Hezekiah	code+22	
+יְחִיָּה	OT	1	1		person	Yhiya	code+22	
+יְחִיאֵל	OT	14	14	BP770;BP771;BP772;BP773;BP775;BP776;BP777;BP778;BP779;BP780	person	Jehiel	code+22	
+יְחֶזְקֵאל	OT	3	3	BP1237;BP768	person	Yhezqel	code+22	
+יְטוּר	OT	3	3	BL641	person	Jetur	code+22	
+יְכָלְיָהוּ	OT	2	2	BP750	person	Jecoliah	code+22	
+יְכָנְיָה	OT	5	5	BP791	person	Yekonya	code+22	
+יְכָנְיָהוּ	OT	1	1	BP791	person	Jeconiah	code+22	
+יְכֹונְיָה	OT	1	1	BP791	person	Yekonya	code+22	
+יְמִימָה	OT	1	1	BP837	person	Yemima	code+22	
+יְמוּאֵל	OT	2	2	BP838	person	Jemuel	code+22	
+יְעִיאֵל	OT	13	12	BP826;BP827;BP828;BP829;BP831;BP832;BP833	person	Yeiel	code+22	
+יְעָרִים	OT	1	1	BL845	person	Jearim	code+22	
+יְעוּאֵל	OT	1	1	BP912	person	Jeuel	code+22	
+יְעוּץ	OT	1	1	BP1604	person	Jeuz	code+22	
+יְעוּשׁ	OT	9	9	BP1601;BP1602;BP825;BP913	person	Jeush	code+22	
+יְפֻנֶּה	OT	16	16	BP840;BP841	person	Jephunneh	code+22	
+יְקַבְצְאֵל	OT	1	1	BL633	person	Yqabtseel	code+22	
+יְקַמְיָה	OT	3	2	BP749;BP835	person	Jekamiah	code+22	
+יְקַמְעָם	OT	2	2	BP834	person	Jekameam	code+22	
+יְקוּתִיאֵל	OT	1	1	BP836	person	Yequtiel	code+22	
+יְרִיָּה	OT	1	1	BP860	person	Jerijah	code+22	
+יְרִיָּהוּ	OT	2	2	BP860	person	Jeriah	code+22	
+יְרִיאֵל	OT	1	1	BP862	person	Jeriel	code+22	
+יְרִיבַי	OT	1	1	BP861	person	Jeribai	code+22	
+יְרִיחֹוֿ יְרִחֹו	OT	57	53	BL1210;BL634	person	Jericho	code+22	
+יְרִימֹות	OT	7	7	BP864;BP866;BP867;BP870	person	Yrimot	code+22	
+יְרִיעֹות	OT	1	1	BP871	person	Jerioth	code+22	
+יְרֵמַי	OT	1	1	BP847	person	Jeremai	code+22	
+יְרֵמֹות	OT	6	6	BP859	person	Jeremoth	code+22	
+יְרַחְמְאֵל	OT	8	8	BP843;BP844;BP845	person	Jerahmeel	code+22	
+יְרֹחָם	OT	10	10	BP874;BP875;BP876;BP877;BP878;BP879;BP880	person	Yeroham	code+22	
+יְרֻבֶּשֶׁת	OT	1	1	BP881	person	Jerubbesheth	code+22	
+יְרֻבַּעַל	OT	14	13	BP573	person	Jerubbaal	code+22	
+יְרוּאֵל	OT	1	1	BL635	person	Jeruel	code+22	
+יְרוּשְׁלֶם	OT	26	25	BL636	person	Jerusalem	code+22	
+יְרוּשָׁא	OT	2	2	BP882	person	Yerusa	code+22	
+יְרוּשָׁלִַם	OT	643	600	BL636	person	Jerusalem	code+22	
+יְשִׁימֹן	OT	6	6	BL500	person	Yeshimon	code+22	
+יְשִׁישַׁי	OT	1	1	BP890	person	Jeshishai	code+22	
+יְשַׁעְיָה	OT	4	4	BP883;BP884;BP886;BP887	person	Ysaya	code+22	
+יְשַׁעְיָהוּ	OT	35	35	BP617;BP885	person	Isaiah	code+22	
+יְשָׁנָה	OT	1	1	BL638	person	Yesana	code+22	
+יְשֹׁוחָיָה	OT	1	1	BP891	person	Jeshohaiah	code+22	
+יְשֻׁרוּן	OT	4	4		person	Jeshurun	code+22	
+יְשִׂימִאֵל	OT	1	1	BP902	person	Jesimiel	code+22	
+יְשַׂרְאֵלָה	OT	1	1		person	Jesarelah	code+22	
+יְתֵת	OT	2	2	BP910	person	Jetheth	code+22	
+יִבְחָר	OT	3	3	BP1584	person	Ibhar	code+22	
+יִבְלְעָם	OT	3	3	BL589	person	Ibleam	code+22	
+יִבְנְיָה	OT	1	1	BP1585	person	Ibneiah	code+22	
+יִבְנִיָּה	OT	1	1	BP1585	person	Ibnijah	code+22	
+יִבְשָׂם	OT	1	1	BP1614	person	Ibsam	code+22	
+יִגְאָל	OT	3	3	BP1598;BP595	person	Igal	code+22	
+יִגְדַּלְיָהוּ	OT	1	1	BP1600	person	Igdaliah	code+22	
+יִדְאֲלָה	OT	1	1	BL591	person	Idalah	code+22	
+יִדְבָּשׁ	OT	1	1	BP1590	person	Idbash	code+22	
+יִדְלָף	OT	1	1	BP1615	person	Jidlaph	code+22	
+יִדֹּו	OT	1	1	BP1594	person	Yido	code+22	
+יִזְלִיאָה	OT	1	1	BP1609	person	Izliah	code+22	
+יִזְרְעֶאל	OT	36	32	BL1211;BL642;BL643;BL644;BP1612	person	Jezreel	code+22	
+יִזְרַחְיָה	OT	3	2	BP1611;BP659	person	Yizrahya	code+22	
+יִזִּיָּה	OT	1	1	BP901	person	Izziah	code+22	
+יִמְלָא	OT	4	4	BP597	person	Yimla	code+22	
+יִמְנָה	OT	5	4	BP1616;BP602	person	Imnah	code+22	
+יִמְנָע	OT	1	1	BP601	person	Imna	code+22	
+יִמְרָה	OT	1	1	BP603	person	Imrah	code+22	
+יִסְכָּה	OT	1	1	BP618	person	Iscah	code+22	
+יִסְמַכְיָהוּ	OT	1	1	BP642	person	Ismachiah	code+22	
+יִפְדְיָה	OT	1	1	BP606	person	Iphdeiah	code+22	
+יִפְתַּח אֵל	OT	2	2		person	Yiptahel	code+22	
+יִפְתָּח	OT	30	26	BL598;BP839	person	Iphtah	code+22	
+יִצְהָר	OT	9	9	BP658	person	Izhar	code+22	
+יִצְחָק	OT	108	101	BP616	person	Isaac	code+22	
+יִרְאִיָּיה	OT	2	2	BP614	person	Irijah	code+22	
+יִרְאֹון	OT	1	1	BL1233	person	Iron	code+22	
+יִרְמְיָה	OT	18	17	BP849;BP850;BP851;BP853;BP854	person	Jeremiah	code+22	
+יִרְמְיָהוּ	OT	129	116	BP848;BP852;BP853;BP855	person	Jeremiah	code+22	
+יִרְפְּאֵל	OT	1	1	BL599	person	Irpeel	code+22	
+יִשְׁבִּי	OT	1	1	BP621	person	Yisbi	code+22	
+יִשְׁבָּח	OT	1	1	BP619	person	Ishbah	code+22	
+יִשְׁבָּק	OT	2	2	BP620	person	Ishbak	code+22	
+יִשְׁוִי	OT	5	4	BP641;BP648	person	Ishvi	code+22	curated-additions
+יִשְׁוָה	OT	2	2	BP640	person	Ishvah	code+22	
+יִשְׁמְרַי	OT	1	1	BP637	person	Ishmerai	code+22	
+יִשְׁמַעְיָה	OT	1	1		person	Yismaya	code+22	
+יִשְׁמַעְיָהוּ	OT	1	1	BP636	person	Ishmaiah	code+22	
+יִשְׁמָא	OT	1	1	BP629	person	Ishma	code+22	
+יִשְׁמָעֵאל	OT	48	44	BP630;BP631;BP633;BP634;BP635	person	Ishmael	code+22	
+יִשְׁעִי	OT	5	4	BP623;BP624;BP625;BP626	person	Yisi	code+22	
+יִשְׁפָּה	OT	1	1	BP644	person	Ishpah	code+22	
+יִשְׁפָּן	OT	1	1	BP639	person	Ishpan	code+22	
+יִשַׁי	OT	42	39	BP903	person	Jesse	code+22	
+יִשִּׁיָּה	OT	6	5	BP627;BP628;BP647;BP901	person	Isshiah	code+22	
+יִשִּׁיָּהוּ	OT	1	1	BP900	person	Jerimoth	code+22	
+יִשְׂחָק	OT	4	4	BP616	person	Yishaq	code+22	
+יִשְׂרָאֵל	OT	2514	2238	BL491;BP1324;BP682	person	Israel	code+22	
+יִשָּׂשׂכָר	OT	43	40	BP3002;BP645;BP646	person	Issachar	code+22	
+יִתְלָה	OT	1	1	BL602	person	Ithlah	code+22	
+יִתְמָה	OT	1	1	BP652	person	Ithmah	code+22	
+יִתְנָן	OT	1	1	BL603	person	Ithnan	code+22	
+יִתְרְעָם	OT	2	2	BP655	person	Ithream	code+22	
+יִתְרָא	OT	1	1	BP907	person	Ithra	code+22	
+יִתְרָן	OT	3	3	BP653;BP654	person	Ithran	code+22	
+יִתְרֹו	OT	9	9		person	Jethro	code+22	
+יֵהוּא	OT	58	54	BP816;BP817;BP818;BP819;BP820	person	Jehu	code+22	
+יֵצֶר	OT	3	3	BP1606	person	Jezer	code+22	
+יֵשֶׁר	OT	1	1	BP889	person	Jesher	code+22	
+יֵשׁוּעַ	OT	30	30	BL640;BP892;BP893;BP894;BP895;BP896;BP898;BP899	person	Jeshua	code+22	
+יֶחְדְּיָהוּ	OT	2	2	BP766;BP767	person	Jehdeiah	code+22	
+יֶעְדֹּו	OT	1	1		person	Yedo	code+22	
+יֶפֶת	OT	11	11	BP726	person	Japheth	code+22	
+יֶרֶד	OT	7	7	BP730;BP846	person	Jared	code+22	
+יֶרַח	OT	2	2	BP842	person	Jerah	code+22	
+יֶשֶׁבְאָב	OT	1	1	BP888	person	Jeshebeab	code+22	
+יֶתֶר	OT	9	8	BP906;BP907;BP908;BP909	person	Jether	code+22	
+יַאֲזַנְיָה	OT	2	2	BP668;BP670	person	Jaazaniah	code+22	
+יַאֲזַנְיָהוּ	OT	2	2	BP667;BP669	person	Jaazaniah	code+22	
+יַבְנְאֵל	OT	2	2	BL613;BL614	person	Jabneel	code+22	
+יַבְנֵה	OT	1	1	BL615	person	Jabneh	code+22	
+יַבֹּק	OT	7	7	BL609	person	Jabbok	code+22	
+יַדַּי	OT	1	1		person	Yaday	code+22	
+יַדּוּעַ	OT	3	3	BP686;BP687	person	Yadua	code+22	
+יַהַץ	OT	2	2	BL617	person	Yahats	code+22	
+יַחְדִּיאֵל	OT	1	1	BP702	person	Jahdiel	code+22	
+יַחְדֹּו	OT	1	1	BP703	person	Jahdo	code+22	
+יַחְזְיָה	OT	1	1	BP695	person	Jahzeiah	code+22	
+יַחְזֵרָה	OT	1	1	BP707	person	Jahzerah	code+22	
+יַחְלְאֵל	OT	2	2	BP704	person	Jahleel	code+22	
+יַחְמַי	OT	1	1	BP705	person	Jahmai	code+22	
+יַחְצְאֵל	OT	2	2	BP706	person	Jahzeel	code+22	
+יַחֲזִיאֵל	OT	6	6	BP696;BP697;BP698;BP699;BP700	person	Jahaziel	code+22	
+יַחֲצִיאֵל	OT	1	1	BP706	person	Jahziel	code+22	
+יַחַת	OT	8	7	BP690;BP692;BP693;BP694	person	Yahat	code+22	
+יַמְלֵךְ	OT	1	1	BP723	person	Jamlech	code+22	
+יַעְבֵּץ	OT	4	3	BL612;BP675	person	Yabets	code+22	
+יַעְזֵר	OT	13	12	BL628	person	Jazer	code+22	
+יַעְכָּן	OT	1	1	BP678	person	Yakan	code+22	
+יַעְלָה	OT	2	2	BP661	person	Jaala	code+22	
+יַעְלָם	OT	4	4	BP662	person	Jalam	code+22	
+יַעְנַי	OT	1	1	BP663	person	Jaanai	code+22	
+יַעְרָה	OT	2	1	BP661	person	Jarah	code+22	
+יַעֲזִיָּהוּ	OT	2	2	BP671	person	Jaaziah	code+22	
+יַעֲזִיאֵל	OT	1	1	BP672	person	Yaaziel	code+22	
+יַעֲקָן	OT	1	1	BP179	person	Akan	code+22	
+יַעֲקֹב	OT	349	319	BP682	person	Jacob	code+22	
+יַעֲקֹבָה	OT	1	1	BP660	person	Jaakobah	code+22	
+יַעֲרֵי	OT	1	1		person	Yarey	code+22	
+יַעֲרֶשְׁיָה	OT	1	1	BP731	person	Jaareshiah	code+22	
+יַעֲשִׂיאֵל	OT	2	2	BP666;BP741	person	Yaasiel	code+22	
+יַעֲשַׂי	OT	1	1		person	Yaasay	code+22	
+יַעַר	OT	1	1		person	Jaar	code+22	
+יַפְלֵט	OT	3	2	BP729	person	Japhlet	code+22	
+יַרְדֵּן	OT	182	164	BL653;BL654	person	Jordan	code+22	
+יַרְחָע	OT	2	2	BP732	person	Jarha	code+22	
+יַרְמוּת	OT	7	7	BL624;BL625	person	Jarmuth	code+22	
+יַרְקֹון	OT	1	1		person	Yarqon	code+22	
+יַתְנִיאֵל	OT	1	1	BP743	person	Jathniel	code+22	
+יַתִּר	OT	4	4	BL626	person	Jattir	code+22	
+יָאִיר	OT	12	10	BL535;BL619;BP708;BP709;BP710	person	Jair	code+22	
+יָבִין	OT	8	7	BP676;BP677	person	Jabin	code+22	
+יָבֵישׁ	OT	24	21	BL610;BL611;BP674	person	Yabeys	code+22	
+יָבָל	OT	1	1	BP673	person	Jabal	code+22	
+יָגְבֳּהָה	OT	2	2	BL645	person	Yogboha	code+22	
+יָגְלִי	OT	1	1	BP1663	person	Jogli	code+22	
+יָגוּר	OT	1	1	BL616	person	Jagur	code+22	
+יָדָע	OT	2	2	BP684	person	Jada	code+22	
+יָדֹון	OT	1	1	BP688	person	Jadon	code+22	
+יָהְדָּי	OT	1	1	BP701	person	Jahdai	code+22	
+יָהְצָה	OT	7	7		person	Yahetsa	code+22	
+יָהּ	OT	49	45	BP1324;BP7000	person	LORD	code+22	
+יָוָן	OT	11	11	BL495;BP744	person	Javan	code+22	
+יָזִיז	OT	1	1	BP745	person	Yaziz	code+22	
+יָטְבָה	OT	1	1	BL655	person	Jotbah	code+22	
+יָטְבָתָה	OT	3	3	BL656	person	Jotbathah	code+22	
+יָכִין	OT	8	8	BP679;BP680	person	Jachin	code+22	
+יָלֹון	OT	1	1	BP715	person	Jalon	code+22	
+יָמִין	OT	6	6	BP720;BP721;BP722	person	Jamin	code+22	
+יָנֹוחַ	OT	1	1	BL622	person	Yanoah	code+22	
+יָנֹוחָה	OT	2	2		person	Yanoha	code+22	
+יָנוּם	OT	1	1		person	Janim	code+22	
+יָעִיר	OT	1	1		person	Yair	code+22	
+יָעֵל	OT	6	6	BP689	person	Jael	code+22	
+יָפִיעַ	OT	5	5	BL623;BP727;BP728	person	Japhia	code+22	
+יָפֹו	OT	4	4	BL652	person	Joppa	code+22	
+יָקְדְעָם	OT	1	1	BL646	person	Jokdeam	code+22	
+יָקְטָן	OT	6	6	BP1686	person	Joktan	code+22	
+יָקְמְעָם	OT	2	2	BL648	person	Yoqmoams	code+22	
+יָקְנְעָם	OT	3	3	BL649	person	Jokneam	code+22	
+יָקְשָׁן	OT	4	3	BP1685	person	Jokshan	code+22	
+יָקְתְאֵל	OT	2	2	BL650;BL651	person	Joktheel	code+22	
+יָקִים	OT	2	2	BP713;BP714	person	Jakim	code+22	
+יָקֶה	OT	1	1	BP712	person	Yaqeh	code+22	
+יָרְקֳעָם	OT	1	1		person	Jorkeam	code+22	
+יָרִיב	OT	3	3	BP733;BP734	person	Jarib	code+22	
+יָרֵב	OT	2	2		person	Yareb	code+22	
+יָרָבְעָם	OT	104	95	BP872;BP873	person	Jeroboam	code+22	
+יָרֹוחַ	OT	1	1	BP735	person	Jaroah	code+22	
+יָשְׁבְּקָשָׁה	OT	2	2	BP1726	person	Yosbeqasa	code+22	
+יָשֵׁן	OT	1	1	BP736	person	Jashen	code+22	
+יָשָׁבְעָם	OT	3	3	BP738;BP739	person	Yosobam	code+22	
+יָשֻׁבִי לָחֶם	OT	1	1		person	Yasubilahem	code+22	
+יָשׁוּב	OT	3	3	BP740	person	Jashub	code+22	
+יֹאשִׁיָּה	OT	1	1	BP1730	person	Josiah	code+22	
+יֹאשִׁיָּהוּ	OT	52	47	BP1730	person	Josiah	code+22	
+יֹואֵל	OT	19	19	BP1647;BP1648;BP1649;BP1650;BP1651;BP1652;BP1653;BP1654;BP1655;BP1656;BP1657;BP1658;BP1659	person	Joel	code+22	
+יֹואָב	OT	145	124	BP1618;BP1620	person	Joab	code+22	
+יֹואָח	OT	11	10	BP1621;BP1622;BP1623;BP1625;BP1627	person	Joah	code+22	
+יֹואָחָז	OT	4	4	BP1625;BP1627;BP784	person	Yoahaz	code+22	
+יֹואָשׁ	OT	47	41	BP1630;BP1631;BP1632;BP1633;BP1635	person	Joash	code+22	
+יֹוב	OT	1	1	BP1638	person	Job	code+22	
+יֹובָב	OT	9	9	BP1640;BP1641;BP1643;BP1644	person	Jobab	code+22	
+יֹוזָבָד	OT	11	10	BP1737;BP1738;BP1739;BP1740;BP1741;BP1742;BP1743;BP1745	person	Yozabad	code+22	
+יֹוחָא	OT	2	2	BP1664;BP1665	person	Joha	code+22	
+יֹוחָנָן	OT	24	24	BP1666;BP1667;BP1669;BP1670;BP1672;BP1673;BP1675	person	Johanan	code+22	
+יֹויָדָע	OT	5	5	BP1680;BP792	person	Yoyada	code+22	
+יֹויָכִין	OT	1	1	BP791	person	Jehoiachin	code+22	
+יֹויָקִים	OT	4	3	BP1681	person	Yoyaqim	code+22	
+יֹויָרִיב	OT	5	5	BP1682	person	Yoyarib	code+22	
+יֹוכֶבֶד	OT	2	2	BP1645	person	Jochebed	code+22	
+יֹונָדָב	OT	7	6	BP1688;BP799	person	Jonadab	code+22	
+יֹונָה	OT	19	17	BP1689	person	Jonah	code+22	
+יֹונָתָן	OT	42	35	BP1691;BP1692;BP1693;BP1694;BP1695;BP1696;BP1697;BP1698;BP1699	person	Jonathan	code+22	
+יֹוסִפְיָה	OT	1	1	BP1733	person	Josiphiah	code+22	
+יֹוסֵף	OT	213	193	BL490;BP1710;BP1711;BP1712;BP1713;BP1714	person	Joseph	code+22	
+יֹועֵאלָה	OT	1	1	BP1661	person	Yoela	code+22	
+יֹועֵד	OT	1	1	BP1646	person	Joed	code+22	
+יֹועֶזֶר	OT	1	1	BP1662	person	Shemariah	code+22	
+יֹועָשׁ	OT	2	2	BP1634;BP1636	person	Yoas	code+22	
+יֹוצָדָק	OT	5	5	BP1747	person	Jozadak	code+22	
+יֹוקִים	OT	1	1	BP1684	person	Yoqim	code+22	
+יֹורַי	OT	1	1	BP1704	person	Yoray	code+22	
+יֹורָה	OT	1	1	BP1703	person	Jorah	code+22	
+יֹורָם	OT	20	16	BP1705;BP803;BP804	person	Joram	code+22	
+יֹושִׁבְיָה	OT	1	1	BP1732	person	Joshibiah	code+22	
+יֹושַׁוְיָה	OT	1	1	BP1725	person	Joshaviah	code+22	
+יֹושָׁה	OT	1	1	BP1723	person	Joshah	code+22	
+יֹושָׁפָט	OT	2	2	BP1724;BP810	person	Yosapat	code+22	
+יֹותָם	OT	24	24	BP1734	person	Jotham	code+22	
+יוּבָל	OT	1	1	BP1748	person	Jubal	code+22	
+יוּטָּה	OT	2	2	BL659	person	Juttah	code+22	
+יוּכַל	OT	1	1	BP822	person	Jucal	code+22	
+יוּשַׁב חֶסֶד	OT	1	1		person	Yusabhesed	code+22	
+כְּבָר	OT	8	8		person	River	code+22	
+כְּדָרְלָעֹמֶר	OT	5	5	BP926	person	Chedorlaomer	code+22	
+כְּזִיב	OT	1	1	BL291	person	Chezib	code+22	
+כְּלָל	OT	1	1	BP927	person	Kelal	code+22	
+כְּלֻהוּ	OT	1	1		person	Keluhu	code+22	
+כְּלוּב	OT	2	2	BP930	person	Chelub	code+22	
+כְּלוּבָי	OT	1	1	BP538	person	Caleb	code+22	
+כְּמֹושׁ	OT	8	8	BP931	person	Chemosh	code+22	
+כְּנַנְיָה	OT	1	1	BP935	person	Chenaniah	code+22	
+כְּנַנְיָהוּ	OT	2	2	BP935	person	Chenaniah	code+22	
+כְּנַעֲנָה	OT	5	5	BP932;BP933	person	Chenaanah	code+22	
+כְּנַעַן	OT	93	90	BP914	person	Canaan	code+22	
+כְּנָנִי	OT	1	1	BP934	person	Chenani	code+22	
+כְּסִיל	OT	1	1	BL289	person	Chesil	code+22	
+כְּסָלֹון	OT	1	1	BL288	person	Chesalon	code+22	
+כְּסוּלֹת	OT	1	1	BL290	person	Chesulloth	code+22	
+כְּפִירִים	OT	1	1		person	Kepirim	code+22	
+כְּפִירָה	OT	4	4	BL285	person	Chephirah	code+22	
+כְּרִית	OT	2	2	BL286	person	Cherith	code+22	
+כְּרָן	OT	2	2	BP937	person	Cheran	code+22	
+כְּרוּב	OT	62	59	BL287	person	cherubim	code+22	curated-additions
+כִּיּוּן	OT	1	1		person	Kaiwan	code+22	
+כִּידֹן	OT	1	1		person	Chidon	code+22	
+כִּלְאָב	OT	1	1	BP939	person	Chileab	code+22	
+כִּלְיֹון	OT	3	3	BP940	person	Kilyon	code+22	
+כִּלְמַד	OT	1	1	BL292	person	Chilmad	code+22	
+כִּמְהָם	OT	3	3	BP941	person	Kimham	code+22	
+כִּמְהָן	OT	1	1	BP941	person	Kimhan	code+22	
+כִּנֶּרֶת	OT	7	7	BL1029;BL1030;BL293;BL295	person	Chinnereth	code+22	
+כִּסְלֵו	OT	2	2		person	Kisleyw	code+22	
+כִּסְלֹון	OT	1	1	BP942	person	Chislon	code+22	
+כִּסְלֹת תָּבֹר	OT	1	1		person	Kislottabor	code+22	
+כִּתְלִישׁ	OT	1	1	BL298	person	Chitlish	code+22	
+כִּתִּיִּים	OT	8	8	BL316;BL707;BP1789	person	Kittites	code+22	
+כֶּלַח	OT	2	2	BL268	person	Calah	code+22	
+כֶּשֶׂד	OT	1	1	BP938	person	Chesed	code+22	
+כַּבֹּון	OT	1	1	BL263	person	Cabbon	code+22	
+כַּלְכֹּל	OT	2	2	BP536	person	Kalkol	code+22	
+כַּלְנֵה	OT	2	2	BL269	person	Calneh	code+22	
+כַּלְנֹו	OT	1	1	BL270	person	Calno	code+22	
+כַּנֵּה	OT	1	1	BL273	person	Canneh	code+22	
+כַּסְלֻחִים	OT	2	2	BP2288	person	Casluhites	code+22	
+כַּפְתֹּור	OT	3	3	BL275	person	Caphtor	code+22	
+כַּרְכְּמִישׁ	OT	3	3	BL277;BP925	person	Karkemis	code+22	
+כַּרְכַּס	OT	1	1	BP918	person	Carkas	code+22	
+כַּרְמִי	OT	9	8	BP920;BP921	person	Carmi	code+22	curated-additions
+כַּרְמֶל	OT	22	21	BL278;BL831	person	Carmel	code+22	
+כַּרְשְׁנָא	OT	1	1	BP922	person	Carshena	code+22	
+כַּשְׂדִּים	OT	80	80	BL282	person	Chaldeans	code+22	
+כָּבוּל	OT	2	2	BL264;BL265	person	Cabul	code+22	
+כָּזְבִּי	OT	2	2	BP959	person	Cozbi	code+22	
+כָּל חֹזֶה	OT	2	2		person	Kolhozeh	code+22	
+כָּלֵב	OT	36	36	BP537;BP538	person	Caleb	code+22	
+כָּנְיָהוּ	OT	3	3	BP791	person	Coniah	code+22	
+כָּנַנְיָהוּ	OT	3	3		person	Kananyahu	code+22	
+כָּסִפְיָא	OT	2	1	BL279	person	Casiphia	code+22	
+כָּרִי	OT	2	2		person	Kari	code+22	
+כֹּורֶשׁ	OT	23	19	BP968	person	Cyrus	code+22	
+כֹּזֵבָא	OT	1	1	BL309	person	Kozeba	code+22	
+כּוּב	OT	1	1	BL730	person	Libya	code+22	
+כּוּן	OT	1	1	BL311	person	Cun	code+22	
+כּוּשׁ	OT	30	30	BL312;BP962;BP963	person	Cush	code+22	
+כּוּשִׁי	OT	2	2	BP965;BP966	person	Cushi	code+22	
+כּוּשַׁן רִשְׁעָתָיִם	OT	4	2		person	Kusanrisatayim	code+22	
+כּוּשָׁן	OT	1	1	BL313	person	Cushan	code+22	
+כּוּת	OT	2	2	BL314	person	Kuta	code+22	
+לְאֻמִּים	OT	1	1	BP1819	person	Leummites	code+22	
+לְבָאֹות	OT	1	1	BL721	person	Lebaoth	code+22	
+לְבָנָה	OT	2	2	BP1814	person	Lebanah	code+22	
+לְבָנֹון	OT	71	64	BL1212;BL585;BL720	person	Lebanon	code+22	
+לְבֹונָה	OT	1	1	BL724	person	Lebona	code+22	
+לְהָבִים	OT	2	2	BP1816	person	Lehabites	code+22	
+לְחִי	OT	5	4	BL726	person	Lehi	code+22	curated-additions
+לְטוּשִׁים	OT	1	1	BP1818	person	Letushites	code+22	
+לְמוּאֵל	OT	2	2	BP1817	person	Lemuel	code+22	
+לִבְנִי	OT	7	7	BP1823	person	Libni	code+22	curated-additions
+לִבְנָה	OT	18	17	BL728;BL729	person	Libnah	code+22	
+לִדְבִר	OT	1	1	BL327	person	Debir	code+22	
+לִקְחִי	OT	1	1	BP1825	person	Likhi	code+22	
+לֵאָה	OT	34	32	BP1813	person	Leah	code+22	
+לֵוִי	OT	64	61	BP1822	person	Levi	code+22	curated-additions
+לֵכָה	OT	1	1	BP2405	person	Lecah	code+22	
+לֶמֶךְ	OT	11	10	BP1808	person	Lamech	code+22	
+לֶשֶׁם	OT	2	1	BL727	person	Leshem	code+22	
+לֶשַׁע	OT	1	1	BL718	person	Lasha	code+22	
+לַחְמִי	OT	1	1	BP1806	person	Lahmi	code+22	
+לַחְמָס	OT	1	1	BL712	person	Lahmas	code+22	
+לַחַי רֹאִי	OT	3	3		person	Lahai-roi	code+22	
+לַיְשָׁה	OT	1	1	BL714	person	Laishah	code+22	
+לַיִשׁ	OT	6	6	BL713	person	Layesa	code+22	
+לַעְדָּה	OT	1	1	BP1801	person	Laadah	code+22	
+לַעְדָּן	OT	7	5	BP1802	person	Ladan	code+22	
+לַפִּידֹות	OT	1	1	BP1810	person	Lappidoth	code+22	
+לַקּוּם	OT	1	1	BL715	person	Lakkum	code+22	
+לָאֵל	OT	1	1	BP1804	person	Lael	code+22	
+לָבָן	OT	55	47	BL710	person	Laban	code+22	
+לָהַד	OT	1	1	BP1805	person	Lahad	code+22	
+לָכִישׁ	OT	24	22	BL711	person	Lachish	code+22	
+לֹא דְבָר	OT	4	4		person	Lodebar	code+22	
+לֹא עַמִּי	OT	2	2		person	Loami	code+22	
+לֹא רֻחָמָה	OT	3	3		person	Loruhama	code+22	
+לֹד	OT	4	4	BL731	person	Lod	code+22	
+לֹוחֵשׁ	OT	2	2		person	Lohes	code+22	
+לֹוט	OT	33	30	BP1830	person	Lot	code+22	
+לֹוטָן	OT	7	5	BP1831	person	Lotan	code+22	
+לוּד	OT	5	5	BL735;BP1834;BP285	person	Lud	code+22	
+לוּדִים	OT	3	3		person	Ludites	code+22	
+לוּז	OT	8	7	BL737;BL738	person	Luz	code+22	
+לוּחִית	OT	2	2	BL736	person	Luhit	code+22	
+מְבֻנַּי	OT	1	1		person	Mebunnai	code+22	
+מְגִדֹּו	OT	12	12	BL777	person	Megiddo	code+22	
+מְדָן	OT	2	2	BP1978	person	Medan	code+22	
+מְהֵיטַבְאֵל	OT	3	3	BP1980	person	Mehetabel	code+22	
+מְהוּמָן	OT	1	1	BP1984	person	Mehuman	code+22	
+מְחִיּיָאֵל	OT	1	1	BP1983	person	Mehujael	code+22	
+מְחִידָא	OT	2	2	BP1981	person	Mehida	code+22	
+מְחִיר	OT	1	1	BP1982	person	Mehir	code+22	
+מְחוּיָאֵל	OT	1	1	BP1983	person	Mehujael	code+22	
+מְכֹנָה	OT	1	1	BL774	person	Meconah	code+22	
+מְלִיכוּ	OT	1	1		person	Meliku	code+22	
+מְלַטְיָה	OT	1	1	BP1986	person	Melatiah	code+22	
+מְמוּכָן	OT	3	3	BP1995	person	Memucan	code+22	
+מְנִי	OT	1	1		person	Destiny	code+22	
+מְנַחֵם	OT	8	8	BP1996	person	Menahem	code+22	
+מְנַשֶּׁה	OT	146	133	BL1136;BP1929;BP1930;BP1931;BP2108	person	Manasseh	code+22	
+מְעָרָה	OT	1	1	BL773	person	Mearah	code+22	
+מְעֹונֹתַי	OT	1	1	BP1998	person	Meonotay	code+22	
+מְעוּנִים	OT	4	4		person	Meunim	code+22	
+מְפִיבֹשֶׁת	OT	15	13	BP2000	person	Mephibosheth	code+22	
+מְצֹבָיָה	OT	1	1		person	Mezobaite	code+22	
+מְרִיב בַּעַל	OT	4	2		person	Meribbaal	code+22	
+מְרִיבָה	OT	11	11	BL782;BL783	person	Meriba	code+22	curated-additions
+מְרֵמֹות	OT	6	6	BP2006	person	Meremoth	code+22	
+מְרָיָה	OT	1	1	BP2002	person	Meraiah	code+22	
+מְרָיֹות	OT	7	7	BP2003	person	Merayot	code+22	
+מְרָרִי	OT	40	38	BP2004	person	Merari	code+22	curated-additions
+מְרָתַיִם	OT	1	1	BL781	person	Merathaim	code+22	
+מְרֹדַךְ בַּלְאֲדָן	OT	1	1	BP594	person	Merodakbaladon	code+22	
+מְרֹדָךְ	OT	1	1		person	Marduk	code+22	
+מְשִׁלֵּמִית	OT	1	1	BP2017	person	Meshillemith	code+22	
+מְשִׁלֵּמֹות	OT	2	2	BP2017;BP2018	person	Meshillemoth	code+22	
+מְשֵׁיזַבְאֵל	OT	3	3	BP2014;BP2015;BP2016	person	Meseyzabels	code+22	
+מְשֶׁלֶמְיָה	OT	1	1	BP2013	person	Meshelemiah	code+22	
+מְשֶׁלֶמְיָהוּ	OT	3	3	BP2013	person	Meshelemiah	code+22	
+מְשֹׁובָב	OT	1	1	BP2019	person	Meshobab	code+22	
+מְשֻׁלֶּמֶת	OT	1	1	BP2040	person	Meshullemeth	code+22	
+מְשֻׁלָּם	OT	25	25	BP2020;BP2021;BP2022;BP2023;BP2024;BP2025;BP2026;BP2027;BP2028;BP2029;BP2030;BP2032;BP2033;BP2034;BP2036;BP2037;BP2038	person	Meshullam	code+22	
+מְשׁוּבָה	OT	4	4		person	Mesuba	code+22	
+מְתוּשֶׁלַח	OT	6	6	BP2042	person	Methuselah	code+22	
+מְתוּשָׁאֵל	OT	2	1	BP2041	person	Methusael	code+22	
+מִבְחָר	OT	1	1	BP2045	person	Mibhar	code+22	
+מִבְצָר	OT	2	2	BP2048	person	Mibzar	code+22	
+מִבְשָׂם	OT	3	3	BP2046;BP2047	person	Mibsam	code+22	
+מִגְדַּל אֵל	OT	1	1		person	Migdalel	code+22	
+מִגְדַּל גָּד	OT	1	1		person	Migdalgad	code+22	
+מִגְדַּל עֵדֶר	OT	2	2		person	Migdal-eder	code+22	
+מִגְדֹּל	OT	4	4	BL799	person	Migdol	code+22	
+מִגְדֹּל סְוֵנֵה	OT	2	2		person	Migdolsewene	code+22	
+מִגְרֹון	OT	2	2	BL800	person	Migron	code+22	
+מִדְיָן	OT	59	55	BL796;BL818;BP197	person	Midian	code+22	
+מִדִּין	OT	1	1	BL795	person	Middin	code+22	
+מִזָּה	OT	3	3	BP2101	person	Mizzah	code+22	
+מִיָּמִן	OT	4	4	BP2076	person	Miyamin	code+22	
+מִיכַל	OT	18	17	BP2001;BP2073	person	Michal	code+22	
+מִיכָא	OT	4	4	BP2050;BP2055;BP2056	person	Mika	code+22	
+מִיכָאֵל	OT	13	13	BP2058;BP2059;BP2061;BP2062;BP2063;BP2064;BP2065;BP2066;BP2067	person	Michael	code+22	
+מִיכָה	OT	33	30	BP2049;BP2050;BP2051;BP2052;BP2054	person	Micah	code+22	
+מִיכָיְהוּ	OT	21	21	BP2050;BP2054;BP2071	person	Micaiah	code+22	
+מִיכָיָה	OT	3	3	BP2054;BP2070	person	Micaiah	code+22	
+מִיכָיָהוּ	OT	2	2	BP2054;BP2069	person	Mikayahu	code+22	
+מִישָׁאֵל	OT	8	8	BP2090;BP2091	person	Mishael	code+22	
+מִכְמְתָת	OT	2	2	BL794	person	Michmethath	code+22	
+מִכְמָס	OT	2	2	BL792	person	Michmash	code+22	
+מִכְמָשׂ	OT	9	9	BL793	person	Mikmas	code+22	
+מִכְרִי	OT	1	1	BP2074	person	Michri	code+22	
+מִלְכָּה	OT	11	10	BP2082	person	Milcah	code+22	
+מִלְכֹּם	OT	3	3	BP2084	person	Milcom	code+22	
+מִלֲלַי	OT	1	1	BP2081	person	Milalai	code+22	
+מִנְיָמִין	OT	3	3	BP2085;BP2086	person	Miniamin	code+22	
+מִנִּי	OT	1	1	BL803	person	Minni	code+22	
+מִנִּית	OT	2	2	BL804	person	Minit	code+22	
+מִסְפֶּרֶת	OT	1	1	BP2099	person	Mispereth	code+22	
+מִסְפָּר	OT	1	1		person	Mispar	code+22	
+מִצְפֶּה	OT	5	5	BL1213;BL812;BL813	person	Mizpeh	code+22	curated-additions
+מִצְפָּה	OT	41	38	BL809;BL810;BL811	person	Mizpah	code+22	curated-additions
+מִצְרַיִם	OT	681	602	BL1196;BL259;BL362	person	Egypt	code+22	
+מִקְלֹות	OT	4	4	BP2078	person	Miqlot	code+22	
+מִקְנֵיָהוּ	OT	2	2	BP2080	person	Miqneyahu	code+22	
+מִרְיָם	OT	15	13	BP2087	person	Miriam	code+22	
+מִרְמָה	OT	1	1	BP2089	person	Mirmah	code+22	
+מִשְׁאָל	OT	2	2	BL805	person	Mishal	code+22	
+מִשְׁמַנָּה	OT	1	1	BP2096	person	Mismana	code+22	
+מִשְׁמָע	OT	4	4	BP2094	person	Mishma	code+22	
+מִשְׁעָם	OT	1	1	BP2093	person	Misham	code+22	
+מִשְׂרְפֹות מַיִם	OT	2	2		person	Misrepotmayim	code+22	
+מִתְקָה	OT	2	2	BL807	person	Mithkah	code+22	
+מִתְרְדָת	OT	2	2	BP2097	person	Mithredath	code+22	
+מֵאָה	OT	2	2		person	Mea	code+22	
+מֵי זָהָב	OT	2	2		person	Mezahab	code+22	
+מֵידְבָא	OT	5	5	BL775	person	Medeba	code+22	
+מֵידָד	OT	2	2	BP1977	person	Medad	code+22	
+מֵיפַעַת	OT	4	4	BL780	person	Mephaath	code+22	
+מֵישַׁךְ	OT	15	14		person	Meysak	code+22	
+מֵישַׁע	OT	1	1	BL815;BP2011	person	Mesha	code+22	
+מֵישָׁא	OT	1	1	BP2010	person	Mesha	code+22	
+מֵישָׁע	OT	1	1		person	Mareshah	code+22	
+מֵרַב	OT	3	3	BP2001	person	Merab	code+22	
+מֵרֹוז	OT	1	1	BL786	person	Meroz	code+22	
+מֵרֹום	OT	2	2	BL785	person	Merom	code+22	
+מֵשָׁא	OT	1	1	BL787	person	Mesha	code+22	
+מֶלֶךְ	OT	2	2	BP1993	person	Melech	code+22	
+מֶרֶד	OT	2	2	BP2005	person	Mered	code+22	
+מֶרֶס	OT	1	1	BP2008	person	Meres	code+22	
+מֶשֶׁךְ	OT	9	9	BL1183;BL788;BP2012	person	Meshech	code+22	
+מַגְבִּישׁ	OT	1	1		person	Magbish	code+22	
+מַגְדִּיאֵל	OT	2	2	BP1881	person	Magdiel	code+22	
+מַגְפִּיעָשׁ	OT	1	1	BP1883	person	Hariph	code+22	
+מַדְמֵן	OT	1	1	BL750	person	Madmen	code+22	
+מַדְמֵנָה	OT	1	1	BL751	person	Madmenah	code+22	
+מַדְמַנָּה	OT	2	2	BL749	person	Madmannah	code+22	
+מַהְרַי	OT	3	3	BP1890	person	Maharai	code+22	
+מַהֲלַלְאֵל	OT	7	7	BP1885;BP1886	person	Mahalalel	code+22	
+מַהֵר שָׁלָל חָשׁ בַּז	OT	2	2		person	Mahersalalhasbaz	code+22	
+מַחְלִי	OT	14	13	BP1896	person	Mahli	code+22	curated-additions
+מַחְלָה	OT	5	5	BP1895	person	Mahlah	code+22	
+מַחְלֹון	OT	4	4	BP1897	person	Mahlon	code+22	
+מַחְסֵיָה	OT	2	2	BP1867	person	Mahseiah	code+22	
+מַחֲזִיאֹות	OT	2	2	BP1893	person	Mahaziot	code+22	
+מַחֲלַת	OT	4	4	BP1887;BP1888	person	Mahalath	code+22	curated-additions
+מַחֲנֵה דָן	OT	2	2		person	Mahanedan	code+22	
+מַחֲנַיִם	OT	14	14	BL756	person	Mahanaim	code+22	
+מַחַת	OT	3	3	BP1891;BP1892	person	Mahat	code+22	
+מַטְרֵד	OT	2	2	BP1946	person	Matred	code+22	
+מַכְבֵּנָה	OT	1	1		person	Machbenah	code+22	
+מַכְבַּנַּי	OT	1	1	BP1875	person	Elzabad	code+22	
+מַכְנַדְבַי	OT	1	1	BP1879	person	Machnadebai	code+22	
+מַכְפֵּלָה	OT	6	6	BL748	person	Machpelah	code+22	
+מַלְאָכִי	OT	1	1	BP1899	person	Malachi	code+22	
+מַלְכִּי צֶדֶק	OT	2	2		person	Melchizedek	code+22	
+מַלְכִּי שׁוּעַ	OT	5	5		person	Malkisua	code+22	
+מַלְכִּיָּה	OT	15	14	BP1902;BP1903;BP1904;BP1905;BP1907;BP1909;BP1910;BP1911;BP1912;BP1913	person	Malchijah	code+22	
+מַלְכִּיָּהוּ	OT	1	1	BP1906	person	Malkiyahu	code+22	
+מַלְכִּיאֵל	OT	3	3	BP1908	person	Malchiel	code+22	
+מַלְכִּירָם	OT	1	1	BP1915	person	Malchiram	code+22	
+מַלְכָּם	OT	4	4	BP1900	person	Malkam	code+22	
+מַלֹּותִי	OT	2	2	BP1917	person	Maloti	code+22	
+מַלּוּךְ	OT	6	6	BP1918;BP1919;BP1920;BP1921;BP1922	person	Maluk	code+22	
+מַמְרֵא	OT	10	10	BL762	person	Mamre	code+22	
+מַסָּה	OT	5	5	BL771	person	Masa	code+22	
+מַעְשַׂי	OT	1	1	BP1870	person	Maasai	code+22	
+מַעֲדַי	OT	1	1	BP1847	person	Maadai	code+22	
+מַעֲכָה	OT	23	23	BL743;BP1839;BP1840;BP1841;BP1842;BP1843;BP1844;BP1845	person	Maacah	code+22	
+מַעֲכָת	OT	1	1	BP1840	person	Maacath	code+22	
+מַעֲלֵה אֲדֻמִּים	OT	2	2		person	Maaleadumim	code+22	
+מַעֲלֵה גוּר	OT	1	1		person	Maalegur	code+22	
+מַעֲלֵה הֶחָרֶס	OT	1	1		person	Maalehehares	code+22	
+מַעֲלֵה עַקְרַבִּים	OT	3	3		person	Maaleaqrabim	code+22	
+מַעֲרָת	OT	1	1	BL745	person	Maarath	code+22	
+מַעֲשֵׂיָה	OT	16	16	BP1853;BP1854;BP1855;BP1856;BP1857;BP1858;BP1859;BP1860;BP1861;BP1862;BP1863;BP1864;BP1865;BP1866	person	Maaseiah	code+22	
+מַעֲשֵׂיָהוּ	OT	7	7	BP1849;BP1850;BP1851;BP1852;BP1865;BP1868	person	Maaseiah	code+22	
+מַעַדְיָה	OT	1	1		person	Maadiah	code+22	
+מַעַזְיָה	OT	1	1	BP1873	person	Meshullam	code+22	
+מַעַזְיָהוּ	OT	1	1	BP1873	person	Maaziah	code+22	
+מַעַץ	OT	1	1	BP1872	person	Maaz	code+22	
+מַקְהֵלֹת	OT	2	2	BL759	person	Makheloth	code+22	
+מַקֵּדָה	OT	9	8	BL760	person	Makkedah	code+22	
+מַר	OT	1	1	BP1884	person	Mara	code+22	
+מַרְסְנָא	OT	1	1	BP1936	person	Marsena	code+22	
+מַרְעֲלָה	OT	1	1	BL766	person	Maralah	code+22	
+מַשׁ	OT	1	1	BP1944	person	Mash	code+22	
+מַשְׂרֵקָה	OT	2	2	BL770	person	Masrekah	code+22	
+מַשָּׂא	OT	2	2	BP1945	person	Massa	code+22	
+מַתְּנַי	OT	3	3	BP1965;BP1966	person	Mattenai	code+22	
+מַתִּתְיָה	OT	4	4	BP1973;BP1974;BP1975	person	Matitya	code+22	
+מַתִּתְיָהוּ	OT	4	4	BP1973	person	Matityahu	code+22	
+מַתַּנְיָה	OT	13	13	BP1950;BP1952;BP1954;BP1955;BP1956;BP1957;BP1958;BP1959	person	Mattaniah	code+22	
+מַתַּנְיָהוּ	OT	3	3	BP1951;BP1953	person	Matanyahu	code+22	
+מַתַּתָּה	OT	1	1	BP1961	person	Mattattah	code+22	
+מַתָּן	OT	3	3	BP1948;BP1949	person	Matan	code+22	
+מַתָּנָה	OT	2	2	BL772	person	Mattanah	code+22	
+מָגֹוג	OT	4	4	BL754	person	Magog	code+22	
+מָדַי	OT	21	21	BL776;BP1880	person	Madai	code+22	
+מָדֹון	OT	2	2	BL752	person	Madon	code+22	
+מָחֹול	OT	1	1	BP1898	person	Mahol	code+22	
+מָכִי	OT	1	1	BP1876	person	Machi	code+22	
+מָכִיר	OT	22	20	BP1877	person	Machir	code+22	
+מָנַחַת	OT	2	2	BP1927	person	Manahath	code+22	
+מָנָחַת	OT	1	1	BL763	person	Manahath	code+22	
+מָנֹוחַ	OT	18	14	BP1933	person	Manoah	code+22	
+מָעַי	OT	1	1	BP1848	person	Maai	code+22	
+מָעֹוךְ	OT	1	1	BP1934	person	Maoch	code+22	
+מָעֹון	OT	8	6	BL764	person	Maon	code+22	
+מָצֹור	OT	6	5	BL362	person	Matsor	code+22	
+מָקַץ	OT	1	1	BL758	person	Maqats	code+22	
+מָרְדְּכַי	OT	60	52	BP2106;BP2107	person	Mordecai	code+22	
+מָרֵשָׁה	OT	8	8	BL767;BP2009	person	Mareshah	code+22	
+מָרָה	OT	5	3	BL765	person	Marata	code+22	
+מָרֹות	OT	1	1	BL768	person	Maroth	code+22	
+מָשָׁל	OT	1	1	BL769	person	Masal	code+22	
+מֹואָב	OT	180	158	BL815;BP2103	person	Moab	code+22	
+מֹולִיד	OT	1	1	BP2105	person	Molid	code+22	
+מֹולָדָה	OT	4	4	BL816	person	Moladah	code+22	
+מֹוסֵרָה	OT	1	1	BL823	person	Moserah	code+22	
+מֹועַדְיָה	OT	1	1		person	Moadiah	code+22	
+מֹוצָא	OT	5	5	BP2113;BP2114	person	Moza	code+22	
+מֹורֶה	OT	3	3	BL817;BL818	person	Moreh	code+22	
+מֹורֶשֶׁת גַּת	OT	1	1		person	Moresetgat	code+22	
+מֹלֶךְ	OT	9	9	BP2104	person	Molech	code+22	curated-additions
+מֹלֶכֶת	OT	1	1	BP1364	person	Hammolecheth	code+22	
+מֹסֵרֹות	OT	2	2	BL824	person	Moserot	code+22	
+מֹף	OT	1	1	BL779	person	Memphis	code+22	
+מֹצָה	OT	1	1	BL862	person	Mozah	code+22	
+מֹרִיָּה	OT	2	2	BL821;BL848	person	Moriah	code+22	
+מֹשֶׁה	OT	767	705	BP2108	person	Moses	code+22	
+מֻפִּים	OT	1	1	BP2115	person	Muppim	code+22	
+מוּשִׁי	OT	10	10	BP2116	person	Mushi	code+22	curated-additions
+נְבַלָּט	OT	1	1	BL882	person	Neballat	code+22	
+נְבָט	OT	25	25	BP2165	person	Nebat	code+22	
+נְבָיֹות	OT	5	5	BL881	person	Nebaioth	code+22	
+נְבֹו	OT	13	13	BL849;BL883;BL884;BP2166	person	Nebo	code+22	
+נְבוּזַרְאֲדָן	OT	15	15	BP2169	person	Nebuzaradan	code+22	
+נְבוּכַדְנֶאצַּר	OT	27	26	BP2167	person	Nebuchadnezzar	code+22	
+נְבוּכַדְנֶצַּר	OT	31	29	BP2167	person	Nebuchadnezzar	code+22	
+נְבוּכַדְרֶאצַּר	OT	33	33	BP2167	person	Nebuchadnezzar	code+22	
+נְבוּשַׁזְבָּן	OT	1	1	BP2168	person	Nebusazbon	code+22	
+נְדַבְיָה	OT	1	1	BP2170	person	Nedabiah	code+22	
+נְחֶמְיָה	OT	8	8	BP2171;BP2172	person	Nehemya	code+22	
+נְחֻשְׁתָּא	OT	1	1	BP2174	person	Nehushta	code+22	
+נְחֻשְׁתָּן	OT	1	1		person	Nehustan	code+22	
+נְחוּם	OT	1	1		person	Nehum	code+22	
+נְטָעִים	OT	1	1		person	Netaim	code+22	
+נְטֹפָה	OT	2	2		person	Netopa	code+22	
+נְכֹה	OT	4	4	BP2334;BP2337	person	Neko	code+22	
+נְכֹו	OT	4	4	BP2334;BP2337	person	Neko	code+22	
+נְמוּאֵל	OT	3	3	BP2177	person	Nemuel	code+22	
+נְעִיאֵל	OT	1	1	BL887	person	Neiel	code+22	
+נְעַרְיָה	OT	3	3	BP2161	person	Neariah	code+22	
+נְפוּסִים	OT	1	1		person	Nepusim	code+22	
+נְפוּשְׁסִים	OT	1	1		person	Nepisesim	code+22	
+נְצִיב	OT	1	1	BL892	person	Nezib	code+22	
+נְצִיחַ	OT	2	2	BP2202	person	Neziah	code+22	
+נְקֹודָא	OT	4	4	BP2175	person	Neqoda	code+22	
+נְתַן מֶלֶךְ	OT	1	1		person	Netanmelek	code+22	
+נְתַנְאֵל	OT	14	14	BP2187;BP2188;BP2189;BP2190;BP2191;BP2192;BP2193;BP2194;BP2195	person	Nethanel	code+22	
+נְתַנְיָה	OT	15	15	BP2201	person	Nethaniah	code+22	
+נְתַנְיָהוּ	OT	5	5	BP2198;BP2201	person	Netanyahu	code+22	
+נִבְחַז	OT	1	1		person	Nibhaz	code+22	
+נִבְשָׁן	OT	1	1	BL893	person	Nibshan	code+22	
+נִינְוֵה	OT	17	16	BL899	person	Nineveh	code+22	
+נִיסָן	OT	2	2		person	Nisan	code+22	
+נִמְרִים	OT	2	2	BL897	person	Nimrim	code+22	
+נִמְרָה	OT	1	1	BL896	person	Nimrah	code+22	
+נִמְרֹד	OT	4	4	BL898;BP2206	person	Nimrod	code+22	
+נִמְשִׁי	OT	5	5	BP2207	person	Nimsi	code+22	
+נִסְרֹךְ	OT	2	2		person	Nisrok	code+22	
+נֵיבַי	OT	1	1		person	Bezai	code+22	
+נֵעָה	OT	1	1	BL879	person	Neah	code+22	
+נֵר	OT	16	16	BP2181	person	Ner	code+22	
+נֵרְגַל	OT	1	1		person	Neregal	code+22	
+נֵרְגַל שַׂר אֶצֶר	OT	3	2		person	Neregalsaretser	code+22	
+נֵרִיָּה	OT	7	7	BP2184	person	Neriah	code+22	
+נֵרִיָּהוּ	OT	3	3	BP2184	person	Neriah	code+22	
+נֶפְתֹּוחַ	OT	2	2	BL888	person	Nephtoah	code+22	
+נֶפֶג	OT	4	4	BP2178	person	Nepheg	code+22	
+נַהֲלָל	OT	2	2	BL869	person	Nahalal	code+22	
+נַהֲלֹל	OT	1	1	BL871	person	Nahalol	code+22	
+נַחְבִּי	OT	1	1	BP2141	person	Nahbi	code+22	
+נַחְרַי	OT	2	2	BP2135	person	Naharai	code+22	
+נַחְשֹׁון	OT	10	9	BP2144	person	Nahshon	code+22	
+נַחֲלִיאֵל	OT	2	1	BL870	person	Nahaliel	code+22	
+נַחֲמָנִי	OT	1	1	BP2134	person	Nahamani	code+22	
+נַחַם	OT	1	1	BP2133	person	Naham	code+22	
+נַחַת	OT	5	5	BP2146	person	Nahath	code+22	
+נַחוּם	OT	1	1	BP2145	person	Nahum	code+22	
+נַעֲמָה	OT	5	5	BL866;BP2118	person	Naamah	code+22	
+נַעֲמָן	OT	16	14	BP2120;BP2121;BP2122	person	Naaman	code+22	
+נַעֲרַי	OT	1	1	BP2125	person	Naarai	code+22	
+נַעֲרָה	OT	4	3	BP2124	person	Naarata	code+22	
+נַעֲרָן	OT	1	1	BL868	person	Naaran	code+22	
+נַעַם	OT	1	1	BP2117	person	Naam	code+22	
+נַפְתָּלִי	OT	51	47	BL433;BL679;BP2149	person	Naphtali	code+22	
+נַפְתֻּחִים	OT	2	2	BP2150	person	Naphtuhites	code+22	
+נָבָל	OT	22	18	BP2126	person	Nabal	code+22	
+נָבֹות	OT	22	18	BP2127	person	Naboth	code+22	
+נָדָב	OT	20	20	BP2128;BP2129;BP2130	person	Nadab	code+22	
+נָחָשׁ	OT	9	8	BP2136;BP2137;BP2138	person	Nahash	code+22	
+נָחֹור	OT	18	17	BP2142	person	Nahor	code+22	
+נָיֹות	OT	6	5	BL873	person	Nayot	code+22	
+נָכֹון	OT	1	1		person	Nacon	code+22	
+נָעֳמִי	OT	21	20	BP2147	person	Naomi	code+22	
+נָפִישׁ	OT	3	3	BL876;BP2148	person	Naphish	code+22	
+נָתָן	OT	42	39	BP2152;BP2153;BP2154;BP2155	person	Nathan	code+22	
+נֹא	OT	4	4	BL1156	person	No	code+22	
+נֹא אָמֹון	OT	1	1		person	Noamon	code+22	
+נֹב	OT	7	7	BL900;BP621	person	Nobeh	code+22	
+נֹבַח	OT	3	2	BL901	person	Nobah	code+22	
+נֹגַהּ	OT	2	2	BP2213	person	Nogah	code+22	
+נֹוד	OT	1	1	BL902	person	Nod	code+22	
+נֹודָב	OT	1	1	BL903	person	Nodab	code+22	
+נֹוחָה	OT	1	1		person	Nohah	code+22	
+נֹועַדְיָה	OT	2	2	BP2208	person	Noadiah	code+22	
+נֹחַ	OT	46	39	BP2210	person	Noah	code+22	
+נֹעַם	OT	1	1		person	Noam	code+22	
+נֹעָה	OT	4	4	BP2211	person	Noah	code+22	
+נֹף	OT	7	7	BL779	person	Memphis	code+22	
+נֹפַח	OT	1	1	BL905	person	Nophah	code+22	
+נוּן	OT	30	30	BP2214	person	Nun	code+22	
+סְבָא	OT	4	4	BL1037	person	Seba	code+22	
+סְבָאִים	OT	1	1	BL1037	person	Sabeans	code+22	
+סְדֹם	OT	39	38	BL1107	person	Sodom	code+22	
+סְכָכָה	OT	1	1	BL1039	person	Secacah	code+22	
+סְמַכְיָהוּ	OT	1	1	BP2487	person	Semachiah	code+22	
+סְנָאָה	OT	3	3	BP1449	person	Senaa	code+22	
+סְנוּאָה	OT	2	2	BP2490	person	Hassenuah	code+22	
+סְפַרְוַיִם	OT	6	6	BL1050	person	Separwayim	code+22	
+סְפָר	OT	1	1		person	Sephar	code+22	
+סְפָרַד	OT	1	1	BL1049	person	Sepharad	code+22	
+סְתוּר	OT	1	1	BP2505	person	Sethur	code+22	
+סִבְרַיִם	OT	1	1	BL1092	person	Sibrayim	code+22	
+סִבְּכַי	OT	4	4	BP2737	person	Sibekay	code+22	
+סִיוָן	OT	1	1		person	Sivan	code+22	
+סִיחֹון	OT	37	34	BP2739	person	Sihon	code+22	
+סִין	OT	6	6	BL1097;BL929	person	Sin	code+22	
+סִינִים	OT	1	1	BL1120	person	Aswan	code+22	
+סִינַי	OT	35	34	BL1098;BL855	person	Sinai	code+22	
+סִיסְרָא	OT	21	19	BP2757	person	Sisera	code+22	
+סִיעָא	OT	2	2	BP2736	person	Siaha	code+22	
+סִכּוּת	OT	1	1		person	Sakkuth	code+22	
+סִלָּא	OT	1	1	BL1095	person	Judah	code+22	
+סִסְמַי	OT	2	1	BP2756	person	Sismai	code+22	
+סִפַּי	OT	1	1		person	Sippai	code+22	
+סִרָה	OT	1	1	BL1100	person	Sira	code+22	
+סִתְרִי	OT	1	1	BP3096	person	Sithri	code+22	
+סֶלֶד	OT	2	1	BP2486	person	Seled	code+22	
+סֶלַע	OT	4	4	BL1044	person	Sela	code+22	curated-additions
+סֶנֶּה	OT	1	1	BL1046	person	Seneh	code+22	
+סֶרֶד	OT	2	2	BP2501	person	Sered	code+22	
+סַבְתְּכָא	OT	2	2	BP2452	person	Sabteca	code+22	
+סַבְתָּא	OT	2	2	BP2451	person	Sabtah	code+22	
+סַלְכָה	OT	4	4	BL1017	person	Salecah	code+22	
+סַלַּי	OT	3	3	BP1260;BP2458;BP2460	person	Salay	code+22	
+סַלּוּא	OT	2	2	BP2460	person	Sallu	code+22	
+סַמְגַּר נְבוּ	OT	1	1		person	Samgarnebu	code+22	
+סַנְבַלַּט	OT	10	10	BP2470	person	Sanebalat	code+22	
+סַנְחֵרִיב	OT	13	13	BP2489	person	Sennacherib	code+22	
+סַנְסַנָּה	OT	1	1	BL1026	person	Sansannah	code+22	
+סַף	OT	1	1	BP2471	person	Sap	code+22	
+סַרְגֹון	OT	1	1	BP2830	person	Sargon	code+22	
+סָלוּא	OT	1	1	BP2465	person	Salu	code+22	
+סֹוא	OT	1	1	BP2760	person	So	code+22	
+סֹודִי	OT	1	1	BP2761	person	Sodi	code+22	
+סֹוטַי	OT	2	2	BP2773	person	Sotay	code+22	
+סֻכֹּות	OT	18	16	BL1113;BL1114	person	Succoth	code+22	
+סֻכֹּות בְּנֹות	OT	1	1		person	Sukotbenot	code+22	
+סוּחַ	OT	1	1	BP2727	person	Suah	code+22	
+סוּסִי	OT	1	1	BP2776	person	Susi	code+22	
+סוּף	OT	1	1		person	Sup	code+22	
+סוּפָה	OT	1	1		person	Suphah	code+22	
+סוּר	OT	1	1	BL1117	person	Sur	code+22	
+עֲבֵד נְגֹו	OT	15	14		person	Abednego	code+22	
+עֲבָרִים	OT	5	5	BL2	person	Abarim	code+22	
+עֲדִיאֵל	OT	3	3	BP83;BP84;BP85	person	Adiel	code+22	
+עֲדִינָא	OT	1	1	BP88	person	Adina	code+22	
+עֲדִינֹו	OT	1	1		person	Adino	code+22	
+עֲדִיתַיִם	OT	1	1	BL26	person	Adithaim	code+22	
+עֲדָיָה	OT	8	8	BP70;BP71;BP72;BP74;BP75;BP76	person	Adaya	code+22	
+עֲדָיָהוּ	OT	1	1	BP73	person	Adaiah	code+22	
+עֲדֻלָּם	OT	8	8	BL31	person	Adullam	code+22	
+עֲוִית	OT	2	2	BL122	person	Avith	code+22	
+עֲזִיאֵל	OT	1	1	BP672	person	Aziel	code+22	
+עֲזִיזָא	OT	1	1	BP554	person	Aziza	code+22	
+עֲזֵקָה	OT	7	7	BL128	person	Azekah	code+22	
+עֲזַזְיָהוּ	OT	3	3	BP547;BP548;BP549	person	Azazyahu	code+22	
+עֲזַרְאֵל	OT	6	6	BP369;BP370;BP371;BP372	person	Azarel	code+22	
+עֲזַרְיָה	OT	33	32	BP375;BP376;BP377;BP378;BP379;BP381;BP542;BP543;BP544;BP545	person	Azariah	code+22	
+עֲזַרְיָהוּ	OT	16	14	BP121;BP373;BP374;BP375;BP377;BP380;BP381;BP385;BP386;BP539;BP541	person	Azariah	code+22	
+עֲזָאזֵל	OT	4	3		person	Azazel	code+22	
+עֲזוּבָה	OT	4	4	BP567;BP568	person	Azuba	code+22	
+עֲטָרָה	OT	1	1	BP354	person	Atarah	code+22	
+עֲטָרֹות	OT	4	4	BL113;BL114	person	Ataroth	code+22	
+עֲמַסְיָה	OT	1	1	BP213	person	Amasiah	code+22	
+עֲמַשְׁסַי	OT	1	1		person	Amashai	code+22	
+עֲמָלֵק	OT	39	37	BL53;BP197	person	Amalek	code+22	
+עֲמָשַׂי	OT	5	5	BP209;BP210;BP211;BP212	person	Amasay	code+22	
+עֲמָשָׂא	OT	16	12	BP207;BP208	person	Amasa	code+22	
+עֲמֹרָה	OT	19	19	BL489	person	Gomorrah	code+22	
+עֲנַמֶּלֶךְ	OT	1	1	BP254	person	Anamelek	code+22	
+עֲנָב	OT	2	2	BL60	person	Anab	code+22	
+עֲנָה	OT	12	10	BP247;BP248;BP249	person	Anah	code+22	
+עֲנָיָה	OT	2	2	BP250;BP251	person	Anaya	code+22	
+עֲנָמִים	OT	2	2	BP253	person	Anamites	code+22	
+עֲנָנְיָה	OT	2	2	BL62;BP257	person	Ananiah	code+22	
+עֲנָנִי	OT	1	1	BP256	person	Anani	code+22	
+עֲנָת	OT	2	2	BP261	person	Anath	code+22	
+עֲנָתֹות	OT	15	15	BL63;BP262;BP263	person	Anathoth	code+22	
+עֲנֹוק	OT	1	1	BP252	person	Anak	code+22	
+עֲקָן	OT	1	1	BP179	person	Akan	code+22	
+עֲרַב	OT	5	4	BL80	person	Arab	code+22	
+עֲרָד	OT	5	5	BL81;BP281	person	Arad	code+22	
+עֲרֹועֵר	OT	15	15	BL93;BL94;BL95	person	Aroer	code+22	
+עֲשִׂיאֵל	OT	1	1	BP344	person	Asiel	code+22	
+עֲשָׂהאֵל	OT	18	17	BP320;BP321;BP322;BP323	person	Asahel	code+22	
+עֲשָׂיָה	OT	8	8	BP324;BP325;BP327;BP328	person	Asaiah	code+22	
+עֲתַלְיָה	OT	7	7	BP359;BP360;BP361	person	Athaliah	code+22	
+עֲתַלְיָהוּ	OT	10	10	BP359	person	Athaliah	code+22	
+עֲתָיָה	OT	1	1	BP358	person	Athaiah	code+22	
+עֲתָךְ	OT	1	1	BL116	person	Atak	code+22	
+עִבְרִי	OT	35	33	BP1587	person	Hebrew	code+22	curated-additions
+עִדֹּו	OT	4	4	BP1593;BP1594	person	Ido	code+22	
+עִדֹּוא	OT	6	6	BP1594;BP1596	person	Ido	code+22	
+עִיִּים	OT	2	2	BL593;BL607	person	Iim	code+22	
+עִיֵּי הָעֲבָרִים	OT	2	2		person	Iyeyhaabarim	code+22	
+עִיֹּון	OT	3	3	BL594	person	Iyon	code+22	
+עִילַי	OT	1	1		person	Ilai	code+22	
+עִיר	OT	1	1	BP607	person	Ir	code+22	
+עִיר הַמֶּלַח	OT	1	1		person	Irhamelah	code+22	
+עִיר נָחָשׁ	OT	1	1		person	Tehinnah	code+22	
+עִיר שֶׁמֶשׁ	OT	1	1		person	Irsames	code+22	
+עִירִי	OT	1	1	BP613	person	Iri	code+22	
+עִירָא	OT	6	6	BP608;BP609;BP610	person	Ira	code+22	
+עִירָד	OT	2	1	BP611	person	Irad	code+22	
+עִירָם	OT	2	2	BP612	person	Iram	code+22	
+עִירוּ	OT	1	1	BP615	person	Iru	code+22	
+עִמָּנוּ אֵל	OT	1	1		person	Imanuel	code+22	
+עִקֵּשׁ	OT	3	3	BP596	person	Ikkesh	code+22	
+עֵבֶר	OT	15	15	BP1030;BP1031;BP1032;BP1472;BP1474	person	Eber	code+22	
+עֵדֶן	OT	16	15	BL381	person	Eden	code+22	
+עֵדֶר	OT	3	3	BL356;BP1035	person	Eder	code+22	
+עֵזֶר	OT	5	5	BP1238;BP1239;BP1240;BP1241;BP1243	person	Ezer	code+22	
+עֵיבָל	OT	8	8	BL832;BP1026;BP2227	person	Ebal	code+22	
+עֵיטָם	OT	5	5	BL414;BL415	person	Eytams	code+22	
+עֵילָם	OT	28	27	BL365;BP1049;BP1050;BP1051;BP1052;BP1054	person	Elam	code+22	
+עֵין גֶּדִי	OT	6	6		person	Eyngedi	code+22	
+עֵין גַּנִּים	OT	3	3		person	Eynganim	code+22	
+עֵין דֹּור	OT	3	3		person	Eyndor	code+22	
+עֵין הַתַּנִּין	OT	1	1		person	Eynhatanin	code+22	
+עֵין חֲרֹד	OT	1	1	BL818	person	Eynharod	code+22	
+עֵין חַדָּה	OT	1	1		person	Eynhada	code+22	
+עֵין חָצֹור	OT	1	1		person	Eynhatsor	code+22	
+עֵין מִשְׁפָּט	OT	1	1		person	En-mishpat	code+22	
+עֵין עֶגְלַיִם	OT	1	1		person	Eyneglayim	code+22	
+עֵין רִמֹּון	OT	3	3		person	Ayinwerimon	code+22	
+עֵין רֹגֵל	OT	4	4		person	Eynrogel	code+22	
+עֵין שֶׁמֶשׁ	OT	2	2		person	Eynsemes	code+22	
+עֵין תַּפּוּחַ	OT	1	1		person	Eyntappuah	code+22	
+עֵינַיִם	OT	2	2		person	Enaim	code+22	
+עֵינָם	OT	1	1	BL384	person	Enam	code+22	
+עֵינָן	OT	5	5	BP1190	person	Enan	code+22	
+עֵיפַי	OT	1	1	BP1200	person	Eypay	code+22	
+עֵיפָה	OT	5	5	BP1197	person	Ephah	code+22	
+עֵלִי	OT	33	30	BP1072	person	Eli	code+22	
+עֵפֶר	OT	4	4	BP1201;BP1202;BP1203	person	Epher	code+22	
+עֵקֶר	OT	1	1	BP1041	person	Eker	code+22	
+עֵר	OT	10	7	BP1209;BP1210	person	Er	code+22	
+עֵרִי	OT	2	2	BP1214	person	Eri	code+22	
+עֵרָן	OT	1	1	BP1212	person	Eran	code+22	
+עֵשֶׁק	OT	1	1		person	Eshek	code+22	
+עֵשֶׂק	OT	1	1	BL409	person	Esek	code+22	
+עֵשָׂו	OT	97	82	BL408;BP1216	person	Esau	code+22	
+עֶבְרֹן	OT	1	1	BL352	person	Ebron	code+22	
+עֶבֶד	OT	6	6	BP1027;BP1028	person	Ebed	code+22	
+עֶבֶד מֶלֶךְ	OT	6	6		person	Ebedmelek	code+22	
+עֶגְלַת שְׁלִשִׁיָּה	OT	2	2		person	Eglatselisiya	code+22	
+עֶגְלָה	OT	2	2	BP1036	person	Egla	code+22	
+עֶגְלֹון	OT	13	12	BL361;BP1037	person	Eglon	code+22	
+עֶדֶן	OT	3	3	BL381	person	Eden	code+22	
+עֶדֶר	OT	1	1	BP82	person	Eder	code+22	
+עֶזְרִי	OT	1	1	BP1247	person	Ezri	code+22	
+עֶזְרָא	OT	25	25	BP1245;BP1246	person	Ezra	code+22	
+עֶזְרָה	OT	1	1	BP1244	person	Ezrah	code+22	
+עֶפְרַיִן	OT	1	1	BP1208	person	Eprayin	code+22	
+עֶפְרֹון	OT	13	11	BL834;BP1208	person	Ephron	code+22	
+עֶצְיֹון גֶּבֶר	OT	7	7		person	Etsyongaber	code+22	
+עֶצֶם	OT	3	3	BL422	person	Ezem	code+22	
+עֶקְרֹון	OT	22	20	BL364	person	Ekron	code+22	
+עֶרֶב	OT	2	2	BL80	person	Ereb	code+22	
+עֶתֶר	OT	2	2	BL418	person	Ether	code+22	
+עַבְדְּאֵל	OT	1	1	BP5	person	Abdeel	code+22	
+עַבְדִּי	OT	3	3	BP6;BP7;BP8	person	Abdi	code+22	
+עַבְדִּיאֵל	OT	1	1	BP9	person	Abdiel	code+22	
+עַבְדָּא	OT	2	2	BP4	person	Abda	code+22	
+עַבְדֹּון	OT	8	8	BL3;BP10;BP11;BP12	person	Abdon	code+22	
+עַבְרֹנָה	OT	2	2	BL13	person	Abrona	code+22	
+עַדְלָי	OT	1	1	BP90	person	Adlai	code+22	
+עַדְנַח	OT	1	1	BP94	person	Adnah	code+22	
+עַדְנָא	OT	2	2	BP92;BP93	person	Adna	code+22	
+עַדְנָה	OT	1	1	BP95	person	Adnah	code+22	
+עַדְעָדָה	OT	1	1	BL20	person	Adadah	code+22	
+עַדְרִיאֵל	OT	2	2	BP105	person	Adriel	code+22	
+עַוִּים	OT	4	4	BL124	person	Avvim	code+22	
+עַוָּא	OT	1	1	BL123	person	Awa	code+22	
+עַוָּה	OT	3	3	BL605	person	Iwa	code+22	
+עַזְבּוּק	OT	1	1	BP550	person	Azbuq	code+22	
+עַזְגָּד	OT	4	4	BP552	person	Azgad	code+22	
+עַזְמָוֶת	OT	8	8	BL129;BP555;BP556;BP557;BP558	person	Azmawet	code+22	
+עַזְרִיאֵל	OT	3	3	BP560;BP561;BP562	person	Azriel	code+22	
+עַזְרִיקָם	OT	6	6	BP563;BP564;BP565;BP566	person	Azrikam	code+22	
+עַזָּה	OT	20	19	BL446	person	Gaza	code+22	
+עַזָּן	OT	1	1	BP571	person	Azzan	code+22	
+עַזּוּר	OT	3	3	BP569;BP570;BP572	person	Azur	code+22	
+עַטְרֹות אַדָּר	OT	2	2		person	Atrotadar	code+22	
+עַטְרֹות בֵּית יֹואָב	OT	1	1		person	Atrotbeytyoab	code+22	
+עַטְרֹות שֹׁופָן	OT	1	1		person	Atrotsopan	code+22	
+עַי	OT	38	32	BL36;BL37	person	Ai	code+22	
+עַיִן	OT	3	3	BL41;BL42	person	Ain	code+22	
+עַיַּת	OT	1	1	BL38	person	Aiath	code+22	
+עַיָּה	OT	2	2	BL39	person	Aya	code+22	
+עַכְבֹּור	OT	7	7	BP62;BP63	person	Achbor	code+22	
+עַכְסָה	OT	5	5	BP67;BP68	person	Acsah	code+22	
+עַכֹּו	OT	1	1	BL15	person	Acco	code+22	
+עַלְוָה	OT	2	2	BP194	person	Alvah	code+22	
+עַלְוָן	OT	1	1	BP195	person	Alvan	code+22	
+עַלְיָן	OT	1	1	BP195	person	Alvan	code+22	
+עַלְמֹון	OT	1	1	BL49	person	Almon	code+22	
+עַלְמֹון דִּבְלָתָיְמָה	OT	2	2		person	Almondiblatayema	code+22	
+עַמְעָד	OT	1	1	BL52	person	Amad	code+22	
+עַמְרָם	OT	14	12	BP242;BP243	person	Amram	code+22	
+עַמִּי	OT	1	1		person	Ami	code+22	
+עַמִּיאֵל	OT	6	6	BP220;BP221;BP222	person	Ammiel	code+22	
+עַמִּיהוּד	OT	10	10	BP223;BP224;BP225;BP226;BP227	person	Ammihud	code+22	
+עַמִּיזָבָד	OT	1	1	BP231	person	Ammizabad	code+22	
+עַמִּינָדָב	OT	13	12	BP228	person	Amminadab	code+22	
+עַמִּישַׁדָּי	OT	5	5	BP230	person	Ammishaddai	code+22	
+עַמֹּון	OT	106	98	BL58	person	Ammon	code+22	
+עַמֹּנָה	OT	1	1		person	Amona	code+22	
+עַנְתֹתִיָּה	OT	1	1	BP271	person	Anthothijah	code+22	
+עַפְרָה	OT	1	1		person	Apra	code+22	
+עַצְמֹון	OT	3	3	BL130	person	Azmon	code+22	
+עַקּוּב	OT	8	8	BP180;BP181;BP182;BP183	person	Akkub	code+22	
+עַרְעֹור	OT	1	1	BL93	person	Aroer	code+22	
+עַשְׁוָת	OT	1	1	BP343	person	Ashvath	code+22	
+עַשְׁתְּרֹת קַרְנַיִם	OT	1	1		person	Ashtaroth-qarnayim	code+22	
+עַשְׁתָּרֹות	OT	6	6	BL106	person	Ashtaroth	code+22	
+עַשְׁתֹּרֶת	OT	9	9	BP341	person	Ashtoreth	code+22	curated-additions
+עַתְלָי	OT	1	1	BP362	person	Athlai	code+22	
+עַתָּי	OT	4	4	BP363;BP364;BP365	person	Atay	code+22	
+עָדִין	OT	4	4	BP86	person	Adin	code+22	
+עָדָה	OT	8	8	BP69	person	Adah	code+22	
+עָזָז	OT	1	1	BP546	person	Azaz	code+22	
+עָכְרָן	OT	5	5	BP2235	person	Ocran	code+22	
+עָכָן	OT	6	6	BP61	person	Achan	code+22	
+עָכָר	OT	1	1		person	Akar	code+22	
+עָכֹור	OT	5	5	BL1196	person	Akor	code+22	
+עָלֶמֶת	OT	4	4	BL45;BP185	person	Alemet	code+22	
+עָמְרִי	OT	18	16	BP2243;BP2244	person	Omri	code+22	
+עָמָל	OT	1	1	BP196	person	Amal	code+22	
+עָמֹוס	OT	7	7	BP238	person	Amos	code+22	
+עָמֹוק	OT	2	2	BP234	person	Amok	code+22	
+עָנִים	OT	1	1	BL67	person	Anim	code+22	
+עָנֵם	OT	1	1	BL64	person	Anem	code+22	
+עָנֵר	OT	3	3	BP266	person	Aner	code+22	
+עָנָן	OT	1	1	BP255	person	Maaseiah	code+22	
+עָנוּב	OT	1	1	BP272	person	Anub	code+22	
+עָפְנִי	OT	1	1	BL912	person	Ophni	code+22	
+עָפְרָה	OT	8	8	BL913;BL914	person	Ophrah	code+22	
+עָר	OT	6	6	BL77	person	Ar	code+22	
+עָרְפָּה	OT	2	2	BP2257	person	Orpah	code+22	
+עָשָׁן	OT	4	4	BL100	person	Ashan	code+22	
+עָתְנִי	OT	1	1	BP2258	person	Othni	code+22	
+עָתְנִיאֵל	OT	7	6	BP2259	person	Othniel	code+22	
+עֹבֵד אֱדֹום	OT	20	15		person	Obededom	code+22	
+עֹבַדְיָה	OT	11	11	BP2215;BP2216;BP2217;BP2219;BP2221;BP2222;BP2223;BP2225	person	Obadya	code+22	
+עֹבַדְיָהוּ	OT	9	8	BP2215;BP2218;BP2220;BP2223	person	Obadiah	code+22	
+עֹדֵד	OT	3	3	BP2236	person	Oded	code+22	
+עֹובֵד	OT	10	9	BP2228;BP2229;BP2232	person	Obed	code+22	
+עֹובָל	OT	1	1	BP2227	person	Obal	code+22	
+עֹוג	OT	22	22	BP2238	person	Og	code+22	
+עֹפֶל	OT	8	8	BL910	person	Opel	code+22	
+עֹרֵב	OT	7	4	BP2255	person	Oreb	code+22	
+עֻזִיָּא	OT	1	1	BP2924	person	Uzzia	code+22	
+עֻזִּי	OT	11	11	BP2918;BP2932	person	Uzzi	code+22	
+עֻזִּיָּה	OT	8	8	BP2925	person	Uzziah	code+22	
+עֻזִּיָּהוּ	OT	19	18	BP2925;BP2927	person	Uzziah	code+22	
+עֻזִּיאֵל	OT	16	16	BP2918;BP2932	person	Uzziel	code+22	
+עֻזָּא	OT	9	9	BL1192;BP2915;BP2916	person	Uza	code+22	
+עֻזָּה	OT	5	5	BP2916	person	Uza	code+22	
+עֻלָּא	OT	1	1		person	Ulla	code+22	
+עֻמָה	OT	1	1	BL1186	person	Ummah	code+22	
+עֻנִּי	OT	3	3	BP2891	person	Uni	code+22	
+עוּץ	OT	8	8	BP2908	person	Uz	code+22	
+עוּתַי	OT	2	2	BP2906	person	Uthai	code+22	
+פְּדַהְאֵל	OT	1	1	BP2290	person	Pedahel	code+22	
+פְּדָהצוּר	OT	5	5	BP2291	person	Pedahzur	code+22	
+פְּדָיָה	OT	7	7	BP2292;BP2293;BP2294;BP2295;BP2296	person	Pedaiah	code+22	
+פְּדָיָהוּ	OT	1	1	BP2296	person	Pedaiah	code+22	
+פְּלֶשֶׁת	OT	8	8	BL943	person	Pelaset	code+22	
+פְּלַטְיָה	OT	3	3	BP2305	person	Pelatya	code+22	
+פְּלַטְיָהוּ	OT	2	2	BP2304	person	Pelatyahu	code+22	
+פְּלַלְיָה	OT	1	1	BP2303	person	Pelaliah	code+22	
+פְּלָאיָה	OT	2	2	BP2301	person	Pelaya	code+22	
+פְּלָיָה	OT	1	1	BP2301	person	Pelaiah	code+22	
+פְּנִיאֵל	OT	1	1	BL930	person	Peniel	code+22	
+פְּנִנָּה	OT	3	2	BP2313	person	Peninnah	code+22	
+פְּנוּאֵל	OT	8	7	BL931	person	Penuel	code+22	
+פְּעֹור	OT	5	4	BL933	person	Peor	code+22	
+פְּעֻלְּתַי	OT	1	1	BP2324	person	Peullethai	code+22	
+פְּקַחְיָה	OT	3	3	BP2300	person	Pekahiah	code+22	
+פְּקֹוד	OT	2	2	BL928	person	Pekod	code+22	
+פְּרִידָא	OT	1	1	BP2318	person	Perida	code+22	
+פְּרָצִים	OT	1	1	BL851	person	Perazim	code+22	
+פְּרָת	OT	19	19	BL421	person	Euphrates	code+22	
+פְּרוּדָא	OT	1	1	BP2318	person	Peruda	code+22	
+פְּתַחְיָה	OT	4	4	BP2319;BP2322	person	Petahya	code+22	
+פְּתֹור	OT	2	2	BL939	person	Petora	code+22	
+פְּתוּאֵל	OT	1	1	BP2323	person	Pethuel	code+22	
+פִּי בֶסֶת	OT	1	1		person	Pibeset	code+22	
+פִּי הַחִירֹות	OT	3	3		person	Pi-hahiroth	code+22	
+פִּיכֹל	OT	3	3	BP2341	person	Phicol	code+22	
+פִּינְחָס	OT	25	24	BP2350;BP2351	person	Phinehas	code+22	
+פִּינֹן	OT	2	2	BP2360	person	Pinon	code+22	
+פִּישֹׁון	OT	1	1	BL951	person	Pishon	code+22	
+פִּיתֹון	OT	2	2	BP2363	person	Pithon	code+22	
+פִּלְדָּשׁ	OT	1	1	BP2357	person	Pildash	code+22	
+פִּלְחָא	OT	1	1		person	Hananiah	code+22	
+פִּלְטָי	OT	1	1	BP2359	person	Piltai	code+22	
+פִּסְגָּה	OT	8	8	BL1030;BL950	person	Pisgah	code+22	
+פִּסְפָּה	OT	1	1	BP2362	person	Pispa	code+22	
+פִּרְאָם	OT	1	1	BP2361	person	Piram	code+22	
+פִּרְעָתֹון	OT	1	1	BL949	person	Pirathon	code+22	
+פִּתֹם	OT	1	1	BL953	person	Pithom	code+22	
+פֶּלֶג	OT	7	7	BP2308	person	Peleg	code+22	
+פֶּלֶט	OT	2	2	BP2310	person	Pelet	code+22	
+פֶּלֶת	OT	2	2	BP2311	person	Peleth	code+22	
+פֶּקַח	OT	11	11	BP2299	person	Pekah	code+22	
+פֶּרֶץ	OT	15	13	BP2338	person	Perez	code+22	
+פֶּרֶץ עֻזָּה	OT	2	2	BP2916	person	Peretsuza	code+22	
+פֶּרֶשׁ	OT	1	1	BP2316	person	Peresh	code+22	
+פַּגְעִיאֵל	OT	5	5	BP2264	person	Pagiel	code+22	
+פַּדָּן	OT	1	1	BL915	person	Paddan-aram	code+22	
+פַּחַת מֹואָב	OT	6	6		person	Pahatmoab	code+22	
+פַּלְטִי	OT	3	3	BP2269	person	Palti	code+22	curated-additions
+פַּלְטִיאֵל	OT	2	2	BP2270	person	Paltiel	code+22	
+פַּלּוּא	OT	5	5	BP2325	person	Pallu	code+22	
+פַּעֲרַי	OT	1	1	BP2262	person	Paarai	code+22	
+פַּרְוָיִם	OT	1	1	BL922	person	Parvaim	code+22	
+פַּרְמַשְׁתָּא	OT	1	1	BP2271	person	Parmashta	code+22	
+פַּרְנָךְ	OT	1	1	BP2273	person	Parnach	code+22	
+פַּרְעֹה	OT	274	235	BP2328;BP2333	person	Pharaoh	code+22	curated-additions
+פַּרְעֹשׁ	OT	6	6	BP2274	person	Parosh	code+22	
+פַּרְפַּר	OT	1	1	BL940	person	Pharpar	code+22	
+פַּרְשַׁנְדָּתָא	OT	1	1	BP2277	person	Parsandata	code+22	
+פַּשְׁחוּר	OT	14	12	BP2283	person	Pashhur	code+22	
+פַּתְרֹוס	OT	5	5	BL362;BL925	person	Ppatros	code+22	
+פַּתְרֻסִים	OT	2	2	BP2288;BP923	person	Pathrusites	code+22	
+פָּארָן	OT	11	10	BL921	person	Paran	code+22	
+פָּדֹון	OT	2	2	BP2263	person	Padon	code+22	
+פָּלָל	OT	1	1	BP2268	person	Palal	code+22	
+פָּסֵחַ	OT	4	4	BP2280	person	Paseah	code+22	
+פָּסַךְ	OT	1	1	BP2279	person	Pasach	code+22	
+פָּעִי	OT	1	1	BL917	person	Pai	code+22	
+פָּעוּ	OT	1	1	BL927	person	Pau	code+22	
+פָּרַס	OT	34	30	BL938	person	Persia	code+22	
+פָּרָה	OT	1	1	BL920	person	Parah	code+22	
+פָּרוּחַ	OT	1	1	BP2278	person	Paruah	code+22	
+פֹּוטִי פֶרַע	OT	3	3		person	Potipera	code+22	
+פֹּוטִיפַר	OT	2	2	BP2368	person	Potiphar	code+22	
+פֹּורָתָא	OT	1	1	BP2366	person	Poratha	code+22	
+פֹּכֶרֶת הַצְּבָיִים	OT	2	2		person	Pokerethatsebayim	code+22	
+פֻּוָּה	OT	2	2	BP2373	person	Puvah	code+22	
+פֻּרָה	OT	2	2	BP2353	person	Purah	code+22	
+פּוּאָה	OT	2	2	BP2373	person	Puah	code+22	
+פּוּט	OT	7	7	BL962	person	Put	code+22	
+פּוּטִיאֵל	OT	1	1	BP2377	person	Putiel	code+22	
+פּוּל	OT	4	3	BP2376	person	Pul	code+22	
+פּוּנֹן	OT	2	2	BL961	person	Punon	code+22	
+פּוּעָה	OT	1	1	BP2372	person	Puah	code+22	
+צְבֹאיִם	OT	5	5	BL1244	person	Zeboiim	code+22	
+צְבֹעִים	OT	2	2	BL1245	person	Tseboim	code+22	
+צְדָד	OT	2	2		person	Tsedada	code+22	
+צְלָפְחָד	OT	11	9	BP3035	person	Zelophehad	code+22	
+צְמָרַיִם	OT	2	2	BL859	person	Zemaraim	code+22	
+צְנָן	OT	1	1	BL1250	person	Zenan	code+22	
+צְפִי	OT	1	1	BP3042	person	Zepho	code+22	
+צְפַנְיָה	OT	8	8	BP3039;BP3040	person	Zephaniah	code+22	
+צְפַנְיָהוּ	OT	2	2	BP3039;BP3040	person	Zephaniah	code+22	
+צְפַת	OT	1	1	BL1251	person	Zephath	code+22	
+צְפַתָה	OT	1	1	BL1223	person	Tsepata	code+22	
+צְפֹו	OT	2	2	BP3042	person	Zepho	code+22	
+צְפֹון	OT	1	1		person	Zephon	code+22	
+צְרִי	OT	1	1	BP3051	person	Zeri	code+22	
+צְרֵדָה	OT	2	2	BL1254	person	Tsereda	code+22	
+צְרֵרָה	OT	1	1		person	Tsererata	code+22	
+צְרֹור	OT	1	1	BP3052	person	Zeror	code+22	
+צְרוּיָה	OT	26	25	BL1215;BP3055;BP50	person	Zeruiah	code+22	
+צְרוּעָה	OT	1	1	BP3053	person	Zeruah	code+22	
+צִבְיָא	OT	1	1	BP3063	person	Zibia	code+22	
+צִבְיָה	OT	2	2	BP3064	person	Tsibya	code+22	
+צִבְעֹון	OT	8	7	BP3062	person	Zibeon	code+22	
+צִדְקִיָּה	OT	7	7	BP3031	person	Tsidqiya	code+22	
+צִדְקִיָּהוּ	OT	56	55	BP1750;BP3031	person	Zedekiah	code+22	
+צִדִּים	OT	1	1	BL1258	person	Ziddim	code+22	
+צִיֹּון	OT	154	154	BL1263;BL860	person	Zion	code+22	
+צִיבָא	OT	16	13	BP3060	person	Ziba	code+22	
+צִידֹון	OT	22	22	BL1093	person	Sidon	code+22	
+צִיחָא	OT	3	3	BP3078	person	Ziha	code+22	
+צִיעֹר	OT	1	1	BL1265	person	Zior	code+22	
+צִיץ	OT	1	1	BL1269	person	Ziz	code+22	
+צִלְּתַי	OT	2	2	BP3082	person	Tsiletay	code+22	
+צִלָּה	OT	3	3	BP3080	person	Zillah	code+22	
+צִן	OT	10	9	BL1261	person	Zin	code+22	
+צִפְיֹון	OT	1	1	BP3093	person	Ziphion	code+22	
+צִפֹּור	OT	7	7	BP3094	person	Zippor	code+22	
+צִפֹּרָה	OT	3	3	BP3095	person	Zipporah	code+22	
+צִקְלַג	OT	15	12	BL1259	person	Ziklag	code+22	
+צֵלָע	OT	2	2	BL1247	person	Zelah	code+22	
+צֵר	OT	1	1	BL1252	person	Zer	code+22	
+צֶלְצַח	OT	1	1	BL1248	person	Zelzah	code+22	
+צֶלֶק	OT	2	2	BP3034	person	Zelek	code+22	
+צֶמַח	OT	1	1		person	Tsemah	code+22	
+צֶרֶת	OT	1	1	BP3050	person	Zereth	code+22	
+צֶרֶת הַשַּׁחַר	OT	1	1		person	Tserethasahar	code+22	
+צַאֲנָן	OT	1	1	BL1234	person	Tsaanan	code+22	
+צַלְמֹון	OT	3	3	BL858;BP2982	person	Tsalmon	code+22	
+צַלְמֹנָה	OT	2	2	BL1238	person	Zalmonah	code+22	
+צַלְמֻנָּע	OT	12	9	BP2983	person	Zalmunna	code+22	
+צַעֲנַנִּים	OT	2	2	BL1235	person	Zaanannim	code+22	
+צָדֹוק	OT	53	50	BP2973	person	Zadok	code+22	
+צָחַר	OT	1	1		person	Tsahar	code+22	
+צָלָף	OT	1	1	BP2981	person	Zalaph	code+22	
+צָעִיר	OT	1	1		person	Tsaira	code+22	
+צָפְנַת פַּעְנֵחַ	OT	1	1		person	Tsapenat-paneah	code+22	
+צָפֹון	OT	2	2	BL1241	person	Zaphon	code+22	
+צָרְעָה	OT	10	10	BL1275	person	Zorah	code+22	
+צָרְפַת	OT	3	3	BL1242	person	Tsarepata	code+22	
+צָרְתָן	OT	3	3	BL1243	person	Zarethan	code+22	
+צֹובָא	OT	13	13	BL1272;BL1273;BL85	person	Zobah	code+22	
+צֹופַח	OT	2	2	BP3104	person	Zophah	code+22	
+צֹופַי	OT	1	1		person	Tsopay	code+22	
+צֹחַר	OT	5	5	BP3101;BP3102	person	Zohar	code+22	
+צֹעַן	OT	7	7	BL1270	person	Zoan	code+22	
+צֹעַר	OT	10	9	BL1271;BP3099	person	Zoar	code+22	
+צֹפַר	OT	4	4	BP3105	person	Tsopar	code+22	
+צֹר	OT	42	39	BL1184	person	Tyre	code+22	
+צוּעָר	OT	5	5	BP3107	person	Zuar	code+22	
+צוּף	OT	3	3	BL1276;BP3108	person	Tsup	code+22	
+צוּר	OT	5	5	BP3110;BP3111	person	Zur	code+22	
+צוּרִיאֵל	OT	1	1	BP3112	person	Zuriel	code+22	
+צוּרִישַׁדַּי	OT	5	5	BP3113	person	Zurishaddai	code+22	
+קְדֵמֹות	OT	4	4	BL675	person	Kedemoth	code+22	
+קְהֵלָתָה	OT	2	2	BL680	person	Kehelathah	code+22	
+קְהָת	OT	32	29	BP1790	person	Kohath	code+22	
+קְוֵא	OT	2	1		person	Kue	code+22	
+קְטוּרָה	OT	4	4	BP1782	person	Keturah	code+22	
+קְלִיטָא	OT	3	3	BP1772	person	Qelita	code+22	
+קְמוּאֵל	OT	3	3	BP1773;BP1774;BP1775	person	Kemuel	code+22	
+קְנַז	OT	11	11	BP1776;BP1777	person	Kenaz	code+22	
+קְנָת	OT	2	2	BL682	person	Kenath	code+22	
+קְעִילָה	OT	18	16	BL681	person	Keilah	code+22	
+קְצִיעָה	OT	1	1	BP1783	person	Qetsia	code+22	
+קְצִיץ	OT	1	1		person	Qetsits	code+22	
+קְרִיֹּות	OT	3	3	BL683;BL684	person	Qeriyot	code+22	
+קִבְצַיִם	OT	1	1	BL686	person	Kibzaim	code+22	
+קִבְרֹות הַתַּאֲוָה	OT	5	5		person	Qibrothataawa	code+22	
+קִדְרֹון	OT	11	10	BL687;BL688	person	Qidron	code+22	
+קִטְרֹון	OT	1	1	BL706	person	Kitron	code+22	
+קִינָה	OT	1	1	BL689	person	Kinah	code+22	
+קִיר	OT	4	4		person	Qira	code+22	
+קִיר חֲרָשֶׂת	OT	2	2		person	Qirharaset	code+22	
+קִיר חֶרֶשׂ	OT	3	3		person	Qirhares	code+22	
+קִיר מֹואָב	OT	1	1	BL815	person	Qirmoab	code+22	
+קִישׁ	OT	21	17	BP1784;BP1785;BP1786	person	Kish	code+22	
+קִישִׁי	OT	1	1	BP1788	person	Qisi	code+22	
+קִישֹׁון	OT	6	5	BL705	person	Kishon	code+22	
+קִרְיַת	OT	1	1	BL475	person	Qiryat	code+22	
+קִרְיַת אַרְבַּע	OT	9	9		person	Kiriath-arba	code+22	
+קִרְיַת בַּעַל	OT	2	2		person	Qiryatbaal	code+22	
+קִרְיַת חֻצֹות	OT	1	1		person	Qiryathutsot	code+22	
+קִרְיַת יְעָרִים	OT	19	18		person	Qiryatyearim	code+22	
+קִרְיַת סֵפֶר	OT	4	4		person	Qiryatseper	code+22	
+קִרְיַת סַנָּה	OT	1	1		person	Qiryatsana	code+22	
+קִרְיָתָיִם	OT	7	7	BL695	person	Kiriathaim	code+22	
+קִשְׁיֹון	OT	2	2	BL704	person	Kishion	code+22	
+קֵדְמָה	OT	2	2	BP1770	person	Kedemah	code+22	
+קֵדָר	OT	12	11	BL674	person	Kedar	code+22	
+קֵינָן	OT	6	6	BP534	person	Kenan	code+22	
+קֵירֹס	OT	2	2	BP1781	person	Keros	code+22	
+קֵלָיָה	OT	1	1	BP1771	person	Kelaiah	code+22	
+קֶדֶשׁ	OT	12	12	BL676;BL677;BL679	person	Kedesh	code+22	
+קֶרֶן הַפּוּךְ	OT	1	1		person	Qerenhappuk	code+22	
+קַבְצְאֵל	OT	3	3	BL660	person	Kabzeel	code+22	
+קַדְמִיאֵל	OT	8	8	BP1767	person	Kadmiel	code+22	
+קַטָּת	OT	1	1	BL673	person	Kattath	code+22	
+קַיִן	OT	19	16	BP533	person	Cain	code+22	
+קַלָּי	OT	1	1	BP1768	person	Kallai	code+22	
+קַנָּא	OT	1	1		person	Qana	code+22	
+קַרְנָיִם	OT	1	1	BL107	person	Qarnayim	code+22	
+קַרְקַע	OT	1	1		person	Qarqaa	code+22	
+קַרְקֹר	OT	1	1	BL669	person	Karkor	code+22	
+קַרְתָּה	OT	1	1	BL671	person	Kartah	code+22	
+קַרְתָּן	OT	1	1	BL672	person	Kartan	code+22	
+קָדֵשׁ	OT	18	18	BL661	person	Kadesh	code+22	
+קָדֵשׁ בַּרְנֵעַ	OT	10	10		person	Qadesbarnea	code+22	
+קָדֹושׁ	OT	1	1		person	Qados	code+22	
+קָטָן	OT	1	1	BP1354	person	Hakkatan	code+22	
+קָמֹון	OT	1	1	BL665	person	Kamon	code+22	
+קָנָה	OT	3	3	BL666;BL667	person	Kanah	code+22	
+קָרֵחַ	OT	14	14	BP919	person	Kareah	code+22	
+קֹהֶלֶת	OT	2	2		person	Qohelet	code+22	
+קֹולָיָה	OT	2	2	BP1791;BP1792	person	Kolaiah	code+22	
+קֹועַ	OT	1	1	BL708	person	Koa	code+22	
+קֹוץ	OT	6	6	BP958	person	Qots	code+22	
+קֹורֵא	OT	3	3	BP1797;BP1798	person	Kore	code+22	
+קֹרַח	OT	37	37	BP1793;BP1794;BP1795	person	Korah	code+22	
+קוּשָׁיָהוּ	OT	1	1		person	Kushaiah	code+22	
+רְאָיָה	OT	4	4	BP2399	person	Reaya	code+22	
+רְאוּבֵן	OT	72	68	BP2429	person	Reuben	code+22	
+רְאוּמָה	OT	1	1	BP2433	person	Reumah	code+22	
+רְזֹון	OT	1	1	BP2437	person	Rezon	code+22	
+רְחַבְיָה	OT	2	1	BP2409	person	Rehabiah	code+22	
+רְחַבְיָהוּ	OT	3	2	BP2409	person	Rehabiah	code+22	
+רְחַבְעָם	OT	50	41	BP2412	person	Rehoboam	code+22	
+רְחֹב	OT	10	10	BL987;BL988;BL989;BP2410	person	Rehob	code+22	
+רְחֹבֹות	OT	3	3	BL990;BL991	person	Rehoboth	code+22	
+רְחֹבֹת עִיר	OT	1	1		person	Rehoboth-ir	code+22	
+רְחוּם	OT	8	8	BP2413;BP2415	person	Rehum	code+22	
+רְמַלְיָהוּ	OT	13	13	BP2420	person	Remaliah	code+22	
+רְעֵלָיָה	OT	1	1	BP2406	person	Reelaiah	code+22	
+רְעוּ	OT	5	5	BP2428	person	Reu	code+22	
+רְעוּאֵל	OT	11	10	BP2432	person	Reuel	code+22	
+רְפִידִים	OT	5	5	BL996	person	Rephidim	code+22	
+רְפָאִים	OT	19	18	BL1196	person	Rephaim	code+22	
+רְפָאֵל	OT	1	1	BP2421	person	Rephael	code+22	
+רְפָיָה	OT	5	5	BP2423;BP2426	person	Rephaiah	code+22	
+רְצִין	OT	11	11	BP2435	person	Rezin	code+22	
+רִבְלָה	OT	11	11	BL1001	person	Riblah	code+22	
+רִבְקָה	OT	30	29	BP2401	person	Rebekah	code+22	
+רִיבַי	OT	2	2	BP2440	person	Ribay	code+22	
+רִיפַת	OT	1	1	BP2443	person	Riphath	code+22	
+רִמֹּון	OT	13	10	BL1003;BL1004	person	Rimmon	code+22	
+רִמֹּון פֶּרֶץ	OT	2	2		person	Rimonparets	code+22	
+רִמֹּונֹו	OT	1	1	BL649	person	Rimono	code+22	
+רִנָּה	OT	1	1	BP2442	person	Rina	code+22	
+רִסָּה	OT	2	2	BL1008	person	Rissah	code+22	
+רִצְיָא	OT	1	1	BP2434	person	Rizia	code+22	
+רִצְפָּה	OT	4	4	BP2444	person	Ritspa	code+22	
+רִתְמָה	OT	2	2	BL1009	person	Ritma	code+22	
+רֵכָב	OT	13	13	BP2403	person	Rechab	code+22	
+רֵכָה	OT	1	1	BP2405	person	Recah	code+22	
+רֵעִי	OT	1	1	BP2417	person	Rei	code+22	
+רֶבַע	OT	2	2	BP2400	person	Reba	code+22	
+רֶגֶם	OT	1	1	BP2407	person	Regem	code+22	
+רֶגֶם מֶלֶךְ	OT	1	1		person	Regemmelek	code+22	
+רֶמֶת	OT	1	1	BL994	person	Remeth	code+22	
+רֶסֶן	OT	1	1	BL997	person	Resen	code+22	
+רֶפַח	OT	1	1	BP2422	person	Rephah	code+22	
+רֶצֶף	OT	2	2	BL998	person	Rezeph	code+22	
+רֶקֶם	OT	6	6	BL993;BP2390;BP2418;BP2419	person	Rekem	code+22	
+רֶשֶׁף	OT	1	1	BP2427	person	Resheph	code+22	
+רַבִּית	OT	1	1	BL967	person	Rabbith	code+22	
+רַבָּה	OT	10	9	BL966	person	Rabbah	code+22	
+רַדַּי	OT	1	1	BP2387	person	Raddai	code+22	
+רַהַב	OT	6	6	BL362;BL969	person	Rahab	code+22	
+רַחַם	OT	1	1	BP2389	person	Raham	code+22	
+רַמְיָה	OT	1	1	BP2394	person	Ramiah	code+22	
+רַעְמְסֵס	OT	5	5	BL980	person	Rameses	code+22	
+רַעְמָה	OT	5	3	BL964;BP2380	person	Raamah	code+22	
+רַעַמְיָה	OT	1	1	BP2394	person	Raamiah	code+22	
+רַקַּת	OT	1	1	BL970	person	Rakkath	code+22	
+רַקֹּון	OT	1	1	BL971	person	Rakkon	code+22	
+רָהְגָּה	OT	1	1		person	Rohga	code+22	
+רָחֵל	OT	47	44	BP2386	person	Rachel	code+22	
+רָחָב	OT	5	5	BP2385	person	Rahab	code+22	
+רָכָל	OT	1	1	BL968	person	Racal	code+22	
+רָם	OT	7	6	BP2393	person	Ram	code+22	
+רָמָה	OT	36	34	BL972;BL973;BL974;BL975;BL976	person	Ramah	code+22	curated-additions
+רָמֹות	OT	1	1		person	Ramot	code+22	
+רָמֹת	OT	26	26	BL475;BL982;BL983;BL984	person	Ramoth	code+22	
+רָפָא	OT	4	4	BP2396;BP486	person	Rapa	code+22	
+רָפָה	OT	5	5	BP2396	person	Rapa	code+22	
+רָפוּא	OT	1	1	BP2397	person	Raphu	code+22	
+רֹאשׁ	OT	1	1	BP2447	person	Rosh	code+22	
+רֹגְלִים	OT	2	2	BL1012	person	Rogelim	code+22	
+רֹודָנִים	OT	1	1		person	Rodanims	code+22	
+רֹמַמְתִּי עֶזֶר	OT	2	2		person	Romamtiezer	code+22	
+רֻחָמָה	OT	1	1		person	Ruhama	code+22	
+רוּמָה	OT	2	2	BL1014;BL344	person	Dumah	code+22	
+רוּת	OT	12	12	BP2450	person	Ruth	code+22	
+שְׁאַלְתִּיאֵל	OT	10	10	BP2456	person	Shealtiel	code+22	
+שְׁאָל	OT	1	1	BP2564	person	Sheal	code+22	
+שְׁאָר יָשׁוּב	OT	1	1		person	Searyasub	code+22	
+שְׁבַנְיָה	OT	6	6	BP1713;BP2572;BP2574	person	Sebanya	code+22	
+שְׁבַנְיָהוּ	OT	1	1	BP2574	person	Sebanyahu	code+22	
+שְׁבָא	OT	23	23	BL1067	person	Sheba	code+22	
+שְׁבָאִים	OT	1	1		person	Sebayim	code+22	
+שְׁבָט	OT	1	1		person	Shebat	code+22	
+שְׁבָרִים	OT	1	1	BL1068	person	Sebarim	code+22	
+שְׁבוּאֵל	OT	3	3	BP2580	person	Sebuel	code+22	
+שְׁדֵיאוּר	OT	5	5	BP2591	person	Shedeur	code+22	
+שְׁוָא	OT	2	2	BP2675	person	Sewa	code+22	
+שְׁחַרְיָה	OT	1	1	BP2592	person	Shehariah	code+22	
+שְׁכֶם	OT	63	54	BL1069;BL1178	person	Shechem	code+22	
+שְׁכַנְיָה	OT	8	8	BP2581;BP2582;BP2583;BP2584	person	Shecaniah	code+22	
+שְׁכַנְיָהוּ	OT	2	2	BP2581;BP2582	person	Shecaniah	code+22	
+שְׁלֹמִי	OT	1	1	BP2604	person	Shelomi	code+22	
+שְׁלֹמִית	OT	8	8	BP2605;BP2606;BP2607;BP2608;BP2610	person	Shelomith	code+22	
+שְׁלֹמֹה	OT	293	263	BL585;BP2762	person	Solomon	code+22	
+שְׁלֹמֹות	OT	3	2	BP2606	person	Selomot	code+22	
+שְׁלֻמִיאֵל	OT	5	5	BP2612	person	Shelumiel	code+22	
+שְׁמִידָע	OT	3	3	BP2650	person	Shemida	code+22	
+שְׁמִירָמֹות	OT	4	4	BP2651	person	Semiramot	code+22	
+שְׁמַע	OT	1	1	BL1071	person	Shema	code+22	
+שְׁמַעְיָה	OT	34	32	BP2620;BP2621;BP2622;BP2623;BP2624;BP2626;BP2629;BP2630;BP2631;BP2632;BP2633;BP2634;BP2635;BP2636;BP2637;BP2638;BP2640	person	Shemaiah	code+22	
+שְׁמַעְיָהוּ	OT	7	7	BP2625;BP2627;BP2628;BP2635;BP2639;BP2640;BP2641	person	Semayahu	code+22	
+שְׁמַרְיָה	OT	3	3	BP2647	person	Shemariah	code+22	
+שְׁמַרְיָהוּ	OT	1	1	BP2647	person	Semaryahu	code+22	
+שְׁמָעָה	OT	1	1	BP2615	person	Shemaah	code+22	
+שְׁמוּאֵל	OT	140	120	BP2469;BP2654	person	Samuel	code+22	
+שְׁעַרְיָה	OT	2	2	BP2565	person	Sheariah	code+22	
+שְׁפִי	OT	1	1	BP2665	person	Shepho	code+22	
+שְׁפַטְיָה	OT	10	10	BP2658;BP2659;BP2660;BP2661;BP2664	person	Shephatiah	code+22	
+שְׁפַטְיָהוּ	OT	3	3	BP2656;BP2657;BP2664	person	Sepatyahu	code+22	
+שְׁפָם	OT	2	2	BL1073	person	Shepham	code+22	
+שְׁפֹו	OT	1	1	BP2665	person	Shepho	code+22	
+שְׁפוּפָם	OT	1	1		person	Shephupham	code+22	
+שְׁפוּפָן	OT	1	1		person	Shephuphan	code+22	
+שְׁתַר בֹּוזְנַי	OT	4	4		person	Setarbozenay	code+22	
+שִׁבְעָה	OT	1	1		person	Shibah	code+22	
+שִׁטִּים	OT	5	5	BL1086	person	Shittim	code+22	
+שִׁיאֹן	OT	1	1	BL1085	person	Shion	code+22	
+שִׁיזָא	OT	1	1	BP2714	person	Shiza	code+22	
+שִׁיחֹור	OT	4	4	BL259	person	Shihor	code+22	
+שִׁיחֹור לִבְנָת	OT	1	1		person	Sihorlibnat	code+22	
+שִׁימֹון	OT	1	1	BP2701	person	Simon	code+22	
+שִׁישָׁא	OT	1	1		person	Shisha	code+22	
+שִׁישָׁק	OT	7	6	BP2712	person	Shishak	code+22	
+שִׁכְּרֹון	OT	1	1		person	Sikerona	code+22	
+שִׁלְחִי	OT	2	2	BP2676	person	Shilhi	code+22	
+שִׁלְחִים	OT	1	1	BL1079	person	Shilhim	code+22	
+שִׁלְשָׁה	OT	1	1	BP2679	person	Shilshah	code+22	
+שִׁלֹה	OT	21	21	BL1081	person	Shiloh	code+22	
+שִׁלֹו	OT	12	11	BL1081	person	Shiloh	code+22	
+שִׁלֹחַ	OT	1	1	BL1080	person	Shiloah	code+22	
+שִׁלֵּם	OT	2	2	BP2677	person	Shillem	code+22	
+שִׁמְאָה	OT	1	1	BP2682	person	Shimeah	code+22	
+שִׁמְאָם	OT	1	1	BP2682	person	Shimeam	code+22	
+שִׁמְעִי	OT	45	41	BP2684;BP2685;BP2686;BP2687;BP2688;BP2689;BP2690;BP2691;BP2692;BP2693;BP2695;BP2696	person	Shimei	code+22	curated-additions
+שִׁמְעָא	OT	5	5	BP2547	person	Sima	code+22	
+שִׁמְעָה	OT	3	3	BP2682;BP2686	person	Sima	code+22	
+שִׁמְעָת	OT	2	2	BP2683	person	Simat	code+22	
+שִׁמְעֹון	OT	44	39	BP2697;BP2743	person	Simeon	code+22	
+שִׁמְרִי	OT	4	4	BP2704	person	Simri	code+22	
+שִׁמְרִית	OT	1	1		person	Shimrith	code+22	
+שִׁמְרָת	OT	1	1	BP2702	person	Shimrath	code+22	
+שִׁמְרֹון	OT	5	5	BL1082	person	Shimron	code+22	
+שִׁמְרֹון מְראֹון	OT	1	1		person	Simronmeron	code+22	
+שִׁמְשַׁי	OT	4	4	BP2707	person	Simsay	code+22	
+שִׁמְשֹׁון	OT	38	37	BP2468	person	Samson	code+22	
+שִׁנְאָב	OT	1	1	BP2708	person	Shinab	code+22	
+שִׁנְעָר	OT	8	8	BL1084	person	Shinar	code+22	
+שִׁפְטָן	OT	1	1	BP2711	person	Shiphtan	code+22	
+שִׁפְעִי	OT	1	1	BP2709	person	Shiphi	code+22	
+שִׁפְרָה	OT	1	1	BP2710	person	Shiphrah	code+22	
+שִׁרְטַי	OT	1	1	BP2713	person	Shitrai	code+22	
+שֵׁלֶשׁ	OT	1	1	BP2603	person	Shelesh	code+22	
+שֵׁלָה	OT	8	8	BP2593	person	Shelah	code+22	
+שֵׁם	OT	17	16	BP2613	person	Shem	code+22	
+שֵׁן	OT	1	1	BL1072	person	Sen	code+22	
+שֵׁרֵבְיָה	OT	8	8	BP2668	person	Sherebiah	code+22	
+שֵׁשְׁבַּצַּר	OT	4	4		person	Sesebatsar	code+22	
+שֵׁשַׁי	OT	3	3	BP2671	person	Sheshai	code+22	
+שֵׁשַׁךְ	OT	2	2		person	Sesak	code+22	
+שֵׁשָׁן	OT	5	3	BP2672	person	Sheshan	code+22	
+שֵׁת	OT	8	8	BP2504	person	Seth	code+22	
+שֵׁתָר	OT	1	1	BP2673	person	Shethar	code+22	
+שֶׁאֱרָה	OT	1	1	BP2666	person	Seera	code+22	
+שֶׁבְנָא	OT	7	7	BP2577	person	Shebna	code+22	
+שֶׁבְנָה	OT	2	2	BP2577	person	Shebnah	code+22	
+שֶׁבֶר	OT	1	1	BP2576	person	Sheber	code+22	
+שֶׁבַע	OT	44	42	BL170	person	Beersheba	code+22	
+שֶׁכֶם	OT	3	3	BL1069	person	Shechem	code+22	
+שֶׁלֶמְיָה	OT	5	5	BP2594;BP2597;BP2598;BP2599	person	Shelemiah	code+22	
+שֶׁלֶמְיָהוּ	OT	5	5	BP2595;BP2596;BP2597;BP2599	person	Shelemiah	code+22	
+שֶׁלֶף	OT	2	2	BP2602	person	Sheleph	code+22	
+שֶׁלַח	OT	10	8	BP2593	person	Shelah	code+22	curated-additions
+שֶׁמְאֵבֶר	OT	1	1	BP2648	person	Shemeber	code+22	
+שֶׁמֶד	OT	1	1	BP2532	person	Shemed	code+22	
+שֶׁמֶר	OT	4	3	BP2649	person	Semer	code+22	
+שֶׁמַע	OT	5	5	BP2614;BP2616	person	Sama	code+22	
+שֶׁנְאַצַּר	OT	1	1	BP2655	person	Shenazzar	code+22	
+שֶׁפֶר	OT	2	2	BL854	person	Shepher	code+22	
+שֶׁרֶשׁ	OT	1	1	BP2669	person	Sheresh	code+22	
+שַׁבְּתַי	OT	3	3	BP2511	person	Shabbethai	code+22	
+שַׁדְרַךְ	OT	15	14		person	Sadrak	code+22	
+שַׁדַּי	OT	48	48	BP1324	person	Almighty	code+22	
+שַׁוְשָׁא	OT	1	1		person	Shavsha	code+22	
+שַׁחֲצִימָה	OT	1	1		person	Sahatsima	code+22	
+שַׁחֲרַיִם	OT	1	1	BP2513	person	Shaharaim	code+22	
+שַׁלְמַן	OT	1	1		person	Salman	code+22	
+שַׁלְמַנְאֶסֶר	OT	2	2	BP2529	person	Shalmaneser	code+22	
+שַׁלְמָי	OT	2	2	BP2528	person	Salmay	code+22	
+שַׁלֶּכֶת	OT	1	1	BL1059	person	Shallecheth	code+22	
+שַׁלּוּם	OT	27	26	BP2514;BP2515;BP2516;BP2517;BP2518;BP2519;BP2520;BP2521;BP2522;BP2523	person	Shallum	code+22	
+שַׁלּוּן	OT	1	1		person	Salun	code+22	
+שַׁמְגַּר	OT	2	2	BP2534	person	Shamgar	code+22	
+שַׁמְהוּת	OT	1	1	BP2535	person	Shamhuth	code+22	
+שַׁמְשְׁרַי	OT	1	1	BP2548	person	Shamsherai	code+22	
+שַׁמַּי	OT	6	5	BP2544	person	Shammai	code+22	
+שַׁמָּא	OT	2	2	BP2537	person	Sama	code+22	
+שַׁמָּה	OT	7	7	BP2538	person	Shammah	code+22	
+שַׁמֹּות	OT	1	1	BP2538	person	Shammoth	code+22	
+שַׁמּוּעַ	OT	5	5	BP2545	person	Shammua	code+22	
+שַׁעֲלִים	OT	1	1	BL1054	person	Shaalim	code+22	
+שַׁעֲלַבִּין	OT	1	1	BL1052	person	Shaalabbin	code+22	
+שַׁעֲרַיִם	OT	3	3	BL1055	person	Shaaraim	code+22	
+שַׁעֲשְׁגַז	OT	1	1	BP2508	person	Shaashgaz	code+22	
+שַׁעַלְבִים	OT	2	2	BL1053	person	Shaalbim	code+22	
+שָׁאוּל	OT	406	335	BP2478;BP2562;BP2563	person	Saul	code+22	
+שָׁגֵה	OT	1	1		person	Shagee	code+22	
+שָׁוֵה	OT	2	2	BL1216	person	Shaveh	code+22	curated-additions
+שָׁלִשָׁה	OT	1	1	BL1058	person	Shalishah	code+22	
+שָׁלֵם	OT	2	2	BL1018	person	Salem	code+22	
+שָׁמְרָיִן	OT	2	2	BL1022	person	Somrayin	code+22	
+שָׁמִיר	OT	4	4	BL1060;BL1061	person	Shamir	code+22	
+שָׁמָע	OT	1	1	BP2530	person	Shama	code+22	
+שָׁעַף	OT	2	2	BP2506	person	Shaaph	code+22	
+שָׁפִיר	OT	1	1	BL854	person	Sapir	code+22	
+שָׁפָט	OT	8	8	BP2552;BP2553;BP2555	person	Shaphat	code+22	
+שָׁפָם	OT	1	1	BP2549	person	Shapham	code+22	
+שָׁפָן	OT	30	24	BP2550	person	Shaphan	code+22	
+שָׁרַי	OT	1	1	BP2557	person	Sharai	code+22	
+שָׁרָר	OT	1	1	BP2558	person	Sharar	code+22	
+שָׁרֹון	OT	7	7	BL1063;BL719	person	Sharon	code+22	
+שָׁרוּחֶן	OT	1	1	BL1065	person	Sharuhen	code+22	
+שָׁשַׁי	OT	1	1	BP2560	person	Shashai	code+22	
+שָׁשָׁק	OT	2	2	BP2561	person	Shashak	code+22	
+שֹׁבִי	OT	1	1	BP2722	person	Sobi	code+22	
+שֹׁבָי	OT	2	2	BP2718	person	Shobai	code+22	
+שֹׁהַם	OT	1	1	BP2723	person	Shoham	code+22	
+שֹׁובֵק	OT	1	1	BP2721	person	Hasshub	code+22	
+שֹׁובַךְ	OT	2	2	BP2717	person	Shobach	code+22	
+שֹׁובָב	OT	4	4	BP2716	person	Sobab	code+22	
+שֹׁובָל	OT	9	9	BP2719	person	Shobal	code+22	
+שֹׁומֵר	OT	1	1	BP2725	person	Shomer	code+22	
+שֹׁועַ	OT	2	2	BL1087	person	Soa	code+22	
+שֹׁופַךְ	OT	2	2	BP2717	person	Shophach	code+22	
+שֹׁמְרֹון	OT	109	101	BL1022	person	Samaria	code+22	
+שֹׁמֵר	OT	1	1	BP2725	person	Somer	code+22	
+שֻׁפִּים	OT	3	3	BP2732;BP2733	person	Suppim	code+22	
+שׁוּבָאֵל	OT	3	2		person	Shubael	code+22	
+שׁוּחַ	OT	2	2	BP2728	person	Shuah	code+22	
+שׁוּחָה	OT	1	1	BP2729	person	Shuhah	code+22	
+שׁוּחָם	OT	1	1		person	Shuham	code+22	
+שׁוּנִי	OT	3	2	BP2731	person	Shuni	code+22	curated-additions
+שׁוּנֵם	OT	3	3	BL1089	person	Shunem	code+22	
+שׁוּעַ	OT	3	3	BP2726	person	Shua	code+22	
+שׁוּעָא	OT	1	1	BP2726	person	Shua	code+22	
+שׁוּעָל	OT	2	2	BL1088;BP2730	person	Shual	code+22	
+שׁוּר	OT	6	6	BL1090	person	Shur	code+22	
+שׁוּשַׁן	OT	21	19	BL1118	person	Susa	code+22	
+שׁוּתֶלַח	OT	4	4	BP2734	person	Shuthelah	code+22	
+שְׂבָם	OT	1	1	BL1038	person	Sebam	code+22	
+שְׂגוּב	OT	3	3	BP2483	person	Segub	code+22	
+שְׂנִיר	OT	4	4	BL1047	person	Senir	code+22	
+שְׂעִירָה	OT	1	1		person	Seirata	code+22	
+שְׂעֹרִים	OT	1	1	BP2491	person	Seorim	code+22	
+שְׂרָיָה	OT	19	17	BP2493;BP2494;BP2495;BP2497;BP2500	person	Seraiah	code+22	
+שְׂרָיָהוּ	OT	1	1	BP2496	person	Seraiah	code+22	
+שְׂרוּג	OT	5	5	BP2503	person	Serug	code+22	
+שִׂבְמָה	OT	5	5	BL1091	person	Sibmah	code+22	
+שִׂדִּים	OT	3	3	BL1218	person	Siddim	code+22	
+שִׂטְנָה	OT	1	1	BL1102	person	Sitnah	code+22	
+שִׂיאֹן	OT	1	1		person	Sirion	code+22	
+שִׂפְמֹות	OT	1	1	BL1099	person	Siphmoth	code+22	
+שִׂרְיֹן	OT	2	2	BL1101	person	Sirion	code+22	
+שֵׂעִיר	OT	39	38	BL1042;BL1215;BL852;BL853	person	Seir	code+22	
+שֶׂכוּ	OT	1	1	BL1041	person	Seku	code+22	
+שֶׂרַח	OT	3	3	BP2492	person	Serah	code+22	
+שַׂלְמָא	OT	4	3	BP2462;BP2463	person	Salma	code+22	
+שַׂלְמָה	OT	1	1	BP2463	person	Salmon	code+22	
+שַׂלְמֹון	OT	1	1	BP2463	person	Salmon	code+22	
+שַׂמְלָה	OT	4	4	BP2467	person	Samlah	code+22	
+שַׂר סְכִים	OT	1	1		person	Sarsekim	code+22	
+שַׂרְאֶצֶר	OT	3	3	BP2559	person	Saretser	code+22	
+שָׂכְיָה	OT	1	1	BP2512	person	Sachia	code+22	
+שָׂכָר	OT	2	2	BP2453	person	Sakar	code+22	
+שָׂרִיד	OT	2	2	BL1028	person	Sarid	code+22	
+שָׂרַי	OT	17	13	BP2473	person	Sarai	code+22	
+שָׂרָה	OT	38	32	BP2473	person	Sarah	code+22	
+שָׂרָף	OT	1	1	BP2474	person	Sarap	code+22	
+שֹׂוכֹה	OT	8	7	BL1105;BL1106	person	Socoh	code+22	
+שֹׂרֵק	OT	1	1	BL1220	person	Sorek	code+22	
+תְּחִנָּה	OT	1	1	BP2834	person	Paseah	code+22	
+תְּלַאשָּׂר	OT	2	2	BL1145	person	Telassar	code+22	
+תְּקֹועַ	OT	7	7	BL1142	person	Teqoa	code+22	
+תִּבְנִי	OT	3	2	BP2853	person	Tibni	code+22	
+תִּגְלַת פִּלְאֶסֶר	OT	3	3		person	Tiglatpileser	code+22	
+תִּדְעָל	OT	2	2	BP2854	person	Tidal	code+22	
+תִּילֹון	OT	1	1	BP2857	person	Tilon	code+22	
+תִּירְיָא	OT	1	1	BP2867	person	Tiria	code+22	
+תִּירָס	OT	2	2	BP2864	person	Tiras	code+22	
+תִּלְּגַת פִּלְנְאֶסֶר	OT	3	3		person	Tilegatpilneeser	code+22	
+תִּמְנַת חֶרֶס	OT	1	1		person	Timnatheres	code+22	
+תִּמְנַת סֶרַח	OT	2	2		person	Timnatserah	code+22	
+תִּמְנָה	OT	12	10	BL1164	person	Timnah	code+22	
+תִּמְנָע	OT	6	6	BP2859	person	Timna	code+22	
+תִּפְסַח	OT	2	2	BL1168;BL1169	person	Tipsah	code+22	
+תִּקְוָה	OT	2	2	BP2856	person	Tikvah	code+22	
+תִּרְהָקָה	OT	2	2	BP2865	person	Sennacherib, Tirhakah	code+22	
+תִּרְחֲנָה	OT	1	1	BP2866	person	Tirhanah	code+22	
+תִּרְצָה	OT	18	17	BL1170	person	Tirzah	code+22	
+תֵּבֵץ	OT	3	2	BL1157	person	Thebez	code+22	
+תֵּימָא	OT	5	5	BL1149	person	Tema	code+22	
+תֵּימָן	OT	11	11	BL1150	person	Teman	code+22	
+תֵּל אָבִיב	OT	1	1		person	Telabib	code+22	
+תֵּל חַרְשָׁא	OT	2	2		person	Telharsa	code+22	
+תֵּל מֶלַח	OT	2	2		person	Telmelah	code+22	
+תֶּלַח	OT	1	1	BP2835	person	Telah	code+22	
+תֶּרֶשׁ	OT	2	2	BP2842	person	Teresh	code+22	
+תֶּרַח	OT	11	9	BP2841	person	Terah	code+22	
+תַּאְרֵעַ	OT	1	1	BP2798	person	Tarea	code+22	
+תַּאֲנַת שִׁלֹה	OT	1	1		person	Taanatsilo	code+22	
+תַּבְעֵרָה	OT	2	2	BL1127	person	Taberah	code+22	
+תַּדְמֹר	OT	2	2	BL1131	person	Tadmor	code+22	
+תַּחְפְּנֵיס	OT	3	2	BP2788	person	Tahpeneys	code+22	
+תַּחְפַּנְחֵס	OT	7	7	BL1133	person	Tahpanhes	code+22	
+תַּחְרֵעַ	OT	1	1	BP2798	person	Tahrea	code+22	
+תַּחְתִּים חָדְשִׁי	OT	1	1		person	Tahtimhodsi	code+22	
+תַּחַן	OT	2	2	BP2783	person	Tahan	code+22	
+תַּחַשׁ	OT	1	1	BP2845	person	Tahash	code+22	
+תַּחַת	OT	6	5	BL1132;BP2786	person	Tahat	code+22	
+תַּלְמַי	OT	6	6	BP2789;BP2790	person	Talmai	code+22	
+תַּמּוּז	OT	1	1		person	Tammuz	code+22	
+תַּנְחֻמֶת	OT	2	2	BP2795	person	Tanhumet	code+22	
+תַּעֲנַךְ	OT	7	7	BL1124	person	Taanach	code+22	
+תַּפֻּחַ	OT	1	1	BP2797	person	Tappuah	code+22	
+תַּפּוּחַ	OT	5	4	BL1136;BL1137	person	Tappuah	code+22	
+תַּרְאֲלָה	OT	1	1	BL1138	person	Taralah	code+22	
+תַּרְשִׁישׁ	OT	28	24	BL1139;BP2799;BP2800	person	Tarshish	code+22	
+תַּרְתָּק	OT	1	1		person	Tartaq	code+22	
+תַּתְּנַי	OT	4	4	BP2831	person	Tatenay	code+22	
+תָּבֹור	OT	10	10	BL1128;BL1130;BL857	person	Tabor	code+22	
+תָּמַח	OT	2	2	BP2846	person	Temah	code+22	
+תָּמָר	OT	24	22	BL1135;BP2792;BP2793;BP2794	person	Tamar	code+22	
+תָּקְהַת	OT	1	1	BP2856	person	Tokhath	code+22	
+תָּרְמָה	OT	1	1		person	Torma	code+22	
+תָּרַח	OT	2	2	BL1151	person	Terah	code+22	
+תֹּוגַרְמָה	OT	4	4	BL239;BP2875	person	Togarmah	code+22	
+תֹּוחַ	OT	1	1		person	Toah	code+22	
+תֹּולָד	OT	1	1	BL1174	person	Tolad	code+22	
+תֹּולָע	OT	6	5	BP2878	person	Tola	code+22	
+תֹּחוּ	OT	1	1	BP2876	person	Tohu	code+22	
+תֹּכֶן	OT	1	1	BL1173	person	Token	code+22	
+תֹּעוּ	OT	5	4	BP2877	person	Toi	code+22	
+תֹּפֶל	OT	1	1	BL1175	person	Topel	code+22	
+תֹּפֶת	OT	9	8	BL1176	person	Topet	code+22	
+תֻּבַל	OT	8	8	BL1183	person	Tubal	code+22	
+תּוּבַל קַיִן	OT	2	1		person	Tubal-cain	code+22	
+ἄψινθος	NT	1	1		title	Apsinthos	code+22	
+Ἀαρών	NT	5	5	BP1	person	Aaron	code+22	
+Ἀβαδδών	NT	1	1	BP2	title	Abaddon	code+22	
+Ἀβιά	NT	3	2	BP36	person	Abijah	code+22	
+Ἀβιαθάρ	NT	1	1	BP20	person	Abiathar	code+22	
+Ἀβιληνή	NT	1	1	BL12	place	Abilene	code+22	
+Ἀβιούδ	NT	2	1	BP56	person	Abiud	code+22	
+Ἀβραάμ	NT	73	69	BP58	person	Abraham	code+22	
+Ἀγρίππας	NT	11	11	BP111	person	Agrippa	code+22	
+Ἀδάμ	NT	9	7	BP78	person	Adam	code+22	
+Ἀδδί	NT	1	1	BP81	person	Addi	code+22	
+Ἀδρίας	NT	1	1	BL986	place	Adrias	code+22	
+Ἀδραμυττηνός	NT	1	1		gentilic	Adramuttenos	code+22	
+Ἀζώρ	NT	2	2	BP559	person	Azor	code+22	
+Ἀθηναῖος	NT	2	2				code	
+Ἀθῆναι	NT	4	4	BL118	place	Athenai	code+22	
+Ἀκελδαμά	NT	1	1	BL43	place	Akeldama	code+22	
+Ἀκύλας	NT	6	6	BP279	person	Aquila	code+22	
+Ἀλέξανδρος	NT	6	5	BP186;BP187;BP188;BP189	person	Alexander	code+22	
+Ἀλεξανδρεύς	NT	2	2	BL46	gentilic	Alexandreus	code+22	
+Ἀλεξανδρῖνος	NT	2	2		gentilic	Alexandrinos	code+22	
+Ἀλφα	NT	3	3		title	Alpha	code+22	
+Ἀλφαῖος	NT	5	5	BP192;BP193	person	Alphaios	code+22	
+Ἀμιναδάβ	NT	3	2	BP228	person	Amminadab	code+22	
+Ἀμπλίας	NT	1	1	BP241	person	Ampliatus	code+22	
+Ἀμφίπολις	NT	1	1	BL59	place	Amphipolis	code+22	
+Ἀμώς	NT	3	2	BP236;BP239	person	Amos	code+22	
+Ἀνανίας	NT	11	10	BP258;BP259;BP260	person	Ananias	code+22	
+Ἀνδρέας	NT	13	12	BP264	person	Andrew	code+22	
+Ἀνδρόνικος	NT	1	1	BP265	person	Andronicus	code+22	
+Ἀντίπας	NT	1	1	BP270	person	Antipas	code+22	
+Ἀντιοχεύς	NT	1	1	BL68	gentilic	Antiocheus	code+22	
+Ἀντιπατρίς	NT	1	1	BL70	place	Antipatris	code+22	
+Ἀντιόχεια	NT	18	17	BL68	place	Antioch	code+22	
+Ἀπελλῆς	NT	1	1	BP273	person	Apelles	code+22	
+Ἀπολλωνία	NT	1	1	BL76	place	Apollonia	code+22	
+Ἀπολλύων	NT	1	1		title	Apolluon	code+22	
+Ἀπολλῶς	NT	10	10	BP276	person	Apollos	code+22	
+Ἀπφία	NT	1	1	BP278	person	Apphia	code+22	
+Ἀράμ	NT	2	2	BP2391	person	Ram	code+22	
+Ἀρέτας	NT	1	1	BP297	person	Aretas	code+22	
+Ἀρίσταρχος	NT	5	5	BP306	person	Aristarchos	code+22	
+Ἀραβία	NT	2	2	BL80	place	Arabia	code+22	
+Ἀρεοπαγίτης	NT	1	1	BL87	gentilic	Areopagite	code+22	
+Ἀριμαθαία	NT	4	4	BL90	place	Arimathaia	code+22	
+Ἀριστόβουλος	NT	1	1	BP307	person	Aristobulus	code+22	
+Ἀρμαγεδδών	NT	1	1	BL91	place	Armageddon	code+22	
+Ἀρνὶ	NT	1	1		person	Arni	code+22	
+Ἀρτεμάς	NT	1	1	BP315	person	Artemas	code+22	
+Ἀρφαξάδ	NT	1	1	BP312	person	Arphaxad	code+22	
+Ἀρχέλαος	NT	1	1	BP291	person	Archelaus	code+22	
+Ἀσά	NT	2	2		person	Asa	code+22	
+Ἀσήρ	NT	2	2	BP337	person	Aser	code+22	
+Ἀσία	NT	18	18	BL108	place	Asia	code+22	
+Ἀσιάρχης	NT	1	1	BL108	title	Asia	code+22	
+Ἀσιανός	NT	1	1	BL108	gentilic	Asia	code+22	
+Ἀσύγκριτος	NT	1	1	BP353	person	Asyncritus	code+22	
+Ἀττάλεια	NT	1	1	BL120	place	Attalia	code+22	
+Ἀχάζ	NT	2	1	BP118	person	Ahaz	code+22	
+Ἀχαΐα	NT	10	10	BL16	place	Achaia	code+22	
+Ἀχαϊκός	NT	1	1	BP60	person	Achaicus	code+22	
+Ἀχείμ	NT	2	1	BP65	person	Achim	code+22	
+Ἄβελ	NT	4	4	BP13	person	Abel	code+22	
+Ἄγαβος	NT	2	2	BP107	person	Agabus	code+22	
+Ἄγαρ	NT	2	2	BP1348	person	Hagar	code+22	
+Ἄζωτος	NT	1	1	BL132	place	Azotus	code+22	
+Ἄννα	NT	1	1	BP268	person	Anna	code+22	
+Ἄννας	NT	4	4	BP269	person	Annas	code+22	
+Ἄππιος	NT	1	1	BL427	place	Appios	code+22	
+Ἄραψ	NT	1	1	BL80	gentilic	Arabs	code+22	
+Ἄρειος Πάγος	NT	4	2	BL87	place	Areiospagos	code+22	
+Ἄρτεμις	NT	5	5	BP1008	title	Artemis	code+22	
+Ἄρχιππος	NT	2	2	BP292	person	Archippus	code+22	
+Ἄσσος	NT	2	2	BL110	place	Assos	code+22	
+ἐλαιών	NT	12	12		place	Elaion	code+22	
+Ἐβέρ	NT	1	1	BP1030	person	Eber	code+22	
+Ἐζεκίας	NT	2	2	BP1512	person	Hezekiah	code+22	
+Ἐλαμίτης	NT	1	1	BL365	gentilic	Elamites	code+22	
+Ἐλεάζαρ	NT	2	1	BP1069	person	Eleazar	code+22	
+Ἐλιέζερ	NT	1	1	BP1123	person	Eliezer	code+22	
+Ἐλιακείμ	NT	3	2	BP1087;BP1088	person	Eliakim	code+22	
+Ἐλιούδ	NT	2	2	BP1164	person	Eliud	code+22	
+Ἐλισάβετ	NT	9	8	BP1152	person	Elizabeth	code+22	
+Ἐλισσαῖος	NT	1	1	BP1153	person	Elisha	code+22	
+Ἐλμωδάμ	NT	1	1	BP1175	person	Elmadam	code+22	
+Ἐλύμας	NT	1	1	BP403	person	Elymas	code+22	
+Ἐμμανουήλ	NT	1	1	BP7200	title	Immanuel	code+22	
+Ἐμμαούς	NT	1	1	BL382	place	Emmaus	code+22	
+Ἐμμόρ	NT	1	1	BP1365	person	Hamor	code+22	
+Ἐνώς	NT	1	1	BP1193	person	Enosh	code+22	
+Ἐνώχ	NT	3	3	BP1192	person	Enoch	code+22	
+Ἐπαίνετος	NT	1	1	BP1194	person	Epenetus	code+22	
+Ἐπαφρόδιτος	NT	2	2	BP1196	person	Epaphroditus	code+22	
+Ἐπαφρᾶς	NT	3	3	BP1195	person	Epaphras	code+22	
+Ἐπικούρειος	NT	1	1		title	Epicurean	code+22	
+Ἐσλί	NT	1	1	BP1221	person	Esli	code+22	
+Ἐσρώμ	NT	3	2	BP1520	person	Hezron	code+22	
+Ἐφέσιος	NT	5	4				code	
+Ἐφραίμ	NT	1	1	BP1206	place	Ephraim	code+22	
+Ἑβραῖος	NT	4	3				code	
+Ἑλλάς	NT	1	1	BL495	place	Greece	code+22	
+Ἑλληνίς	NT	2	2	BL495	gentilic	Greek	code+22	
+Ἑλληνιστής	NT	3	3	BL495	gentilic	Ellenistes	code+22	
+Ἑρμογένης	NT	1	1	BP1503	person	Hermogenes	code+22	
+Ἑρμᾶς	NT	1	1	BP1501	person	Hermes	code+22	
+Ἑρμῆς	NT	2	2	BP1502	title	Ermes	code+22	
+Ἔραστος	NT	3	3	BP1213	person	Erastus	code+22	
+Ἔφεσος	NT	16	16	BL400	place	Ephesus	code+22	
+Ἕλλην	NT	25	24	BL495	gentilic	Greeks	code+22	
+Ἠσαῦ	NT	3	3	BP1216	place	Esau	code+22	
+Ἡλί	NT	1	1	BP1484	person	Heli	code+22	
+Ἡλίας	NT	29	29	BP1131	person	Elijah	code+22	
+Ἡρωδίων	NT	1	1	BP1508	person	Herodion	code+22	
+Ἡρωδιάς	NT	6	6	BP1505;BP1507	person	Herodias	code+22	
+Ἡρωδιανοί	NT	3	3		title	Herodians	code+22	
+Ἡρώδης	NT	43	40	BP1504;BP1505;BP1506;BP1507	person	Herod	code+22	
+Ἡσαΐας	NT	22	22	BP617	person	Isaiah	code+22	
+Ἤρ	NT	1	1	BP1211	person	Er	code+22	
+Ἰάειρος	NT	2	2	BP711	person	Jairus	code+22	
+Ἰάκωβος	NT	42	38	BP717;BP718;BP719	person	James	code+22	
+Ἰάρεδ	NT	1	1	BP730	person	Jared	code+22	
+Ἰάσων	NT	5	5	BP742	person	Jason	code+22	
+Ἰακώβ	NT	27	25	BP682;BP683	person	Jacob	code+22	
+Ἰαμβρῆς	NT	1	1	BP716	person	Jambres	code+22	
+Ἰαννά	NT	1	1	BP724	person	Jannai	code+22	
+Ἰαννῆς	NT	1	1	BP725	person	Jannes	code+22	
+Ἰδουμαία	NT	1	1	BL357	place	Idumea	code+22	
+Ἰεζαβήλ	NT	1	1	BP1605	person	Jezebel	code+22	
+Ἰεσσαί	NT	5	5	BP903	person	Jesse	code+22	
+Ἰεφθάε	NT	1	1	BP839	person	Jephthah	code+22	
+Ἰεχονίας	NT	2	2	BP791	person	Jeconiah	code+22	
+Ἰησοῦς	NT	917	878	BP1729;BP7200;BP904	person	Jesus	code+22	
+Ἰκόνιον	NT	6	6	BL590	place	Iconium	code+22	
+Ἰλλυρικόν	NT	1	1	BL595	place	Illyricum	code+22	
+Ἰορδάνης	NT	15	15	BL653	place	Jordan	code+22	
+Ἰουδά	NT	3	2	BL657	place	Judah	code+22	
+Ἰουδαία	NT	44	44	BL658	place	Judea	code+22	
+Ἰουδαϊσμός	NT	2	2		title	Ioudaismos	code+22	
+Ἰουδαῖος	NT	194	185		gentilic	Jew	code+22	
+Ἰουλία	NT	1	1	BP1762	person	Julia	code+22	
+Ἰουνιᾶς	NT	1	1	BP1764	person	Junia	code+22	
+Ἰούδας	NT	41	40	BL657;BP1749;BP1750;BP1755;BP1756;BP1757;BP1758;BP1759	person	Judas	code+22	
+Ἰούλιος	NT	2	2	BP1763	person	Julius	code+22	
+Ἰοῦστος	NT	3	3	BP1766	person	Justus	code+22	
+Ἰσαάκ	NT	20	18	BP616	person	Isaac	code+22	
+Ἰσαχάρ	NT	1	1		person	Issachar	code+22	
+Ἰσκαριώτης, Ἰσκαριώθ	NT	11	11	BL683	person	Iscariot	code+22	
+Ἰσραήλ	NT	68	66	BP682	place	Israel	code+22	
+Ἰσραηλίτης	NT	9	9	BP682			code	
+Ἰταλία	NT	4	4	BL601	place	Italia	code+22	
+Ἰταλικός	NT	1	1		gentilic	Italikos	code+22	
+Ἰτουραΐα	NT	1	1		place	Itouraia	code+22	
+Ἰωάθαμ	NT	2	1	BP1734	person	Jotham	code+22	
+Ἰωάννα, Ἰωανάν	NT	2	2	BP1628	person	Joanna	code+22	
+Ἰωάννης	NT	135	131	BP1676;BP1677;BP1678	person	John	code+22	
+Ἰωήλ	NT	1	1	BP1659	person	Joel	code+22	
+Ἰωαννᾶς	NT	1	1		person	Joanan	code+22	
+Ἰωδά	NT	1	1	BP1750	person	Joda	code+22	
+Ἰωνάν	NT	1	1	BP1690	person	Jonam	code+22	
+Ἰωνᾶς	NT	9	7	BP1689	person	Jonah	code+22	
+Ἰωράμ	NT	2	1	BP803	person	Joram	code+22	
+Ἰωρείμ	NT	1	1	BP1707	person	Jorim	code+22	
+Ἰωσήφ	NT	35	34	BP1714;BP1715;BP1716;BP1718;BP1719;BP1720	person	Joseph	code+22	
+Ἰωσήχ	NT	1	1	BP1717	person	Josech	code+22	
+Ἰωσίας	NT	2	2	BP1730	person	Josiah	code+22	
+Ἰωσαφάτ	NT	2	1	BP808	person	Jehoshaphat	code+22	
+Ἰωσῆς	NT	3	3		person	Ioses	code+22	
+Ἰόππη	NT	10	10	BL652	place	Joppa	code+22	
+Ἰώβ	NT	1	1	BP1638	person	Job	code+22	
+Ἱεράπολις	NT	1	1	BL569	place	Hierapolis	code+22	
+Ἱερεμίας	NT	3	3	BP853	person	Jeremiah	code+22	
+Ἱεριχώ	NT	7	6	BL634	place	Jericho	code+22	
+Ἱεροσολυμίτης	NT	2	2	BL636	place	Ierosolumites	code+22	
+Ἱεροσόλυμα	NT	63	63	BL636	place	Jerusalem	code+22	
+Ἱερουσαλήμ	NT	76	73	BL636	place	Jerusalem	code+22	
+Ὀζίας	NT	2	2	BP2925	person	Uzziah	code+22	
+Ὀλυμπᾶς	NT	1	1	BP2241	person	Olympas	code+22	
+Ὀνήσιμος	NT	2	2	BP2251	person	Onesimus	code+22	
+Ὀνησίφορος	NT	2	2	BP2252	person	Onesiphorus	code+22	
+Ὑμεναῖος	NT	2	2	BP1583	person	Hymenaeus	code+22	
+Ὠβήδ	NT	3	2	BP2232	person	Obed	code+22	
+Ὡσηέ	NT	1	1	BP1555	person	Hosea	code+22	
+Ῥήγιον	NT	1	1	BL999	place	Rhegium	code+22	
+Ῥαάβ	NT	2	2	BP2385	person	Rahab	code+22	
+Ῥαγαῦ	NT	1	1	BP2428	person	Reu	code+22	
+Ῥαμᾶ	NT	1	1	BL972	place	Ramah	code+22	
+Ῥαχάβ	NT	1	1	BP2385	person	Rahab	code+22	
+Ῥαχήλ	NT	1	1	BP2386	person	Rachel	code+22	
+Ῥεβέκκα	NT	1	1		person	Rebekka	code+22	
+Ῥεμφάν, Ῥαιφάν	NT	1	1		title	Rephan	code+22	
+Ῥησά	NT	1	1	BP2438	person	Rhesa	code+22	
+Ῥοβοάμ	NT	2	1	BP2412	person	Rehoboam	code+22	
+Ῥουβήν	NT	1	1	BP2429	person	Reuben	code+22	
+Ῥούθ	NT	1	1	BP2450	person	Ruth	code+22	
+Ῥοῦφος	NT	2	2	BP2448	person	Rufus	code+22	
+Ῥωμαῖος	NT	12	12		gentilic	Romaios	code+22	
+Ῥόδη	NT	1	1	BP2439	person	Rhoda	code+22	
+Ῥόδος	NT	1	1	BL1000	place	Rhodes	code+22	
+Ῥώμη	NT	8	8	BL1013	place	Rome	code+22	
