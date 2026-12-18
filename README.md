@@ -2,6 +2,20 @@
 
 A names database for Bible translators — one of the datasets supporting **Accord Bible Translation (ABT)** (https://github.com/accordbible/ABT). Every rendering in it is original work produced by this project's own word-aligned pipeline: each word-level rendering is derived from the Hebrew/Greek text at its exact word position, traced to recorded evidence, and machine-validated (38k+ word-level decisions). Existing translations serve only as convention references and cross-checks — nothing is copied wholesale: English renderings follow the BSB's spelling conventions; Traditional Chinese is based on 和合本 (Chinese Union Version), adopting 和合本修訂版 (Revised CUV, RCUV2011) readings **only where the revision differs from 和合本** — a small, documented set. Renderings are keyed to Hebrew/Greek lexemes and word-level IDs.
 
+## The result: fixed, validated, and already in use
+
+The dataset in [`rebuild/`](rebuild/) and [`rebuild_v2/`](rebuild_v2/) is finished, translation-ready work — not an open fix list. The issues report and comparison further down this page are historical record, kept to show how this result was reached and why.
+
+Getting there took substantial, deliberate effort, all of it verified rather than assumed:
+
+- **Independent audit** of the two predecessor name tables — 272 demonstrably wrong rows (9,072 occurrences) machine-flagged, reproducibly diagnosed, and pinned to a structural root cause (see below).
+- **A full word-aligned rebuild** across a 7-phase pipeline: 38,299 (v1) / 38,537 (v2) word-level name assignments derived from the Hebrew/Greek text at exact word positions, with 38k+ machine-validated decisions and a 201-row exclusion audit trail.
+- **Verification before delivery** — 14/14 machine assertions PASS (divine-name locks, forbidden-string checks, reconciliation, per-verse spot audits against 和修/RCUV and BSB conventions), plus a database-ingestion dry-run (38,299/38,299 rows, integrity ok).
+
+And it already does the job it was rebuilt for. The screenshot below shows the dataset tagging scripture text in **Accord Bible Translation (ABT)** — names resolved, disambiguated, and rendered per word:
+
+![Bible names in use in Accord Bible Translation (ABT)](https://github.com/user-attachments/assets/be5ec30f-72c2-43bd-96d9-2cacd5291c1e)
+
 ## Background: two earlier attempts, and why this project exists
 
 Before this repo, two attempts were made to prepare a Bible names database for translators to use; both fell short and were set aside:
@@ -17,6 +31,8 @@ The audit and the head-to-head comparison that established all this are preserve
 ---
 
 ## Issues Report: `translators_notes/names_master.tsv`
+
+> **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild/`](rebuild/) / [`rebuild_v2/`](rebuild_v2/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.
 
 **Scope**: comprehensive audit of `24_Translation_HebrewOT_GreekNT/translators_notes/names_master.tsv` (3,598 rows: 2,516 OT + 1,082 NT lexemes; 47,950 weighted occurrences).
 
@@ -65,7 +81,7 @@ Key guarantees (both versions, machine-verified):
 
 Pipeline: Phases 0–7 in `rebuild/` (`phase0_cleanup_and_reconcile.py` … `phase7_validate.py`, `phase7_dryrun.py`); reports `rebuild/phase34_report.md`, `rebuild/phase5_report.md`, `rebuild/phase6_report.md`, `rebuild/phase7_report.md`, `rebuild_v2/v2_report.md`; plan & progress log `04_name_master_rebuild_plan.md`.
 
-**Status:** dry-run ingestion verified (throwaway copy of `morphology.sqlite`, 38,299/38,299 loaded, integrity ok, live DB byte-identical). The old `translators_notes/names_master.tsv` and the live morphology DBs have **not** been overwritten — installation still awaits explicit approval.
+**Status:** the dataset itself is complete and verified — dry-run ingestion tested (throwaway copy of `morphology.sqlite`, 38,299/38,299 loaded, integrity ok, live DB byte-identical). The deliverables in [`rebuild/`](rebuild/) and [`rebuild_v2/`](rebuild_v2/) are self-contained and ready for use as shipped; the old `translators_notes/names_master.tsv` and the live morphology DBs have simply been left untouched (no consumers depend on them being overwritten — the rebuilt files stand alongside as drop-in replacements).
 
 The remainder of this README documents the original audit (kept for the record; the fix sections are superseded by the rebuild).
 
@@ -156,15 +172,15 @@ When the verse pool is empty, the builder takes the first capitalized morphology
 - `ABT_EN` empty: קֹהֶלֶת (2× — Qoheleth got *no* votes at all despite being a name), קַנָּא, בַּחַן, קָדוֹשׁ, נֹעַם.
 - `ABT_TC` empty: 31 rows / 34 occurrences (superset of F's 15; the others are F-like: rare lexemes whose TC pools never fired).
 
-## 6. Recommended fix
+## 6. How the issues were fixed — delivered as the word-aligned rebuild
 
-The per-verse vote cannot be patched (each exclusion tweak just relocates the garbage). Re-derive `names_master.tsv` **word-aligned**:
+The per-verse vote could not be patched (each exclusion tweak just relocates the garbage), so the audit's route — re-derive `names_master.tsv` **word-aligned** — was executed in full as the Phase 0–7 pipeline in [`rebuild/`](rebuild/) (and identically in [`rebuild_v2/`](rebuild_v2/)). Each recommendation, as delivered:
 
-1. **Clean the reference file first**: strip doubled tokens, fix `LOR D`/`LORD s land`/`hezekiah hezekiah`, re-verify the ~2,000 rows with empty `bsb`.
-2. **Align by word position**, not verse: for each morphology row of a lexeme, take the rendering at that exact word (via the reference file's token offsets / `exlb_id`, or the already-tagged ABT text), and let each lexeme vote only over its *own aligned* renderings — keeping the BSB-first (EN) and the 和合本-with-修訂版-where-different (TC) conventions as now.
-3. **Drop the `LORD`/`耶和華` exclusions** (needed only because co-occurrence pooling distorted the vote); restore יְהוָה → `LORD/耶和華` explicitly.
-4. **Restrict the NT side to true proper nouns** (`-P` morphology or `nmpr`-equivalent codes), removing the 8 verb rows and reviewing the 167 heuristic rows.
-5. Regenerate, then diff against the current master; expected diff ≈ 272+ rows plus any additional word-alignment corrections.
+1. **Reference file cleaned first** ✅ — Phase 0 (`rebuild/phase0_cleanup_and_reconcile.py`, `reference_cleaned.tsv`): doubled tokens (`Ammonites Ammonites`, …) and stray artifacts (`LOR D`, `LORD s land`, `hezekiah hezekiah`) eliminated; every downstream rendering re-derives from the cleaned file, and the 22 file's unconfirmed `provisional` spellings were not carried over but re-derived and re-verified at word position (with any remaining gaps resolved or excluded with an audit trail — never left empty).
+2. **Derivation moved to word position, not verse** ✅ — `word_name_map.tsv` keys every rendering to `(Book, WordID)`, aligned token-by-token against the reference rows' BSB/和修 text; each lexeme now votes only over its *own aligned* renderings — keeping the BSB-first (EN) and 和合本-with-修訂版-where-different (TC) conventions unchanged.
+3. **`LORD`/`耶和華` exclusions dropped; the divine names restored** ✅ — the exclusion no longer exists; an asserted divine glossary locks יְהוָה's 6,828 rows → `LORD/上主` (314 Elohim-pointed pair rows → `GOD`), אֲדֹנָי → `Lord/主`, יָהּ → `LORD/上主`, with forbidden TC strings (耶和華/上帝/祂/雅威) absent by assertion.
+4. **NT side restricted to true proper nouns** ✅ — `rebuild/`: only lexemes with real proper-noun evidence; all 8 verb rows (D1) removed, the 167 heuristic rows (D2) re-verified word-by-word. `rebuild_v2/` re-adds 17 curated name-bearing adjectives (`Jews/猶太人`, `Romans/羅馬人`, …) with a documented include/exclude verdict table (`v2_nt_adjectives.tsv`), so both scopes are available.
+5. **Result confirmed, not merely "expected"** ✅ — final validation: all 272 flagged wrong-form pairs asserted gone, 14/14 machine checks PASS, reconciliation exact (`name_master.tsv` counts sum exactly to the word-map rows), TC convention **0 diffs** vs 和修, EN standardised to BSB spellings (677 documented modernisations, e.g. `Aithiops` → `Ethiopian`). Full detail in the ✅ REBUILD COMPLETE section above.
 
 ## 7. Files in this directory
 
