@@ -46,6 +46,8 @@ All of these tables, both `name_master.tsv` versions, and both `word_name_map.ts
 
 The Route-A join has since been **executed**: [`word_name_map_master_v3.tsv`](word_name_map_master_v3.tsv) at the repo root = the v2 word map (38,537 word rows, all 17 original columns) with the v3 features populated per word row: `meaning_EN`, `meaning_TC`, `meaning_confidence`, `category`, `transliteration`, `lexeme_first_reference` (the lexeme's first-occurrence reference, shared by all of the lexeme's rows), and `alias_group` (filled only for the 18 alias groups). Perfect 0-miss joins on the lexeme-level features; alias values present on 4,380 rows.
 
+**Published**: download `word_name_map_master_v3.tsv` from the GitHub release **[v3.0](https://github.com/accordbible/bible-names/releases/tag/v3.0)** (2026-12-18) — same file as here, published so translation pipelines can pin to a release instead of the working tree.
+
 ---
 
 ## Issues Report: `translators_notes/names_master.tsv`
