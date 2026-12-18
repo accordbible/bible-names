@@ -1,5 +1,7 @@
 # Notice to the translation agent — v3 name-data fixes (2026-12-18)
 
+**Repository: `~/dev/bible-names`** (all file references below are relative to this root; expand `~/` to the user's home directory).
+
 You are (or were) working from **three v2 files delivered before 2026-12-18**: `name_master.tsv`, `word_name_map.tsv`, and `name_overrides_by_verse.tsv`. On 2026-12-18 the names team validated and applied a set of **v3 corrections** on top of that data. Every change is recorded cell-by-cell (before → after, with provenance) in [`v3_fixes/fixes_log.tsv`](v3_fixes/fixes_log.tsv); the human-readable narrative is [`v3_fixes/README.md`](v3_fixes/README.md), and the deep evidence per case is [`05_abt_en_lexeme_mismatch_followup.md`](05_abt_en_lexeme_mismatch_followup.md) and [`06_nt_gentilic_demonyms_survey.md`](06_nt_gentilic_demonyms_survey.md).
 
 Read this file fully before continuing to translate, and run the re-check in §A over text you have already produced.
@@ -60,7 +62,10 @@ Scan your produced translation at each of these references for the old rendering
 3. **2 Kings 23:36** — must be **Rumah / 魯瑪** (was Dumah/度瑪 in your master).
 4. **1 Chronicles 7:17** — stays **Bedan / 比但** (no change; the old override row here was redundant).
 5. **1 Samuel 12:11** — EN **Barak** (BSB/LXX reading); TC 比但 unchanged.
-6. **1 Chronicles 6:28** — was `Gershom/約珥` → must be **Vashni / 瓦示尼**.
+6. **1 Chronicles 6:28** — was `Gershom/約珥` → must be **Vashni / 瓦示尼**. This fix is also a **verse-reading convention**, not just a tag correction — translate the clause accordingly:
+   - **ABT base text** prints only `…the firstborn וַשְׁנִי, and Abijah` — **no יוֹאֵל appears in the verse at all**, so an EN rendering reads *Vashni* as a **personal name** (the KJV tradition): "…his firstborn was Vashni, and Abijah…". Do **not** supply Joel as the firstborn, and do **not** render וַשְׁנִי as the ordinal "the second" — that is the harmonising tradition (NIV/ESV/NRSV via 1 Sam 8:2), which contradicts the printed base text. The name data (Option A: `Vashni`) exists precisely to agree with the printed text.
+   - **Traditional Chinese** layer: 和合本/和修 read the clause as 次子 — no name in the printed TC text. The TC rendering **瓦示尼** belongs to the data layer (used where a TC text does name the word); do not force it into the verse rendering in place of the 和合本 reading.
+   - The old `Gershom / 約珥` pair in your files mixes the two sides of this same tradition split (`Gershom` was a pure numbering-collision artifact; `約珥` came from the *other* reading of the same clause, via the anchor label that carries both readings) — so if your already-translated text has "Gershom", "Joel", or "the second" at 1 Chr 6:28, that clause needs a re-read.
 
 **NT (fixes 5–7; TC unchanged in all — check the EN/lexeme layer only)**
 7. **Acts 12:20** — was `people` → **Tyrian** (verse text keeps "people of Tyre").
