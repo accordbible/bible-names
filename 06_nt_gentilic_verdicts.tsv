@@ -1,0 +1,46 @@
+lexeme	kind	count	master_EN	master_TC	exlblID	status	master_EN_class	ref_token_classes	verses_TC_ren	rows_without_ref	verdict
+Αἰθίοψ	gentilic	2	Ethiopian	埃塞俄比亞	BL312	provisional	demonym	demonym:2	0	0	conforming
+Γαδαρηνός	gentilic	1	Gadarenos	加大拉		provisional	other(Gadarenos)	-	0	1	translit-EN cohort (v2adj, deliberate)
+Γαλάτης	gentilic	1	Galatians	加拉太	BL431	bsb	demonym	demonym:1	0	0	conforming
+Γαλατικός	gentilic	2	Galatian	加拉太		provisional	demonym	-	0	2	conforming
+Γαλιλαῖος	gentilic	11	Galilaios	加利利人		provisional	other(Galilaios)	-	0	11	translit-EN cohort (v2adj, deliberate)
+Γεργεσηνός, Γερασηνός	gentilic	3	Gergesenos	格拉森		provisional	other(Gergesenos)	-	0	3	translit-EN cohort (v2adj, deliberate)
+Θεσσαλονικεύς	gentilic	4	Thessalonians	帖撒羅尼迦	BL1158	provisional	demonym	demonym:3,place:1	0	0	conforming
+Κορίνθιος	gentilic	2	Corinthians	哥林多	BL306	bsb	demonym	demonym:2	0	0	conforming
+Κρής	gentilic	2	Cretans	克里特	BL310	bsb	demonym	demonym:2	0	0	conforming
+Κυρηναῖος	gentilic	6	Cyrene	古利奈	BL317	bsb	place	demonym:1,place:5	0	0	FLIP candidate
+Κύπριος	gentilic	3	Cyprus	塞浦路斯	BL316	provisional	place	place:3	0	0	FLIP candidate
+Λαοδικεύς	gentilic	1	Laodiceans	老底嘉	BL716	bsb	demonym	demonym:1	0	0	conforming
+Μαγδαληνή	gentilic	12	Magdalene	抹大拉		bsb	demonym	demonym:12	0	0	conforming
+Μακεδών	gentilic	5	Macedonia	馬其頓	BL747	provisional	place	demonym:2,place:3	0	0	FLIP candidate
+Μῆδος	gentilic	1	Medes	瑪代	BL776	bsb	demonym	demonym:1	0	0	conforming
+Ναζαρηνός	gentilic	6	Nazarene	拿撒勒人		code	demonym	-	0	6	fixed (case 6)
+Ναζωραῖος	gentilic	13	Nazarene	拿撒勒	BL878	bsb	demonym	demonym:13	0	0	fixed (case 6)
+Νικολαΐτης	gentilic	2	Nicolaitans	尼哥拉		bsb	demonym	demonym:2	0	0	conforming
+Νινευΐτης	gentilic	3	Nineveh	尼尼微	BL899	provisional	place	place:3	0	0	FLIP candidate
+Πάρθος	gentilic	1	Parthians	帕提亞		bsb	demonym	demonym:1	0	0	conforming
+Σαμαρείτης	gentilic	9	Samaritans	撒瑪利亞	BL1022	provisional	demonym	demonym:8	0	1	conforming
+Σαμαρεῖτις	gentilic	2	Samareitis	撒馬利亞女人		provisional	other(Samareitis)	-	0	2	translit-EN cohort (v2adj, deliberate)
+Σιδώνιος	gentilic	2	Sidonian	西頓		provisional	demonym	-	0	2	settled (pre-v3)
+Σκύθης	gentilic	1	Scythian	西古提		bsb	demonym	demonym:1	0	0	conforming
+Συροφοίνισσα	gentilic	1	Syrophoenician	敘利亞的腓尼基		bsb	demonym	demonym:1	0	0	conforming
+Σύρος	gentilic	1	Syrian	敘利亞		bsb	demonym	demonym:1	0	0	conforming
+Τύριος	gentilic	1	Tyrian	推羅	BL1184	provisional	demonym	OTHER:people of Tyre:1	0	0	settled (case 5)
+Φιλιππήσιος	gentilic	1	Philippians	腓立比人		bsb	demonym	demonym:1	1	0	conforming
+Χαλδαῖος	gentilic	1	Chaldeans	迦勒底	BL282	bsb	demonym	demonym:1	0	0	conforming
+Χανααναῖος	gentilic	1	Canaanite	迦南		provisional	demonym	-	0	1	conforming
+Ἀδραμυττηνός	gentilic	1	Adramyttium	亞大米田		provisional	place	-	0	1	judgment (adjective modifies ship)
+Ἀλεξανδρεύς	gentilic	2	Alexandrians	亞歷山大	BL46	provisional	demonym	demonym:1,place:1	0	0	conforming
+Ἀλεξανδρῖνος	gentilic	2	Alexandrian	亞歷山大		provisional	demonym	-	0	2	conforming
+Ἀντιοχεύς	gentilic	1	Antioch	安提阿	BL68	provisional	place	place:1	0	0	FLIP candidate
+Ἀρεοπαγίτης	gentilic	1	Areopagite	亞略巴古	BL87	bsb	demonym	demonym:1	0	0	conforming
+Ἀσιανός	gentilic	1	Asia	亞細亞	BL108	bsb	place	place:1	0	0	judgment
+Ἄραψ	gentilic	1	Arabs	阿拉伯	BL80	bsb	demonym	demonym:1	0	0	conforming
+Ἐλαμίτης	gentilic	1	Elamites	以攔	BL365	bsb	demonym	demonym:1	0	0	conforming
+Ἑλληνίς	gentilic	2	Greek	希臘	BL495	bsb	demonym	demonym:2	0	0	conforming
+Ἑλληνιστής	gentilic	3	Grecian	說希臘話的猶太	BL495	provisional	demonym	OTHER:Grecian, Jews:2,demonym:1	0	0	conforming
+Ἕλλην	gentilic	25	Greeks	希臘	BL495	split	demonym	demonym:25	0	0	conforming
+Ἰουδαῖος	gentilic	194	Jews	猶太人		glossary	demonym	-	0	194	conforming
+Ἰταλικός	gentilic	1	Italian	義大利		provisional	demonym	-	0	1	conforming
+Ἱεροσολυμίτης	place	2	Jerusalem	耶路撒冷	BL636	provisional	place	place:2	0	0	FLIP + rekind (separate mini-case)
+Ῥωμαῖος	gentilic	12	Romans	羅馬人		provisional	demonym	-	0	12	conforming

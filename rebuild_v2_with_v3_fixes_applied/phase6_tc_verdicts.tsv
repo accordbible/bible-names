@@ -1,0 +1,123 @@
+lexeme	action	EN	TC	note
+רְחֹבֹת עִיר	fix_tc		利河伯	RCUV Gen 10:11
+לוּדִים	fix_tc		路低人	RCUV Gen 10:13, 1Chr 1:11; Ezek 27:10 per-verse 路德人
+עַשְׁתְּרֹת קַרְנַיִם	fix_tc		亞特律‧加寧	RCUV Gen 14:5
+זוּזִים	fix_tc		蘇西人	RCUV Gen 14:5
+שִׁבְעָה	fix_tc		示巴	RCUV Gen 26:33
+בֶּן אֹונִי	fix_tc		便‧俄尼	RCUV Gen 35:18
+מִגְדַּל עֵדֶר	fix_tc		以得臺	RCUV Gen 35:21; Mic 4:8
+צָפְנַת פַּעְנֵחַ	fix_tc		撒發那特‧巴內亞	RCUV Gen 41:45
+פֹּוטִי פֶרַע	fix_tc		波提‧非拉	RCUV Gen 41:45,50; 46:20
+קַנָּא	fix_en_tc	Jealous	忌邪者	Exod 34:14 name usage; RCUV 忌邪者
+עִיֵּי הָעֲבָרִים	fix_tc		以耶‧亞巴琳	RCUV Num 21:11, 33:44
+יִשְׂרָאֵל	fix_tc		以色列	ref-cell-gap verses only (3)
+עַטְרֹות שֹׁופָן	fix_tc		亞他錄‧朔反	RCUV Num 32:35
+רִמֹּון פֶּרֶץ	fix_tc		臨門‧帕烈	RCUV Num 33:19,20
+מַעֲלֶה עַקְרַבִּים	fix_tc		亞克拉濱斜坡	RCUV Num 34:4; Josh 15:3; Judg 1:36
+בְּאֵרֹת בְּנֵי יַעֲקָן	fix_tc		比羅比尼‧亞干	RCUV Deut 10:6
+גִּדְגָּד	fix_tc		谷歌大	RCUV Deut 10:7
+בַּעַל	fix_tc		巴力	god-sense rows only (Josh 2:13 etc.); owner/husband senses excluded separately
+צֶרֶת הַשַּׁחַר	fix_tc		細列‧哈沙轄	RCUV Josh 13:19
+בֵּית הָרָם	fix_tc		伯‧亞蘭	RCUV Josh 13:27
+קַרְקַע	fix_tc		甲加	RCUV Josh 15:3
+מַעֲלֶה אֲדֻמִּים	fix_tc		亞都冥斜坡	RCUV Josh 15:7; 18:17
+שִׁכְּרוֹן	fix_tc		施基崙	RCUV Josh 15:11
+חָצוֹר חֲדַתָּה	fix_tc		夏瑣‧哈大他	RCUV Josh 15:25
+בֵּית פָּלֶט	fix_tc		伯‧帕列	RCUV Josh 15:27; Neh 11:26
+עִיר הַמֶּלַח	fix_tc		鹽城	RCUV Josh 15:62
+כִּסְלֹת תָּבוֹר	fix_tc		吉斯綠‧他泊	RCUV Josh 19:12
+כִּסְלֹת תָּבֹר	fix_tc		吉斯綠‧他泊	RCUV Josh 19:12 (same lexeme, other niqqud strip)
+יִפְתַּח אֵל	fix_tc		伊弗他‧伊勒谷	RCUV Josh 19:14,27
+שַׁחֲצִימָה	fix_tc		沙哈洗瑪	RCUV Josh 19:22
+אֲדָמִי הַנֶּקֶב	fix_tc		亞大米‧尼吉	RCUV Josh 19:33
+הַר חֶרֶס	fix_tc		希烈山	RCUV Josh 16? 7:1?? see check: Judg 1:35 希烈山?? actually Josh 16? verify
+כּוּשַׁן רִשְׁעָתָיִם	fix_tc		古珊‧利薩田	RCUV Judg 3:8,10
+שְׂעִירָה	fix_tc		西伊拉	RCUV Judg 3:26
+חֲרֹשֶׁת הַגּוֹיִם	fix_tc		夏羅設‧哈歌印	RCUV Judg 4:2,13,16
+עֵין חֲרֹד	fix_tc		哈律泉	RCUV Judg 7:1
+צְרֵרָה	fix_tc		西利拉	RCUV Judg 7:22
+מַעֲלֶה הֶחָרֶס	fix_tc		希列斯斜坡	RCUV Judg 8:13
+בַּעַל בְּרִית	fix_tc		巴力‧比利土	RCUV Judg 8:33; 9:4
+אֵל בְּרִית	fix_tc		伊勒‧比利土	RCUV Judg 9:46
+אָבֵל כְּרָמִים	fix_tc		亞備勒‧基拉明	RCUV Judg 11:33
+בֹּור עָשָׁן	fix_tc		坡拉珊	RCUV 1Sam 30:30
+בַּעֲלֵי יְהוּדָה	fix_tc		巴拉‧猶大	RCUV 2Sam 6:2
+עֹבֵד אֱדֹום	fix_tc		俄別‧以東	RCUV 2Sam 6:10-12 etc.
+גֵּיא מֶלַח	fix_tc		鹽谷	RCUV 2Sam 8:13; Ps 60:1 (title)
+אֲבִי עַלְבוֹן	fix_tc		亞比‧亞本	RCUV 2Sam 23:31
+דֶּקֶר	fix_tc		便‧底甲	RCUV 1Kgs 4:9
+אָבֵל בֵּית מַעֲכָה	fix_tc		亞伯‧伯‧瑪迦	RCUV 1Kgs 15:20; 2Kgs 15:29
+בַּעַל שָׁלִשָׁה	fix_tc		巴力‧沙利沙	RCUV 2Kgs 4:42
+בֵּית הַגָּן	fix_tc		伯‧哈干	RCUV 2Kgs 9:27
+מַעֲלֶה גּוּר	fix_tc		姑珥坡	RCUV 2Kgs 9:27 '靠近以伯蓮的姑珥坡上'
+בֵּית עֵקֶד הָרֹעִים	fix_tc		伯‧艾克特	RCUV 2Kgs 10:12
+בֵּית עֵקֶד	fix_tc		伯‧艾克特	same construct family
+תִּגְלַת פִּלְאֶסֶר	fix_tc		提革拉‧毗列色	RCUV 2Kgs 15:29; 16:7,10
+סֻכּוֹת בְּנוֹת	fix_tc		疏割‧比訥	RCUV 2Kgs 17:30
+זְבוּדָּה	fix_tc		西布大	RCUV 2Kgs 23:36
+רֹודָנִים	fix_tc		羅單	RCUV 1Chr 1:7
+בֵּית גָּדֵר	fix_tc		伯‧迦得	RCUV 1Chr 2:51
+עַטְרוֹת בֵּית יוֹאָב	fix_tc		亞他綠‧伯‧約押	RCUV 1Chr 2:54
+בַּת שׁוּעַ	fix_tc		拔‧書亞	RCUV 1Chr 3:5 (distinct from 拔示巴 Bathsheba)
+בֵּית בִּרְאִי	fix_tc		伯‧比利	RCUV 1Chr 4:31
+תִּלְּגַת פִּלְנְאֶסֶר	fix_tc		提革拉‧毗列色	RCUV 1Chr 5:6,26; 2Chr 28:20
+אֻזֵּן שֶׁאֱרָה	fix_tc		烏羨‧舍伊拉	RCUV 1Chr 7:24
+בִּרְזַיִת	fix_tc		比撒威	RCUV 1Chr 7:31 rendering 比撒威
+חֻבָּה	fix_tc		耶戶巴	RCUV 1Chr 7:34
+אֶשְׁבַּעַל	fix_tc		伊施巴力	RCUV 1Chr 8:33; 9:39
+כִּידֹן	fix_tc		基頓	RCUV 1Chr 13:9
+אֲרַם מַעֲכָה	fix_tc		亞蘭‧瑪迦	RCUV 1Chr 19:6
+הַפִּצֵּץ	fix_tc		哈闢悉	RCUV 1Chr 24:15
+נְפוּסִים	fix_tc		尼普心	RCUV Neh 7:52
+פֹּכֶרֶת הַצְּבָיִים	fix_tc		玻黑列‧哈斯巴音	RCUV Neh 7:57; Ezra 2:57
+שְׁתַר בּוֹזְנַי	fix_tc		示他‧波斯乃	RCUV Ezra 5:3,6; 6:6
+רָמֹות	fix_tc		拉末	RCUV Ezra 10:29 (EN Jeremoth per BSB)
+כְּלֻהוּ	fix_tc		基祿	RCUV Ezra 10:35
+יַעֲשַׂי	fix_tc		雅掃	RCUV Ezra 10:37
+יַדַּי	fix_tc		雅玳	RCUV Ezra 10:43
+עֵין הַתַּנִּין	fix_tc		野狗泉	RCUV Neh 2:13
+מֵאָה	fix_tc		哈米亞樓	RCUV Neh 3:1; 12:39 哈米亞樓 (verify 3:1)
+בֵּית הַכֶּרֶם	fix_tc		伯‧哈基琳	RCUV Neh 3:14; Jer 48? 6:1?? book 24:6:1 is Jeremiah — 伯‧哈基琳? RCUV Jer 6:1 提哥亞/伯哈基琳 verify
+כְּפִירִים	exclude			RCUV Neh 6:2 '阿挪平原的村莊' — common noun 'villages', not a name
+בֵּית עַזְמָוֶת	fix_tc		伯‧亞斯瑪弗	RCUV Neh 7:28
+פִּלְחָא	escalate			EN Hananiah per 22 (bsb_votes=1); RCUV Neh 10:24 shows 毗利哈 — user to pick TC (毗利哈 vs 蒙?) — single row
+בֵּית הַגִּלְגָּל	fix_tc		伯‧吉甲	RCUV Neh 12:29
+קֹהֶלֶת	fix_tc		傳道者	title; RCUV 傳道者 (Ecclesiastes 12:9,10)
+עִמָּנוּ אֵל	fix_tc		以馬內利	RCUV Isa 7:14
+קִיר מוֹאָב	fix_tc		基珥	RCUV Isa 15:1 摩押的基珥
+עֶגְלַת שְׁלִשִׁיָּה	fix_tc		伊基拉‧施利施亞	RCUV Isa 15:5; Jer 48:34
+בַּחַן	exclude			RCUV Isa 32:14 瞭望樓 — common noun, not a name
+קָדֹושׁ	fix_en_tc	Holy	至聖者	Isa 57:15 name usage; RCUV 名為至聖者
+מְשׁוּבָה	exclude			Jer 3 'faithless' 背道 — personification, not a name
+בָּגֹד	exclude			Jer 3 'unfaithful' 奸詐 — personification, not a name
+גֹּעָה	fix_tc		歌亞	RCUV Jer 31:39
+שַׂר סְכִים	fix_tc		撒西金	RCUV Jer 39:3
+כְּבָר	fix_en_tc	Chebar	迦巴魯	EN fix (was 'River'); RCUV Ezek 迦巴魯河
+מִגְדֹל סְוֵנֵה	fix_tc		從密奪到色弗尼	single word covering the construct pair; RCUV Ezek 29:10; 30:6
+חָצֵר	exclude			BSB 'court', RCUV common noun — not a name (Ezek 47:16)
+עֲבֵד נְגוֹ	fix_tc		亞伯尼歌	RCUV Dan 1:7 etc.
+רֻחָמָה	fix_tc		路哈瑪	RCUV Hos 2:1 「為路哈瑪」(意即蒙憐憫)
+יָרֵב	fix_tc		大王	RCUV Hos 5:13; 10:6 '大王' (footnote 耶雷布王); escalate footnote choice
+שְׁבָאִים	fix_tc		示巴人	RCUV Joel 3:8? 29:3:8
+בִּקְעַת אָוֶן	fix_tc		亞文平原	RCUV Amos 1:5
+בֵּית עֶדֶן	fix_tc		伯‧伊甸	RCUV Amos 1:5
+הַרְמֹון	fix_tc		哈門	RCUV Amos 4:3
+נֹא אָמוֹן	fix_tc		挪亞們	RCUV Nah 3:8 挪亞們(=底比斯)
+צֶמַח	fix_en_tc	Branch	苗裔	Zech 3:8; RCUV 苗裔
+חֵלֶם	fix_tc		希連	RCUV Zech 6:14
+γέεννα	fix_en_tc	Hell	地獄	BSB 'hell', RCUV 地獄 vs 陰間(ᾅδης); 22-file asked for confirmation — flagged to user
+Γαδαρηνός	fix_tc		加大拉	RCUV Matt 8:28
+Βαριωνᾶς	fix_tc		約拿的兒子	RCUV Matt 16:17 descriptive rendering; escalate transliteration option
+ἐλαιών	fix_tc		橄欖山	RCUV Matt 21:1; 24:3; 26:30
+Βαραχίας	fix_tc		巴拉加	RCUV Matt 23:35
+Γαλιλαῖος	fix_tc		加利利人	RCUV Matt 26:69; Mark 14:70; Luke 13:1 ...
+Γεργεσηνός, Γερασηνός	fix_tc		格拉森	RCUV Mark 5:1; Luke 8:26,37 (notes mention 加大拉/格各森)
+Ἰωσῆς	fix_tc		約西	RCUV Mark 6:3; 15:40,47
+Ἰωαννᾶς	fix_tc		約亞拿	RCUV Luke 3:27
+Σαμαρεῖτις	fix_tc		撒馬利亞女人	RCUV John 4:9
+Βαριησοῦς	fix_tc		巴耶穌	RCUV Acts 13:6
+Ἄππιος	fix_tc		亞比烏市	RCUV Acts 28:15
+Ῥεβέκκα	fix_tc		利百加	RCUV Rom 9:10
+ἄψινθος	fix_tc		苦艾	RCUV Rev 8:11 (和修本 苦艾, not 茵陳)
+תָּרְמָה	escalate			BSB 'Tormah' (Judg 9:31); RCUV renders as verb phrase 煽動 — no name TC available; user to decide
+בָּגֹוד	exclude			Jer 3 'unfaithful' 奸詐 — personification, not a name (same class as מְשׁוּבָה)

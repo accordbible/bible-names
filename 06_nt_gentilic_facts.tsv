@@ -1,0 +1,349 @@
+lexeme	Book	Chapter	Verse	WordID	Word	morphology	map_EN	map_TC	ref_bsb	ref_esvuk16	ref_engulb	ref_cu1995t	ref_rcuv2011t	token_class
+Αἰθίοψ	44	8	27	69918	Αἰθίοψ	N-NSM-LG	Ethiopian	埃塞俄比亞	Ethiopian	Ethiopian	Cush	埃塞俄比亞	埃塞俄比亞	demonym/bare/match12/vkm:identity
+Αἰθίοψ	44	8	27	69923	Αἰθιόπων	N-GPM-LG	Ethiopians	埃塞俄比亞	Ethiopians	Ethiopians	Cushites	埃塞俄比亞	埃塞俄比亞	demonym/bare/match10/vkm:identity
+Γαδαρηνός	40	8	28	4109	Γαδαρηνῶν	N-GPM-LG	Gadarenos	加大拉						LOWCONF_NO_REF_VERSE
+Γαλάτης	48	3	1	102388	Γαλάται	N-VPM-LG	Galatians	加拉太	Galatians	Galatians	Galatians	加拉太	加拉太	demonym/bare/match12/vkm:identity
+Γαλατικός	44	16	6	75014	Γαλατικὴν	A-ASF-LG	Galatian	加拉太						LOWCONF_NO_REF_MATCH
+Γαλατικός	44	18	23	76709	Γαλατικὴν	A-ASF-LG	Galatian	加拉太						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	40	26	69	16914	Γαλιλαίου	N-GSM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	41	14	70	28598	Γαλιλαῖος	N-NSM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	42	13	1	40672	Γαλιλαίων	N-GPM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	42	13	2	40689	Γαλιλαῖοι	N-NPM-LG	Galilaios	加利利人						LOWCONF_NO_REF_VERSE
+Γαλιλαῖος	42	13	2	40695	Γαλιλαίους	N-APM-LG	Galilaios	加利利人						LOWCONF_NO_REF_VERSE
+Γαλιλαῖος	42	22	59	47295	Γαλιλαῖός	N-NSM-LG	Galilaios	加利利人						LOWCONF_NO_REF_VERSE
+Γαλιλαῖος	42	23	6	47561	Γαλιλαῖός	N-NSM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	43	4	45	51796	Γαλιλαῖοι	N-NPM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	44	1	11	64956	Γαλιλαῖοι	N-VPM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γαλιλαῖος	44	2	7	65381	Γαλιλαῖοι	N-NPM-LG	Galilaios	加利利人						LOWCONF_NO_REF_VERSE
+Γαλιλαῖος	44	5	37	67963	Γαλιλαῖος	N-NSM-LG	Galilaios	加利利人						LOWCONF_NO_REF_MATCH
+Γεργεσηνός, Γερασηνός	41	5	1	20834	Γερασηνῶν	N-GPM-LG	Gergesenos	格拉森						LOWCONF_NO_REF_VERSE
+Γεργεσηνός, Γερασηνός	42	8	26	36123	Γερασηνῶν	N-GPM-LG	Gergesenos	格拉森						LOWCONF_NO_REF_MATCH
+Γεργεσηνός, Γερασηνός	42	8	37	36355	Γερασηνῶν	N-GPM-LG	Gergesenos	格拉森						LOWCONF_NO_REF_VERSE
+Θεσσαλονικεύς	44	20	4	77635	Θεσσαλονικέων	N-GPM-LG	Thessalonians	帖撒羅尼迦		Thessalonians		帖撒羅尼迦	帖撒羅尼迦	demonym/bare/match8/vkm:identity
+Θεσσαλονικεύς	44	27	2	81906	Θεσσαλονικέως	N-GSM-LG	Thessalonica	帖撒羅尼迦	Thessalonica	Thessalonica	Thessalonica	帖撒羅尼迦	帖撒羅尼迦	place/bare/match12/vkm:identity
+Θεσσαλονικεύς	52	1	1	109506	Θεσσαλονικέων	N-GPM-LG	Thessalonians	帖撒羅尼迦	Thessalonians	Thessalonians	Thessalonians	帖撒羅尼迦	帖撒羅尼迦	demonym/bare/match12/vkm:identity
+Θεσσαλονικεύς	53	1	1	110987	Θεσσαλονικέων	N-GPM-LG	Thessalonians	帖撒羅尼迦	Thessalonians	Thessalonians	Thessalonians	帖撒羅尼迦	帖撒羅尼迦	demonym/bare/match12/vkm:identity
+Κορίνθιος	44	18	8	76464	Κορινθίων	N-GPM-LG	Corinthians	哥林多	Corinthians	Corinthians	Corinthians	哥林多	哥林多	demonym/bare/match12/vkm:identity
+Κορίνθιος	47	6	11	99037	Κορίνθιοι	N-VPM-LG	Corinthians	哥林多	Corinthians	Corinthians	Corinthians	哥林多	哥林多	demonym/bare/match12/vkm:identity
+Κρής	44	2	11	65433	Κρῆτες	N-NPM-LG	Cretans	克里特	Cretans	Cretans	Cretans	克里特	克里特	demonym/bare/match12/vkm:identity
+Κρής	56	1	12	114813	Κρῆτες	N-NPM-LG	Cretans	克里特	Cretans	Cretans	Cretans	克里特	克里特	demonym/bare/match12/vkm:identity
+Κυρηναῖος	40	27	32	17496	Κυρηναῖον	N-ASM-LG	Cyrene	古利奈	Cyrene	Cyrene	Cyrene	古利奈	古利奈	place/bare/match12/vkm:identity
+Κυρηναῖος	41	15	21	28912	Κυρηναῖον	N-ASM-LG	Cyrene	古利奈	Cyrene	Cyrene	Cyrene	古利奈	古利奈	place/bare/match12/vkm:identity
+Κυρηναῖος	42	23	26	47845	Κυρηναῖον	N-ASM-LG	Cyrene	古利奈	Cyrene	Cyrene	Cyrene	古利奈	古利奈	place/bare/match12/vkm:identity
+Κυρηναῖος	44	6	9	68234	Κυρηναίων	N-GPM-LG	Cyrenians	古利奈	Cyrenians	Cyrenians	Cyrenians	古利奈	古利奈	demonym/bare/match12/vkm:identity
+Κυρηναῖος	44	11	20	72138	Κυρηναῖοι	N-NPM-LG	Cyrene	古利奈	Cyrene	Cyrene	Cyrene	古利奈	古利奈	place/bare/match12/vkm:identity
+Κυρηναῖος	44	13	1	72836	Κυρηναῖος	N-NSM-LG	Cyrene	古利奈	Cyrene	Cyrene	Cyrene	古利奈	古利奈	place/bare/match12/vkm:identity
+Κύπριος	44	4	36	67282	Κύπριος	N-NSM-LG	Cyprus	塞浦路斯	Cyprus	Cyprus	Cyprus	塞浦路斯	塞浦路斯	place/bare/match12/vkm:identity
+Κύπριος	44	11	20	72136	Κύπριοι	N-NPM-LG	Cyprus	塞浦路斯	Cyprus	Cyprus	Cyprus	塞浦路斯	塞浦路斯	place/bare/match12/vkm:identity
+Κύπριος	44	21	16	78548	Κυπρίῳ	N-DSM-LG	Kuprios	塞浦路斯		Cyprus	Cyprus	塞浦路斯	塞浦路斯	place/bare/match3/vkm:identity
+Λαοδικεύς	51	4	16	109461	Λαοδικέων	N-GPM-LG	Laodiceans	老底嘉	Laodiceans	Laodiceans	Laodiceans	老底嘉	老底嘉	demonym/bare/match12/vkm:identity
+Μαγδαληνή	40	27	56	17842	Μαγδαληνή	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	40	27	61	17925	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	40	28	1	18029	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	41	15	40	29178	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	41	15	47	29302	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	41	16	1	29316	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	41	16	9	29455	Μαγδαληνῇ	N-DSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	42	8	2	35649	Μαγδαληνή	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	42	24	10	48440	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	43	19	25	63287	Μαγδαληνή	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	43	20	1	63613	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μαγδαληνή	43	20	18	63928	Μαγδαληνὴ	N-NSF-LG	Magdalene	抹大拉	Magdalene	Magdalene	Magdalene	抹大拉	抹大拉	demonym/bare/match10/vkm:identity
+Μακεδών	44	16	9	75060	Μακεδών	N-NSM-LG	Macedonia	馬其頓	Macedonia	Macedonia	Macedonia	馬其頓	馬其頓	place/bare/match12/vkm:identity
+Μακεδών	44	19	29	77376	Μακεδόνας	N-APM-LG	Macedonia	馬其頓	Macedonia	Macedonians	Macedonia	馬其頓	馬其頓	place/bare/match12/vkm:identity
+Μακεδών	44	27	2	81905	Μακεδόνος	N-GSM-LG	Macedonian	馬其頓	Macedonian	Macedonian	Macedonia	馬其頓	馬其頓	demonym/bare/match12/vkm:identity
+Μακεδών	47	9	2	99917	Μακεδόσιν	N-DPM-LG	Macedonia	馬其頓		Macedonia	Macedonia	馬其頓	馬其頓	place/bare/match8/vkm:identity
+Μακεδών	47	9	4	99958	Μακεδόνες	N-NPM-LG	Macedonians	馬其頓	Macedonians	Macedonians	Macedonians	馬其頓	馬其頓	demonym/bare/match12/vkm:identity
+Μῆδος	44	2	9	65396	Μῆδοι	N-NPM-LG	Medes	瑪代	Medes	Medes	Medes	瑪代	瑪代	demonym/bare/match12/vkm:identity
+Ναζαρηνός	41	1	24	18727	Ναζαρηνέ	A-VSM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζαρηνός	41	10	47	25390	Ναζαρηνός	A-NSM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζαρηνός	41	14	67	28540	Ναζαρηνοῦ	A-GSM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζαρηνός	41	16	6	29394	Ναζαρηνὸν	A-ASM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζαρηνός	42	4	34	32826	Ναζαρηνέ	A-VSM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζαρηνός	42	24	19	48596	Ναζαρηνοῦ	A-GSM	Nazarene	拿撒勒人						LOWCONF_NO_REF_MATCH
+Ναζωραῖος	40	2	23	892	Ναζωραῖος	N-NSM-LG	Nazarene	拿撒勒	Nazarene	Nazarene	Nazarene	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	40	26	71	16942	Ναζωραίου	N-GSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	42	18	37	44262	Ναζωραῖος	N-NSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	43	18	5	62080	Ναζωραῖον	N-ASM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	43	18	7	62118	Ναζωραῖον	N-ASM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	43	19	19	63137	ΝΑΖΩΡΑΙΟΣ	N-NSM-LG	Nazareth	拿撒勒		Nazareth		拿撒勒	拿撒勒	demonym/bare/match8/vkm:identity
+Ναζωραῖος	44	2	22	65634	Ναζωραῖον	N-ASM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	3	6	66210	Ναζωραίου	N-GSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	4	10	66770	Ναζωραίου	N-GSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	6	14	68319	Ναζωραῖος	N-NSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	22	8	79203	Ναζωραῖος	N-NSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	24	5	80371	Ναζωραίων	N-GPM-LG	Nazarenes	拿撒勒	Nazarenes	Nazarenes	Nazarene	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Ναζωραῖος	44	26	9	81416	Ναζωραίου	N-GSM-LG	Nazareth	拿撒勒	Nazareth	Nazareth	Nazareth	拿撒勒	拿撒勒	demonym/bare/match12/vkm:identity
+Νικολαΐτης	66	2	6	128748	Νικολαϊτῶν	N-GPM-LG	Nicolaitans	尼哥拉	Nicolaitans	Nicolaitans	Nicolaitans	尼哥拉	尼哥拉	demonym/bare/match12/vkm:identity
+Νικολαΐτης	66	2	15	128967	Νικολαϊτῶν	N-GPM-LG	Nicolaitans	尼哥拉	Nicolaitans	Nicolaitans	Nicolaitans	尼哥拉	尼哥拉	demonym/bare/match12/vkm:identity
+Νινευΐτης	40	12	41	6794	Νινευῖται	N-NPM-LG	Nineveh	尼尼微	Nineveh	Nineveh	Nineveh	尼尼微	尼尼微	place/bare/match12/vkm:identity
+Νινευΐτης	42	11	30	39161	Νινευίταις	N-DPM-LG	Nineuites	尼尼微		Nineveh		尼尼微	尼尼微	place/bare/match3/vkm:identity
+Νινευΐτης	42	11	32	39205	Νινευῖται	N-NPM-LG	Nineveh	尼尼微	Nineveh	Nineveh	Nineveh	尼尼微	尼尼微	place/bare/match12/vkm:identity
+Πάρθος	44	2	9	65394	Πάρθοι	N-NPM-LG	Parthians	帕提亞	Parthians	Parthians	Parthians	帕提亞	帕提亞	demonym/bare/match10/vkm:identity
+Σαμαρείτης	40	10	5	4972	Σαμαριτῶν	N-GPM-LG	Samaritans	撒瑪利亞	Samaritans	Samaritans	Samaritans	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	42	9	52	37687	Σαμαριτῶν	N-GPM-LG	Samaritans	撒瑪利亞	Samaritans	Samaritans		撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	42	10	33	38453	Σαμαρίτης	N-NSM-LG	Samaritan	撒瑪利亞	Samaritan	Samaritan	Samaritan	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	42	17	16	43342	Σαμαρίτης	N-NSM-LG	Samaritan	撒瑪利亞	Samaritan	Samaritan	Samaritan	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	43	4	9	51182	Σαμαρίταις	N-DPM-LG	Samareites	撒瑪利亞						LOWCONF_NO_REF_VERSE
+Σαμαρείτης	43	4	39	51702	Σαμαριτῶν	N-GPM-LG	Samaritans	撒瑪利亞	Samaritans	Samaritans	Samaritans	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	43	4	40	51721	Σαμαρῖται	N-NPM-LG	Samaritans	撒瑪利亞	Samaritans	Samaritans	Samaritans	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	43	8	48	55747	Σαμαρίτης	N-NSM-LG	Samaritan	撒瑪利亞	Samaritan	Samaritan	Samaritan	撒瑪利亞	撒瑪利亞	demonym/bare/match12/vkm:identity
+Σαμαρείτης	44	8	25	69886	Σαμαριτῶν	N-GPM-LG	Samaritans	撒瑪利亞		Samaritans	Samaritans	撒瑪利亞	撒瑪利亞	demonym/bare/match8/vkm:identity
+Σαμαρεῖτις	43	4	9	51166	Σαμαρῖτις	N-NSF-LG	Samareitis	撒馬利亞女人						LOWCONF_NO_REF_VERSE
+Σαμαρεῖτις	43	4	9	51176	Σαμαρίτιδος	N-GSF-LG	Samareitis	撒馬利亞女人						LOWCONF_NO_REF_VERSE
+Σιδώνιος	42	4	26	32716	Σιδωνίας	A-GSF-LG	Sidonian	西頓						LOWCONF_NO_REF_MATCH
+Σιδώνιος	44	12	20	72722	Σιδωνίοις	A-DPM-LG	Sidonian	西頓						LOWCONF_NO_REF_MATCH
+Σκύθης	51	3	11	108988	Σκύθης	N-NSM-LG	Scythian	西古提	Scythian	Scythian	Scythian	西古提	西古提	demonym/bare/match10/vkm:identity
+Συροφοίνισσα	41	7	26	22906	Συροφοινίκισσα	N-NSF-LG	Syrophoenician	敘利亞的腓尼基	Syrophoenician	Syrophoenician	Syrophoenician	敘利亞 的 腓尼基	敘利亞的腓尼基	demonym/bare/match10/vkm:identity
+Σύρος	42	4	27	32739	Σύρος	N-NSM-LG	Syrian	敘利亞	Syrian	Syrian	Syrian	敘利亞	敘利亞	demonym/bare/match10/vkm:identity
+Τύριος	44	12	20	72720	Τυρίοις	N-DPM-LG	Tyrian	推羅		people of Tyre		推羅	推羅	OTHER:people of Tyre/bare/match5/vkm:identity
+Φιλιππήσιος	50	4	15	107783	Φιλιππήσιοι	N-VPM-LG	Philippians	腓立比人	Philippians	Philippians	Philippians	腓立比人	腓立比人	demonym/ren/match10/vkm:identity
+Χαλδαῖος	44	7	4	68412	Χαλδαίων	N-GPM-LG	Chaldeans	迦勒底	Chaldeans	Chaldeans	Chaldeans	迦勒底	迦勒底	demonym/bare/match12/vkm:identity
+Χανααναῖος	40	15	22	8933	Χαναναία	A-NSF-LG	Canaanite	迦南						LOWCONF_NO_REF_MATCH
+Ἀδραμυττηνός	44	27	2	81891	Ἀδραμυττηνῷ	A-DSN-LG	Adramyttium	亞大米田						LOWCONF_NO_REF_MATCH
+Ἀλεξανδρεύς	44	6	9	68236	Ἀλεξανδρέων	N-GPM-LG	Alexandrians	亞歷山大	Alexandrians	Alexandrians	Alexandrians	亞歷山大	亞歷山大	demonym/bare/match12/vkm:identity
+Ἀλεξανδρεύς	44	18	24	76722	Ἀλεξανδρεὺς	N-NSM-LG	Alexandria	亞歷山大	Alexandria	Alexandria	Alexandrian	亞歷山大	亞歷山大	place/bare/match12/vkm:identity
+Ἀλεξανδρῖνος	44	27	6	81958	Ἀλεξανδρῖνον	A-ASN-LG	Alexandrian	亞歷山大						LOWCONF_NO_REF_MATCH
+Ἀλεξανδρῖνος	44	28	11	82830	Ἀλεξανδρινῷ	A-DSN-LG	Alexandrian	亞歷山大						LOWCONF_NO_REF_MATCH
+Ἀντιοχεύς	44	6	5	68174	Ἀντιοχέα	N-ASM-LG	Antioch	安提阿	Antioch	Antioch	Antioch	安提阿	安提阿	place/bare/match12/vkm:identity
+Ἀρεοπαγίτης	44	17	34	76301	Ἀρεοπαγίτης	N-NSM-LG	Areopagite	亞略巴古	Areopagite	Areopagite	Areopagite	亞略巴古	亞略巴古	demonym/bare/match12/vkm:identity
+Ἀσιανός	44	20	4	77645	Ἀσιανοὶ	N-NPM-LG	Asia	亞細亞	Asia	Asians	Asia	亞細亞	亞細亞	place/bare/match12/vkm:identity
+Ἄραψ	44	2	11	65435	Ἄραβες	N-NPM-LG	Arabs	阿拉伯	Arabs	Arabians	Arabians	阿拉伯	阿拉伯	demonym/bare/match10/vkm:identity
+Ἐλαμίτης	44	2	9	65398	Ἐλαμῖται	N-NPM-LG	Elamites	以攔	Elamites	Elamites	Elamites	以攔	以攔	demonym/bare/match12/vkm:identity
+Ἑλληνίς	41	7	26	22905	Ἑλληνίς	N-NSF-LG	Greek	希臘	Greek	Gentile	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἑλληνίς	44	17	12	75856	Ἑλληνίδων	N-GPF-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἑλληνιστής	44	6	1	68082	Ἑλληνιστῶν	N-GPM-LG	Grecian	說希臘話的猶太	Grecian, Jews	Hellenists	Grecian, Jews	說 希臘 話 的 猶太	說希臘話的猶太	OTHER:Grecian, Jews/bare/match3/vkm:identity
+Ἑλληνιστής	44	9	29	70684	Ἑλληνιστάς	N-APM-LG	Grecian	說希臘話的猶太	Grecian, Jews	Hellenists	Grecian, Jews	說 希臘 話 的 猶太	說希臘話的猶太	OTHER:Grecian, Jews/bare/match3/vkm:identity
+Ἑλληνιστής	44	11	20	72147	Ἑλληνιστάς	N-APM-LG	Hellenists	希臘		Hellenists		希臘	希臘	demonym/bare/match8/vkm:identity
+Ἕλλην	43	7	35	54604	Ἑλλήνων	N-GPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	43	7	35	54610	Ἕλληνας	N-APM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	43	12	20	58617	Ἕλληνές	N-NPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	14	1	73769	Ἑλλήνων	N-GPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	16	1	74937	Ἕλληνος	N-GSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	16	3	74971	Ἕλλην	N-NSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	17	4	75707	Ἑλλήνων	N-GPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	18	4	76377	Ἕλληνας	N-APM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	19	10	76994	Ἕλληνας	N-APM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	19	17	77126	Ἕλλησιν	N-DPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	20	21	77943	Ἕλλησιν	N-DPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	44	21	28	78798	Ἕλληνας	N-APM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	1	14	83433	Ἕλλησίν	N-DPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	1	16	83472	Ἕλληνι	N-DSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	2	9	83912	Ἕλληνος	N-GSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	2	10	83928	Ἕλληνι	N-DSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	3	9	84359	Ἕλληνας	N-APM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	45	10	12	87669	Ἕλληνος	N-GSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	46	1	22	90687	Ἕλληνες	N-NPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	46	1	24	90708	Ἕλλησιν	N-DPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	46	10	32	94161	Ἕλλησιν	N-DPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	46	12	13	94903	Ἕλληνες	N-NPM-LG	Greeks	希臘	Greeks	Greeks	Greeks	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	48	2	3	102045	Ἕλλην	N-NSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	48	3	28	102810	Ἕλλην	N-NSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἕλλην	51	3	11	108981	Ἕλλην	N-NSM-LG	Greek	希臘	Greek	Greek	Greek	希臘	希臘	demonym/bare/match12/vkm:identity
+Ἰουδαῖος	40	2	2	464	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	40	27	11	17174	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	40	27	29	17458	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	40	27	37	17559	ΙΟΥΔΑΙΩΝ	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	40	28	15	18261	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	41	7	3	22536	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	41	15	2	28675	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	41	15	9	28758	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	41	15	12	28796	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	41	15	18	28871	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	41	15	26	28980	ΙΟΥΔΑΙΩΝ	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	42	7	3	34757	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	42	23	3	47509	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	42	23	37	48033	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	42	23	38	48045	ΙΟΥΔΑΙΩΝ	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	42	23	51	48241	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	1	19	49397	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	2	6	50042	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	2	13	50177	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	2	18	50261	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	2	20	50290	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	3	1	50404	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	3	22	50799	Ἰουδαίαν	A-ASF-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	3	25	50845	Ἰουδαίου	A-GSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	4	9	51169	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	4	9	51181	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	4	22	51433	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	5	1	51993	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	5	10	52116	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	5	15	52203	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	5	16	52216	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	5	18	52244	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	6	4	52827	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	6	41	53495	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	6	52	53688	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	7	1	54041	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	7	2	54049	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	7	11	54190	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	7	13	54234	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	7	15	54250	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	7	35	54587	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	8	22	55249	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	8	31	55418	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	8	48	55738	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	8	52	55801	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	8	57	55914	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	9	18	56247	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	9	22	56331	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	9	22	56336	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	10	19	56979	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	10	24	57035	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	10	31	57152	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	10	33	57177	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	11	8	57461	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	11	19	57614	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	11	31	57799	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	11	33	57866	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	11	36	57891	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	11	45	58046	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	11	54	58203	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	11	55	58228	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	12	9	58433	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	12	11	58469	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	13	33	59739	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	18	12	62207	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	14	62236	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	20	62378	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	31	62574	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	33	62613	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	35	62632	Ἰουδαῖός	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	36	62678	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	38	62744	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	18	39	62772	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	19	3	62822	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	19	7	62900	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	19	12	62998	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	14	63051	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	43	19	19	63141	ΙΟΥΔΑΙΩΝ	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	20	63149	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	21	63174	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	21	63180	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	21	63188	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	31	63375	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	38	63515	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	40	63569	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	19	42	63597	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	43	20	19	63961	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	2	5	65340	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	2	11	65429	Ἰουδαῖοί	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	2	14	65482	Ἰουδαῖοι	A-VPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	9	22	70560	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	9	23	70578	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	10	22	71305	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	10	28	71408	Ἰουδαίῳ	A-DSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	10	39	71625	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	11	19	72129	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	12	3	72351	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	12	11	72568	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	13	5	72909	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	13	6	72927	Ἰουδαῖον	A-ASM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	13	43	73567	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	13	45	73604	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	13	50	73700	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	14	1	73760	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	14	1	73766	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	14	2	73775	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	14	4	73824	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	14	5	73838	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	14	19	74069	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	16	1	74933	Ἰουδαίας	A-GSF-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	16	3	74960	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	16	20	75305	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	17	1	75649	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	17	5	75719	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	17	10	75823	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	17	13	75871	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	17	17	75964	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	18	2	76322	Ἰουδαῖον	A-ASM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	2	76344	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	4	76375	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	5	76397	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	12	76529	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	14	76562	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	14	76572	Ἰουδαῖοι	A-VPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	19	76664	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	24	76717	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	18	28	76809	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	10	76991	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	13	77038	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	14	77065	Ἰουδαίου	A-GSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	17	77123	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	33	77437	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	19	34	77451	Ἰουδαῖός	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	20	3	77617	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	20	19	77922	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	20	21	77940	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	21	11	78461	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	21	20	78610	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	21	21	78633	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	21	27	78757	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	21	39	79010	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	22	3	79077	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	22	12	79279	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	22	30	79600	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	23	12	79855	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	23	20	80014	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	23	27	80138	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	24	5	80362	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	24	9	80399	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	24	19	80568	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	24	24	80662	Ἰουδαίᾳ	A-DSF-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	24	27	80732	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	2	80761	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	7	80848	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	8	80867	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	25	9	80882	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	10	80913	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	15	81013	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	25	24	81200	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	26	2	81293	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	26	3	81311	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	26	4	81343	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	26	7	81394	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	26	21	81654	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	44	28	17	82922	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	44	28	19	82968	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	45	1	16	83468	Ἰουδαίῳ	A-DSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	45	2	9	83908	Ἰουδαίου	A-GSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	45	2	10	83924	Ἰουδαίῳ	A-DSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	45	2	17	84028	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	2	28	84177	Ἰουδαῖός	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	2	29	84192	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	3	1	84215	Ἰουδαίου	A-GSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	3	9	84356	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	45	3	29	84605	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	9	24	87338	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	45	10	12	87666	Ἰουδαίου	A-GSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	46	1	22	90683	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	46	1	23	90695	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	46	1	24	90705	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	46	9	20	93595	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	46	9	20	93597	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	46	9	20	93599	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	46	10	32	94158	Ἰουδαίοις	A-DPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	46	12	13	94901	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	47	11	24	100853	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	48	2	13	102218	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	48	2	14	102244	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	48	2	15	102258	Ἰουδαῖοι	A-NPM-PG	Jews	猶太人						LOWCONF_NO_REF_VERSE
+Ἰουδαῖος	48	3	28	102808	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	51	3	11	108983	Ἰουδαῖος	A-NSM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	52	2	14	109991	Ἰουδαίων	A-GPM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	66	2	9	128815	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰουδαῖος	66	3	9	129466	Ἰουδαίους	A-APM-PG	Jews	猶太人						LOWCONF_NO_REF_MATCH
+Ἰταλικός	44	10	1	70966	Ἰταλικῆς	A-GSF-LG	Italian	義大利						LOWCONF_NO_REF_MATCH
+Ῥωμαῖος	43	11	48	58103	Ῥωμαῖοι	A-NPM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	2	10	65428	Ῥωμαῖοι	A-NPM-LG	Romans	羅馬人						LOWCONF_NO_REF_MATCH
+Ῥωμαῖος	44	16	21	75317	Ῥωμαίοις	A-DPM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	16	37	75576	Ῥωμαίους	A-APM-LG	Romans	羅馬人						LOWCONF_NO_REF_MATCH
+Ῥωμαῖος	44	16	38	75606	Ῥωμαῖοί	A-NPM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	22	25	79507	Ῥωμαῖον	A-ASM-LG	Romans	羅馬人						LOWCONF_NO_REF_MATCH
+Ῥωμαῖος	44	22	26	79529	Ῥωμαῖός	A-NSM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	22	27	79540	Ῥωμαῖος	A-NSM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	22	29	79581	Ῥωμαῖός	A-NSM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	23	27	80151	Ῥωμαῖός	A-NSM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	25	16	81025	Ῥωμαίοις	A-DPM-LG	Romans	羅馬人						LOWCONF_NO_REF_VERSE
+Ῥωμαῖος	44	28	17	82951	Ῥωμαίων	A-GPM-LG	Romans	羅馬人						LOWCONF_NO_REF_MATCH

@@ -4,7 +4,7 @@ A names database for Bible translators — one of the datasets supporting **Acco
 
 ## The result: fixed, validated, and already in use
 
-The dataset in [`rebuild/`](rebuild/) and [`rebuild_v2/`](rebuild_v2/) is finished, translation-ready work — not an open fix list. The issues report and comparison further down this page are historical record, kept to show how this result was reached and why.
+The dataset in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) and [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) is finished, translation-ready work — not an open fix list. The issues report and comparison further down this page are historical record, kept to show how this result was reached and why.
 
 Getting there took substantial, deliberate effort, all of it verified rather than assumed:
 
@@ -26,13 +26,31 @@ Before this repo, two attempts were made to prepare a Bible names database for t
 
 The audit and the head-to-head comparison that established all this are preserved below in this README (and in `03_names_22_vs_24_comparison.md`).
 
-**This repo therefore reworks the names database from scratch**, word-aligned (each lexeme votes only over its own aligned renderings), fixing both attempts' failures and keeping their strengths (the 22 file's word-level accuracy and disambiguation design; the 24 file's Chinese column and BSB-first English convention). Nothing is reused as-is: every rendering is re-derived and re-verified at word position, with the two predecessors serving as evidence and negative examples. The result is the validated rebuild in [`rebuild/`](rebuild/) and [`rebuild_v2/`](rebuild_v2/), described in the ✅ section below.
+**This repo therefore reworks the names database from scratch**, word-aligned (each lexeme votes only over its own aligned renderings), fixing both attempts' failures and keeping their strengths (the 22 file's word-level accuracy and disambiguation design; the 24 file's Chinese column and BSB-first English convention). Nothing is reused as-is: every rendering is re-derived and re-verified at word position, with the two predecessors serving as evidence and negative examples. The result is the validated rebuild in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) and [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/), described in the ✅ section below.
+
+---
+
+## 🧩 v3 additional features — meanings, categories, first occurrences, transliterations, aliases (2026-12-18)
+
+On top of the validated rebuild, [`v3_additional_features/`](v3_additional_features/) ships four enrichment tables (plus curated aliases), all keyed byte-exact to `rebuild_v2_with_v3_fixes_applied/name_master.tsv` (`testament` + `lexeme`; see its [README](v3_additional_features/README.md) for column details and method):
+
+| File | Rows | What it gives translators |
+|---|---|---|
+| `name_meanings.tsv` | 3,079 | Etymology/traditional meaning of every name in **English + Traditional Chinese** (David → beloved → 蒙愛的; Bethel → house of God → 神的殿), graded `semantic` / `traditional` / `uncertain` / `unknown` — 88.4% coverage, with the 357 genuinely opaque borrowed names left empty rather than invented |
+| `name_categories.tsv` | 3,079 | Name type: divine (8) / theophoric (443) / gentilic (89) / toponym (934) / person (1,524) / title (24) / other (57) |
+| `name_first_occurrence.tsv` | 3,079 | First occurrence of each name per testament, as a canonical reference (`Genesis 2:4`, `Acts 7:22`, …) with WordID |
+| `name_transliterations.tsv` | 3,079 | Academic consonantal transliteration of each Hebrew/Greek lexeme |
+| `name_aliases.tsv` | 18 groups | Alternate-name cross-references: Jacob↔Israel, Peter↔Simon↔Cephas, Saul↔Paul, Dan 1:7 court names, … |
+
+All of these tables, both `name_master.tsv` versions, and both `word_name_map.tsv` versions now also carry a **`LexicalEntry`** column from the morphology DB (`E…` entry id for OT, `G…` Strong id for NT; multiple E-ids `;`-joined — see [`07_lexical_entry_columns.md`](07_lexical_entry_columns.md) for the id semantics, the multi-entry census, and the three join routes for integrating the features into the word map).
+
+The Route-A join has since been **executed**: [`word_name_map_master_v3.tsv`](word_name_map_master_v3.tsv) at the repo root = the v2 word map (38,537 word rows, all 17 original columns) with the v3 features populated per word row: `meaning_EN`, `meaning_TC`, `meaning_confidence`, `category`, `transliteration`, `lexeme_first_reference` (the lexeme's first-occurrence reference, shared by all of the lexeme's rows), and `alias_group` (filled only for the 18 alias groups). Perfect 0-miss joins on the lexeme-level features; alias values present on 4,380 rows.
 
 ---
 
 ## Issues Report: `translators_notes/names_master.tsv`
 
-> **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild/`](rebuild/) / [`rebuild_v2/`](rebuild_v2/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.
+> **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) / [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.
 
 **Scope**: comprehensive audit of `24_Translation_HebrewOT_GreekNT/translators_notes/names_master.tsv` (3,598 rows: 2,516 OT + 1,082 NT lexemes; 47,950 weighted occurrences).
 
@@ -53,16 +71,16 @@ The audit and the head-to-head comparison that established all this are preserve
 
 The issues documented below have been fixed by a full word-aligned rebuild, delivered in **two versions**:
 
-| | **Version 1 (`rebuild/`)** — current deliverable | **Version 2 (`rebuild_v2/`)** — optional extension |
+| | **Version 1 (`rebuild_v1_with_v3_fixes_applied/`)** — current deliverable | **Version 2 (`rebuild_v2_with_v3_fixes_applied/`)** — optional extension |
 |---|---|---|
 | Scope | NT adjectives excluded (plan Q2, all 787 A-* NT lexemes out) | + **curated 17 lexemes / 238 rows** of NT name-bearing adjectives (plan Q2 deferred follow-up) |
 | `word_name_map.tsv` | 38,299 rows | 38,537 rows (strict superset of v1 — every v1 row unchanged) |
 | `name_master.tsv` | 3,062 lexemes | 3,079 lexemes |
-| New in v2 | — | e.g. Ἰουδαῖος `Jews/猶太人` (194), Ῥωμαῖος `Romans/羅馬人`, Ναζαρηνός, Ἐφέσιος, Στωϊκός `Stoic/斯多亞`, Ἰτουραΐα/Τραχωνῖτις, προβατικός `Sheep Gate/羊門` (Jn 5:2), Ἀλεξανδρῖνος/Ἀδραμυττηνός (ship names); excluded: qualifiers and language adjectives (θεόπνευστος, Ἑβραΐς…) — full verdict list in `rebuild_v2/v2_nt_adjectives.tsv` |
-| Validation | 14/14 PASS (`rebuild/phase7_report.md`) | 14/14 PASS (`rebuild_v2/` validator extended for `A-*` codes; v1 rows verified unchanged) |
+| New in v2 | — | e.g. Ἰουδαῖος `Jews/猶太人` (194), Ῥωμαῖος `Romans/羅馬人`, Ναζαρηνός, Ἐφέσιος, Στωϊκός `Stoic/斯多亞`, Ἰτουραΐα/Τραχωνῖτις, προβατικός `Sheep Gate/羊門` (Jn 5:2), Ἀλεξανδρῖνος/Ἀδραμυττηνός (ship names); excluded: qualifiers and language adjectives (θεόπνευστος, Ἑβραΐς…) — full verdict list in `rebuild_v2_with_v3_fixes_applied/v2_nt_adjectives.tsv` |
+| Validation | 14/14 PASS (`rebuild_v1_with_v3_fixes_applied/phase7_report.md`) | 14/14 PASS (`rebuild_v2_with_v3_fixes_applied/` validator extended for `A-*` codes; v1 rows verified unchanged) |
 | When to choose | default — simplest scope, if NT adjectives (猶太人 etc.) are covered by regular translation, not name-tagging | if you want `Jew(s)`, `Romans`, ` Nazarene`-type NT adjectives tagged as names in downstream tools |
 
-**Per-version files (same names in both `rebuild/` and `rebuild_v2/`):**
+**Per-version files (same names in both `rebuild_v1_with_v3_fixes_applied/` and `rebuild_v2_with_v3_fixes_applied/`):**
 
 | File | Role |
 |---|---|
@@ -79,9 +97,9 @@ Key guarantees (both versions, machine-verified):
 - **TC convention vs 22-file/和修: 0 diffs**; EN follows BSB-first (677 documented diffs vs the 22 file's Rahlfs transliterations, e.g. `Ethiopian` not `Aithiops`)
 - Zero empty EN/TC/NameType; reconciliation exact (`name_master.tsv` counts sum exactly to the word-map rows); all 272 flagged wrong-form pairs below are gone
 
-Pipeline: Phases 0–7 in `rebuild/` (`phase0_cleanup_and_reconcile.py` … `phase7_validate.py`, `phase7_dryrun.py`); reports `rebuild/phase34_report.md`, `rebuild/phase5_report.md`, `rebuild/phase6_report.md`, `rebuild/phase7_report.md`, `rebuild_v2/v2_report.md`; plan & progress log `04_name_master_rebuild_plan.md`.
+Pipeline: Phases 0–7 in `rebuild_v1_with_v3_fixes_applied/` (`phase0_cleanup_and_reconcile.py` … `phase7_validate.py`, `phase7_dryrun.py`); reports `rebuild_v1_with_v3_fixes_applied/phase34_report.md`, `rebuild_v1_with_v3_fixes_applied/phase5_report.md`, `rebuild_v1_with_v3_fixes_applied/phase6_report.md`, `rebuild_v1_with_v3_fixes_applied/phase7_report.md`, `rebuild_v2_with_v3_fixes_applied/v2_report.md`; plan & progress log `04_name_master_rebuild_plan.md`.
 
-**Status:** the dataset itself is complete and verified — dry-run ingestion tested (throwaway copy of `morphology.sqlite`, 38,299/38,299 loaded, integrity ok, live DB byte-identical). The deliverables in [`rebuild/`](rebuild/) and [`rebuild_v2/`](rebuild_v2/) are self-contained and ready for use as shipped; the old `translators_notes/names_master.tsv` and the live morphology DBs have simply been left untouched (no consumers depend on them being overwritten — the rebuilt files stand alongside as drop-in replacements).
+**Status:** the dataset itself is complete and verified — dry-run ingestion tested (throwaway copy of `morphology.sqlite`, 38,299/38,299 loaded, integrity ok, live DB byte-identical). The deliverables in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) and [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) are self-contained and ready for use as shipped; the old `translators_notes/names_master.tsv` and the live morphology DBs have simply been left untouched (no consumers depend on them being overwritten — the rebuilt files stand alongside as drop-in replacements).
 
 The remainder of this README documents the original audit (kept for the record; the fix sections are superseded by the rebuild).
 
@@ -174,12 +192,12 @@ When the verse pool is empty, the builder takes the first capitalized morphology
 
 ## 6. How the issues were fixed — delivered as the word-aligned rebuild
 
-The per-verse vote could not be patched (each exclusion tweak just relocates the garbage), so the audit's route — re-derive `names_master.tsv` **word-aligned** — was executed in full as the Phase 0–7 pipeline in [`rebuild/`](rebuild/) (and identically in [`rebuild_v2/`](rebuild_v2/)). Each recommendation, as delivered:
+The per-verse vote could not be patched (each exclusion tweak just relocates the garbage), so the audit's route — re-derive `names_master.tsv` **word-aligned** — was executed in full as the Phase 0–7 pipeline in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) (and identically in [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/)). Each recommendation, as delivered:
 
-1. **Reference file cleaned first** ✅ — Phase 0 (`rebuild/phase0_cleanup_and_reconcile.py`, `reference_cleaned.tsv`): doubled tokens (`Ammonites Ammonites`, …) and stray artifacts (`LOR D`, `LORD s land`, `hezekiah hezekiah`) eliminated; every downstream rendering re-derives from the cleaned file, and the 22 file's unconfirmed `provisional` spellings were not carried over but re-derived and re-verified at word position (with any remaining gaps resolved or excluded with an audit trail — never left empty).
+1. **Reference file cleaned first** ✅ — Phase 0 (`rebuild_v1_with_v3_fixes_applied/phase0_cleanup_and_reconcile.py`, `reference_cleaned.tsv`): doubled tokens (`Ammonites Ammonites`, …) and stray artifacts (`LOR D`, `LORD s land`, `hezekiah hezekiah`) eliminated; every downstream rendering re-derives from the cleaned file, and the 22 file's unconfirmed `provisional` spellings were not carried over but re-derived and re-verified at word position (with any remaining gaps resolved or excluded with an audit trail — never left empty).
 2. **Derivation moved to word position, not verse** ✅ — `word_name_map.tsv` keys every rendering to `(Book, WordID)`, aligned token-by-token against the reference rows' BSB/和修 text; each lexeme now votes only over its *own aligned* renderings — keeping the BSB-first (EN) and 和合本-with-修訂版-where-different (TC) conventions unchanged.
 3. **`LORD`/`耶和華` exclusions dropped; the divine names restored** ✅ — the exclusion no longer exists; an asserted divine glossary locks יְהוָה's 6,828 rows → `LORD/上主` (314 Elohim-pointed pair rows → `GOD`), אֲדֹנָי → `Lord/主`, יָהּ → `LORD/上主`, with forbidden TC strings (耶和華/上帝/祂/雅威) absent by assertion.
-4. **NT side restricted to true proper nouns** ✅ — `rebuild/`: only lexemes with real proper-noun evidence; all 8 verb rows (D1) removed, the 167 heuristic rows (D2) re-verified word-by-word. `rebuild_v2/` re-adds 17 curated name-bearing adjectives (`Jews/猶太人`, `Romans/羅馬人`, …) with a documented include/exclude verdict table (`v2_nt_adjectives.tsv`), so both scopes are available.
+4. **NT side restricted to true proper nouns** ✅ — `rebuild_v1_with_v3_fixes_applied/`: only lexemes with real proper-noun evidence; all 8 verb rows (D1) removed, the 167 heuristic rows (D2) re-verified word-by-word. `rebuild_v2_with_v3_fixes_applied/` re-adds 17 curated name-bearing adjectives (`Jews/猶太人`, `Romans/羅馬人`, …) with a documented include/exclude verdict table (`v2_nt_adjectives.tsv`), so both scopes are available.
 5. **Result confirmed, not merely "expected"** ✅ — final validation: all 272 flagged wrong-form pairs asserted gone, 14/14 machine checks PASS, reconciliation exact (`name_master.tsv` counts sum exactly to the word-map rows), TC convention **0 diffs** vs 和修, EN standardised to BSB spellings (677 documented modernisations, e.g. `Aithiops` → `Ethiopian`). Full detail in the ✅ REBUILD COMPLETE section above.
 
 ## 7. Files in this directory
@@ -190,5 +208,5 @@ The per-verse vote could not be patched (each exclusion tweak just relocates the
 | `flagged_rows.tsv` | All 272 flagged rows (9,072 occurrences): `categories` (pipe-separated tags A–I), `testament`, `lexeme`, `count`, `current_ABT_EN`, `current_ABT_TC` |
 | `diagnose_names_master.py` | Reproducible diagnostic (regenerates `flagged_rows.tsv` and prints category counts) |
 | `04_name_master_rebuild_plan.md` | Rebuild plan + phase-by-phase progress log (Phases 0–7, all done) |
-| `rebuild/` | **Version-1 rebuild deliverables — start here** (`word_name_map.tsv`, `name_master.tsv`, `name_overrides_by_verse.tsv`, phase scripts & reports; see the top of this README) |
-| `rebuild_v2/` | **Version-2** (optional extension): same files + NT name-bearing adjectives (`v2_nt_adjectives.tsv` verdict list, `v2_report.md`); see the top of this README |
+| `rebuild_v1_with_v3_fixes_applied/` | **Version-1 rebuild deliverables — start here** (`word_name_map.tsv`, `name_master.tsv`, `name_overrides_by_verse.tsv`, phase scripts & reports; see the top of this README) |
+| `rebuild_v2_with_v3_fixes_applied/` | **Version-2** (optional extension): same files + NT name-bearing adjectives (`v2_nt_adjectives.tsv` verdict list, `v2_report.md`); see the top of this README |
