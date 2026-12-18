@@ -52,6 +52,21 @@ For the NT gentilic class, the data keeps **two layers** and does not force one 
 
 When you translate a verse in the lists below, the **verse wording should follow the printed base text** (BSB "people of Tyre", "a boy of Cyrene", …) — the tag columns are data layers, not instructions to rewrite the verse.
 
+### §2.1 Render by context: these Greek words are adjectives — do not copy the tag form into the verse
+
+Most of the NT lexemes in fixes 5–7 are **adjectival gentilics** (Τύριος, Κυρηναῖος, Ναζαρηνός, Μακεδών, Κύπριος, …) that Greek uses flexibly — as an adjective modifying a noun, or **substantivized** ("the Cyrenian" = the Cyrenian *man*; "the Cyrenians" in the synagogue of the Cyrenians, Acts 6:9). The EN and TC tag cells are **identity anchors chosen by the dataset convention, not ready-made verse wording**. The verse data itself shows the gap:
+
+- **Luke 23:26** — tag cells `Cyrene / 古利奈`; the printed 和合本 clause reads **古利奈人西門** (with 人), and traditional English renders it "Simon of Cyrene" / "Simon a Cyrenian" by clause, never by pasting the label.
+- **Matthew 2:23** — tag cells `Nazarene / 拿撒勒`; the printed 和合本 reads 稱為**拿撒勒人** (with 人), BSB prints "Nazarene".
+- **Acts 6:9** — tag `Cyrenians / 古利奈` (plural substantive in BSB).
+- The dataset stores the bare place/adj TC forms (`古利奈`, `拿撒勒`, `塞浦路斯`) deliberately (fixes 5 and 7 changed TC nowhere) — but the printed 和合本/和修 verses add 人 exactly where the clause names a person.
+
+So for untranslated text, judge the clause and render accordingly:
+
+- **English**: render what the sentence needs — "Simon of Cyrene", "a man/woman from X", "the X" (natural substantive English); use the true adjective form only when the Greek adjective actually modifies a noun. Do not paste `Cyrenian`, `Macedonian` … into prose where English would never say it.
+- **Traditional Chinese**: follow the 和合本/和修 clause practice — **with 人 when the clause names a person** (拿撒勒人, 古利奈人) and the bare city form when it refers to the place or a phrase head; the tag cell's bare form is an anchor, not a template.
+- The master's `category` column (`gentilic` after these fixes) and the word row's `EnglishName`/`ChineseName` give you the identity and the per-verse BSB phrase form already; the connective grammar (of/from/人 suffix/plural marking) is your rendering decision, per context.
+
 ## §A. Re-check list for what you have already translated
 
 Scan your produced translation at each of these references for the old renderings named in §1.
@@ -77,7 +92,7 @@ Scan your produced translation at each of these references for the old rendering
 13. `Ἀντιοχεύς` → **Antiochene** lexeme-layer; phrase `Antioch` kept via override at Acts 6:5.
 14. `Ἱεροσολυμίτης` → **Jerusalemite** lexeme-layer; phrase `Jerusalem` kept via override at Mark 1:5; John 7:25.
 
-If your translation prints the verse text itself (not the tag), the only real re-check risk in 9–14 is where the old **lexeme default** could have leaked into wording — e.g. "a man of Jerusalem" printed as **"a Jerusalemite"** is now the *data-correct* reading; "an Antiochene proselyte" at Acts 6:5 is correct as prose if the base text does not word it identically. When in doubt, follow the base verse text and treat the tag layer as metadata.
+If your translation prints the verse text itself (not the tag), the only real re-check risk in 9–14 is where the old **lexeme default** could have leaked into wording — e.g. "a man of Jerusalem" printed as **"a Jerusalemite"** by pasting the tag form §2.1 warns against; "an Antiochene proselyte" at Acts 6:5 is correct as prose if the base text does not word it identically. When in doubt, follow the base verse text and treat the tag layer as metadata — and likewise re-check any clause where a 人-less Chinese rendering or a bare adjective was copied straight from a tag cell where the clause needed 〜人 ("of") phrasing.
 
 ## §B. What has *not* changed
 
