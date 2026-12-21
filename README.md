@@ -59,6 +59,8 @@ Building on v3, [`v4_fixes/`](v4_fixes/) resolves **30 OT lexemes** where missin
 - Notice to translation agents: [`09_translation_agent_v4_fixes_notice.md`](09_translation_agent_v4_fixes_notice.md)
 - Recommended deliverable: **`word_name_map_master_v4.tsv`** (38,537 × 24; also mirrored in `word_name_map_master_v3.tsv`, `rebuild_v2_with_v3_fixes_applied/`, `rebuild_v1_with_v3_fixes_applied/`, and `v3_additional_features/`).
 
+**Published**: download `word_name_map_master_v4.tsv` from the GitHub release **[v4.0](https://github.com/accordbible/bible-names/releases/tag/v4.0)** (2026-12-21) — same file as here, published so translation pipelines can pin to a release instead of the working tree.
+
 ---
 
 ## Issues Report: `translators_notes/names_master.tsv`
