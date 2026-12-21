@@ -50,6 +50,17 @@ The Route-A join has since been **executed**: [`word_name_map_master_v3.tsv`](wo
 
 ---
 
+## 🛠️ v4 fixes — ETCBC-fallback spellings, TC fixes, and `‧` (`U+2027`) standard (2026-12-21)
+
+Building on v3, [`v4_fixes/`](v4_fixes/) resolves **30 OT lexemes** where missing names-file/BSB cells left raw ETCBC fallback transliterations (`Batseba` → `Bathsheba`, `Qadesbarnea` → `Kadesh-barnea`, `Tiglatpileser` → `Tiglath-pileser`, `Kisleyw` → `Kislev`, `Beytsemes` → `Beth-shemesh`, `Qiryatyearim` → `Kiriath-jearim`, `Isboset` → `Ish-bosheth`, `Benhinom` → `Ben-hinnom`, etc.), plus **3 `ABT_TC` corrections** (`קָדֵשׁ בַּרְנֵעַ` → **`加低斯‧巴尼亞`** & `kind=place`; `בֶּן הִנֹּם` `亞割` → **`欣嫩子`**; `שֵׁשַׁךְ` `巴比伦` → **`示沙克`**) and enforces **`‧` (`U+2027`)** as the sole interpunct for compound Traditional Chinese names.
+
+- Full narrative & table: [`v4_fixes/README.md`](v4_fixes/README.md)
+- Cell-by-cell audit trail (432 edits): [`v4_fixes/fixes_log.tsv`](v4_fixes/fixes_log.tsv)
+- Notice to translation agents: [`09_translation_agent_v4_fixes_notice.md`](09_translation_agent_v4_fixes_notice.md)
+- Recommended deliverable: **`word_name_map_master_v4.tsv`** (38,537 × 24; also mirrored in `word_name_map_master_v3.tsv`, `rebuild_v2_with_v3_fixes_applied/`, `rebuild_v1_with_v3_fixes_applied/`, and `v3_additional_features/`).
+
+---
+
 ## Issues Report: `translators_notes/names_master.tsv`
 
 > **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) / [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.

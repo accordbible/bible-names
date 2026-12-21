@@ -905,9 +905,9 @@ lexeme	Book	Chapter	Verse	WordID	Word	ABT_EN	ABT_TC	Evidence
 צָפֹון	7	12	1	135387	צָפֹ֑ונָה	Zaphon	洗分	code;default-22;lexeme-tc-seed;kind22
 אַדָּר	6	15	3	121443	אַדָּ֔רָה	Adar	亞達月	code;default-22;lexeme-tc-seed;kind22
 אַדָּר	13	8	3	395587	אַדָּ֥ר	Addar	亞大	code;token:Addar;row-rcuv2011t;exlb-id
-בֶּן הִנֹּם	6	15	8	121549	בֶן־הִנֹּ֗ם	Valley	亞割	code;token:Valley;row-rcuv2011t;exlb-id
-בֶּן הִנֹּם	24	19	2	244147	בֶן־הִנֹּ֔ם	Valley	亞割	code;token:Valley;lexeme-tc-seed;kind22
-בֶּן הִנֹּם	24	19	6	244272	בֶן־הִנֹּ֑ם	Valley	亞割	code;token:Valley;lexeme-tc-seed;kind22
+בֶּן הִנֹּם	6	15	8	121549	בֶן־הִנֹּ֗ם	Ben-hinnom	欣嫩子	code;token:Valley;row-rcuv2011t;exlb-id
+בֶּן הִנֹּם	24	19	2	244147	בֶן־הִנֹּ֔ם	Ben-hinnom	欣嫩子	code;token:Valley;lexeme-tc-seed;kind22
+בֶּן הִנֹּם	24	19	6	244272	בֶן־הִנֹּ֑ם	Ben-hinnom	欣嫩子	code;token:Valley;lexeme-tc-seed;kind22
 הִנֹּם	12	23	10	210107	הִנֹּ֑ם	Hinnom	欣嫩子谷	code;token:Hinnom;row-rcuv2011t;exlb-id
 טֶלֶם	15	10	24	383247	טֶ֖לֶם	Telem	提聯	code;token:Telem;row-rcuv2011t;exlb-id
 בְּעָלֹות	11	4	16	179291	בְעָלֹֽות	Aloth	亞祿	code;token:Aloth;row-rcuv2011t;exlb-id
@@ -931,9 +931,9 @@ lexeme	Book	Chapter	Verse	WordID	Word	ABT_EN	ABT_TC	Evidence
 נַעֲרָה	6	16	7	122284	נַעֲרָ֑תָה	Naarata	拿拉	code;default-22;lexeme-tc-seed;kind22
 אֲבִיעֶזֶר	7	6	34	131234	אֲבִיעֶ֖זֶר	Abiezrites	亞比以謝族	code;token:Abiezrites;row-rcuv2011t;exlb-id
 אֲבִיעֶזֶר	7	8	2	132178	אֲבִיעֶֽזֶר	Abiezer	亞比以謝族	code;token:Abiezer;row-rcuv2011t;exlb-id
-בֵּית שְׁאָן	6	17	11	122638	בֵּית־שְׁאָ֣ן	Beytsean	伯‧善	code;default-22;index2-perverse(BL233);kind22
-בֵּית שְׁאָן	11	4	12	179233	בֵּ֤ית שְׁאָן֙	Beytsean	伯‧善	code;default-22;index2-perverse(BL233);kind22
-בֵּית שְׁאָן	13	7	29	395409	בֵּית־שְׁאָ֤ן	Beytsean	伯‧善	code;default-22;index2-perverse(BL233);kind22
+בֵּית שְׁאָן	6	17	11	122638	בֵּית־שְׁאָ֣ן	Beth-shean	伯‧善	code;default-22;index2-perverse(BL233);kind22
+בֵּית שְׁאָן	11	4	12	179233	בֵּ֤ית שְׁאָן֙	Beth-shean	伯‧善	code;default-22;index2-perverse(BL233);kind22
+בֵּית שְׁאָן	13	7	29	395409	בֵּית־שְׁאָ֤ן	Beth-shean	伯‧善	code;default-22;index2-perverse(BL233);kind22
 גֶּבַע	6	18	24	123362	גָ֑בַע	Geba	城	code;token:Geba;row-rcuv2011t;exlb-id
 גֶּבַע	7	20	10	140098	גֶ֣בַע	Gibeah	迦巴	code;token:Gibeah;row-rcuv2011t;exlb-id
 רָמָה	12	8	29	200214	רָמָ֔ה	Ramah	拉末	code;token:Ramah;row-rcuv2011t;exlb-id
@@ -1160,7 +1160,7 @@ lexeme	Book	Chapter	Verse	WordID	Word	ABT_EN	ABT_TC	Evidence
 עֵזֶר	13	12	9	397874	עֵ֖זֶר	Ezer	以薛	code;token:Ezer;row-rcuv2011t;exlb-id
 עֵזֶר	16	12	42	390353	עָ֑זֶר	Ezer	以謝	code;token:Ezer;row-rcuv2011t;exlb-id
 קֹוץ	13	4	8	392904	קֹ֣וץ	Koz	哥斯	code;token:Koz;row-rcuv2011t;exlb-id
-רָפָא	13	4	12	392980	רָפָא֙	Beth-rapha	伯拉巴	code;token:Beth-rapha;row-rcuv2011t;exlb-id
+רָפָא	13	4	12	392980	רָפָא֙	Rapha	伯拉巴	code;token:Beth-rapha;row-rcuv2011t;exlb-id
 רָפָא	13	8	2	395579	רָפָ֖א	Rapha	拉法	code;token:Rapha;row-rcuv2011t;exlb-id
 הֹודִיָּה	16	10	10	388777	הֹֽודִיָּ֛ה	Hodiya	荷第雅	code;default-22;lexeme-tc-seed;kind22
 הֹודִיָּה	16	10	13	388787	הֹודִיָּ֥ה	Hodiya	荷第雅	code;default-22;lexeme-tc-seed;kind22
@@ -1233,7 +1233,7 @@ lexeme	Book	Chapter	Verse	WordID	Word	ABT_EN	ABT_TC	Evidence
 אֲדָר	17	9	19	369621	אֲדָ֔ר	Adar	歡樂	code;token:Adar;row-rcuv2011t;exlb-id
 אֲדָר	17	9	21	369673	אֲדָ֔ר	Adar	亞達	code;token:Adar;row-rcuv2011t;exlb-id
 עַדְנָא	16	12	15	389893	עַדְנָ֔א	Adna	押拿	code;token:Adna;row-rcuv2011t;exlb-id
-כִּסְלֵו	38	7	1	306718	כִסְלֵֽו	Chislev	基斯流	code;token:Chislev;row-rcuv2011t;kind22
+כִּסְלֵו	38	7	1	306718	כִסְלֵֽו	Kislev	基斯流	code;token:Chislev;row-rcuv2011t;kind22
 שׁוּשַׁן	17	9	15	369507	שׁוּשָׁ֔ן	Susa	三百	code;token:Susa;row-rcuv2011t;kind22
 חֲנַנְאֵל	16	12	39	390294	חֲנַנְאֵל֙	Hananels	哈楠業	code;default-22;lexeme-tc-seed;kind22
 חֲנַנְאֵל	24	31	38	251409	חֲנַנְאֵ֖ל	Hananels	哈楠業	code;default-22;lexeme-tc-seed;kind22

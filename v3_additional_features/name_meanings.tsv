@@ -610,7 +610,7 @@ E73109	אֶלְעָלֵה	OT	person	Elealeh	以利亞利	God is ascending	神上
 E73110	שְׂבָם	OT	person	Sebam	示班			unknown
 E73111;E75729	נְבֹו	OT	person	Nebo	尼波			unknown
 E73112	בְּעֹן	OT	person	Beon	比穩	dwelling; abode	居所	uncertain
-E73113	קָדֵשׁ בַּרְנֵעַ	OT	person	Qadesbarnea	加低斯	sacred place; holy place of wandering	聖地; 漂流之聖所	semantic
+E73113	קָדֵשׁ בַּרְנֵעַ	OT	place	Kadesh-barnea	加低斯‧巴尼亞	sacred place; holy place of wandering	聖地; 漂流之聖所	semantic
 E73119	עֲרֹועֵר	OT	person	Aroer	亞羅珥	ruins? juniper	廢墟; 杜松	uncertain
 E73120	עַטְרֹות שֹׁופָן	OT	person	Atrotsopan	亞他錄‧朔反	crowns of the bare rock	裸巖的冠冕	traditional
 E73121	יָגְבֳּהָה	OT	person	Jogbehah	約比哈	high place; hill	高地	semantic
@@ -651,9 +651,9 @@ E73157	אָבֵל הַשִּׁטִּים	OT	person	Abel-shittim	亞伯‧什亭	
 E73161	מַעֲלֵה עַקְרַבִּים	OT	person	Maaleaqrabim	亞克拉濱斜坡	ascent of scorpions	蠍子坡	semantic
 E73163	חֲצַר אַדָּר	OT	person	Hatsaradar	哈薩‧亞達	village of Adar	亞大的院子	semantic
 E73164	עַצְמֹון	OT	person	Azmon	押們	perhaps strong; bone-like	或為剛強	uncertain
-E73166	צְדָד	OT	person	Tsedada	西達達			unknown
+E73166	צְדָד	OT	person	Zedad	西達達			unknown
 E73167	זִפְרֹון	OT	person	Ziprona	西斐崙			unknown
-E73168	חֲצַר עֵינָן	OT	person	Hatsareynan	哈薩‧以難	court of the springs	泉水之村	semantic
+E73168	חֲצַר עֵינָן	OT	person	Hazar-enan	哈薩‧以難	court of the springs	泉水之村	semantic
 E73169	שְׁפָם	OT	person	Shepham	示番	smooth; bare	光滑之地	uncertain
 E73170	רִבְלָה	OT	person	Riblah	利比拉	fertile; fruitfulness	肥沃	uncertain
 E73171	עַיִן	OT	person	Ain	亞因	eye; spring (fountain)	泉	semantic
@@ -704,11 +704,11 @@ E73528	עָכָן	OT	person	Achan	亞干	trouble-maker; troubler	使人遭殃者
 E73529	זַבְדִּי	OT	person	Zabdi	撒底	gift; endowment	天賦；禮物	semantic
 E73530	בֵּית אָוֶן	OT	person	Beytawen	伯‧亞文	house of iniquity	罪惡之家	semantic
 E73532	שְׁבָרִים	OT	person	Shebarim	示巴琳	breaches; breaking	破口	semantic
-E73535	עָכֹור	OT	person	Akor	亞割	trouble; disturbance	禍患	semantic
+E73535	עָכֹור	OT	person	Achor	亞割	trouble; disturbance	禍患	semantic
 E73539	גִּבְעֹון	OT	person	Gibeon	基遍	hill; little hill	小丘	semantic
 E73547	כְּפִירָה	OT	person	Chephirah	基非拉	village	村莊	semantic
 E73548	בְּאֵרֹות	OT	person	Beeroth	比錄	wells	眾井	semantic
-E73549	קִרְיַת יְעָרִים	OT	person	Qiryatyearim	基列‧耶琳	city of forests	森林之城	semantic
+E73549	קִרְיַת יְעָרִים	OT	person	Kiriath-jearim	基列‧耶琳	city of forests	森林之城	semantic
 E73550	אֲדֹנִי צֶדֶק	OT	person	Adonitsedeq	亞多尼‧洗德	lord of righteousness	公義之主	semantic
 E73551	יְרוּשָׁלִַם	OT	person	Jerusalem	耶路撒冷	foundation of peace	和平的根基	traditional
 E73552	הֹוהָם	OT	person	Hoham	何咸			unknown
@@ -733,7 +733,7 @@ E73575	דֹּור	OT	person	Dor	多珥	habitation; dwelling	居所	semantic
 E73576	מֵרֹום	OT	person	Merom	米倫	heights; high place	高處	semantic
 E73577	מִשְׂרְפֹות מַיִם	OT	person	Misrepotmayim	米斯利弗‧瑪音	burnings (lime-pits) of water	水邊的火窯	semantic
 E73578;E73619	מִצְפֶּה	OT	person	Mizpeh	米斯巴	watchtower; lookout	瞭望台	semantic
-E73579	בַּעַל גָּד	OT	person	Baalgod	巴力‧迦得	lord of fortune	福氣之主	semantic
+E73579	בַּעַל גָּד	OT	person	Baal-gad	巴力‧迦得	lord of fortune	福氣之主	semantic
 E73581	עֲנָב	OT	person	Anab	亞拿伯	grape	葡萄	semantic
 E73582	גַּת	OT	person	Gath	迦特	winepress	酒醡	semantic
 E73583	אַשְׁדֹּוד	OT	person	Ashdod	亞實突	fortress; stronghold	堡壘	traditional
@@ -769,13 +769,13 @@ E73630	בֹּהַן	OT	person	Bohan	波罕	thumb; great toe	拇指	semantic
 E73631	מַעֲלֵה אֲדֻמִּים	OT	person	Maaleadumim	亞都冥斜坡	ascent of the reds	紅色坡地	semantic
 E73632	עֵין שֶׁמֶשׁ	OT	person	Eynsemes	隱‧示麥	spring of the sun	日出之泉	semantic
 E73633	עֵין רֹגֵל	OT	person	Eynrogel	隱‧羅結	spring of the fuller	漂布者之泉	uncertain
-E73634	בֶּן הִנֹּם	OT	person	Benhinom	亞割	son of Hinnom (perhaps lamentation)	哀號之子	uncertain
+E73634	בֶּן הִנֹּם	OT	person	Ben-hinnom	欣嫩子	son of Hinnom (perhaps lamentation)	哀號之子	uncertain
 E73635	הִנֹּם	OT	person	Hinnom	欣嫩谷	perhaps lamentation	或為哀號	traditional
 E73638	נֶפְתֹּוחַ	OT	person	Nephtoah	尼弗多亞	opening	開口	semantic
 E73640	בַּעֲלָה	OT	person	Baalah	巴拉	mistress; lady	女主人	semantic
 E73641	יְעָרִים	OT	person	Jearim	耶琳	forests	樹林	semantic
 E73642	כְּסָלֹון	OT	person	Chesalon	基撒崙	hope; confidence	盼望	uncertain
-E73643	בֵּית שֶׁמֶשׁ	OT	person	Beytsemes	伯‧示麥	house of the sun	太陽之殿	semantic
+E73643	בֵּית שֶׁמֶשׁ	OT	person	Beth-shemesh	伯‧示麥	house of the sun	太陽之殿	semantic
 E73644	שִׁכְּרֹון	OT	person	Sikerona	施基崙	drunkenness	醉酒之地	uncertain
 E73645	יַבְנְאֵל	OT	person	Jabneel	雅比聶	God builds	神所建造的	semantic
 E73646	קִרְיַת סֵפֶר	OT	person	Qiryatseper	基列‧西弗	city of the book; city of scribes	書卷之城	semantic
@@ -880,7 +880,7 @@ E73752;E78760	נַעֲרָה	OT	person	Naarah	拿拉	girl; maiden	少女	semanti
 E73753	קָנָה	OT	person	Kanah	加拿	reed; possession	蘆葦；所得	semantic
 E73755	אֲבִיעֶזֶר	OT	person	Abiezer	亞比以謝	my father is help	我父是幫助	semantic
 E73756	עֵין תַּפּוּחַ	OT	person	Eyntappuah	他普亞	spring of the apple (fruit)	蘋果之泉	semantic
-E73757	בֵּית שְׁאָן	OT	person	Beytsean	伯‧珊	house of rest; quiet	安靜之家	semantic
+E73757	בֵּית שְׁאָן	OT	person	Beth-shean	伯‧珊	house of rest; quiet	安靜之家	semantic
 E73758	יִבְלְעָם	OT	person	Ibleam	以伯蓮	he swallows up the people	消滅民眾	uncertain
 E73759	דֹּאר	OT	person	Dor	多珥	dwelling; habitation	住處	semantic
 E73760	עֵין דֹּור	OT	person	Eyndor	隱‧多珥	spring of the dwelling; spring of Dor	居所之泉	semantic
@@ -1035,7 +1035,7 @@ E74006	זֶבַח	OT	person	Zebah	西巴	sacrifice; slaughter	祭牲	semantic
 E74007	צַלְמֻנָּע	OT	person	Zalmunna	撒慕拿	shade; protection	庇蔭	traditional
 E74009	קַרְקֹר	OT	person	Karkor	加各	foundation; resting place	安歇處	uncertain
 E74010	מַעֲלֵה הֶחָרֶס	OT	person	Maalehehares	希列斯斜坡	ascent of the sun	日之斜坡	uncertain
-E74016	בַּעַל בְּרִית	OT	person	Baalberit	巴力‧比利土	lord of the covenant	約的主	semantic
+E74016	בַּעַל בְּרִית	OT	person	Baal-berith	巴力‧比利土	lord of the covenant	約的主	semantic
 E74018	יֹותָם	OT	person	Jotham	約坦	YHWH is perfect	耶和華是完全的	semantic
 E74023	גַּעַל	OT	person	Gaal	迦勒	loathing; abhorrence	憎恨嫌惡	semantic
 E74024	עֶבֶד	OT	person	Ebed	以別	servant	僕人	semantic
@@ -1096,8 +1096,8 @@ E74128	חַנָּה	OT	person	Hannah	哈拿	grace; favor	蒙恩的	semantic
 E74129	פְּנִנָּה	OT	person	Peninnah	毗尼拿	pearl; coral	珍珠	semantic
 E74130	עֵלִי	OT	person	Eli	以利	elevation; my God	高升,我的神	uncertain
 E74131	חָפְנִי	OT	person	Hophni	何弗尼	my fist	拳頭	traditional
-E74164	אֶבֶן הָעֵזֶר	OT	person	Haebenhaezer	以便以謝	stone of help	幫助的石頭	semantic
-E74169	אִיכָבֹוד	OT	person	Ikabod	以迦博	inglorious; where is the glory	榮耀何在	semantic
+E74164	אֶבֶן הָעֵזֶר	OT	person	Ebenezer	以便以謝	stone of help	幫助的石頭	semantic
+E74169	אִיכָבֹוד	OT	person	Ichabod	以迦博	inglorious; where is the glory	榮耀何在	semantic
 E74178	אֲבִינָדָב	OT	person	Abinadab	亞比拿達	my father is noble	我父是尊貴的	semantic
 E74181	בֵּית כָּר	OT	person	Beytkar	伯‧甲	house of the male lamb; house of pasture	羊羔之家	semantic
 E74182	שֵׁן	OT	person	Shen	善	tooth	牙齒	semantic
@@ -1116,14 +1116,14 @@ E74211	בְּדָן	OT	person	Bedan	比但	uncertain in lexicography; possibly r
 E74213	מִכְמָשׂ	OT	person	Michmash	密抹	hiding place	隱藏之地	uncertain
 E74214	יֹונָתָן	OT	person	Jonathan	約拿單	YHWH has given	耶和華所賜	semantic
 E74216;E78926	שׁוּעָל	OT	person	Shual	書亞	fox; jackal	狐狸地	semantic
-E74217	צְבֹעִים	OT	person	Tseboim	洗編	gazelles	羚羊	semantic
+E74217	צְבֹעִים	OT	person	Zeboim	洗編	gazelles	羚羊	semantic
 E74226	מִגְרֹון	OT	person	Migron	米磯崙	cliff; precipice	懸崖	uncertain
 E74227	אֲחִיָּה	OT	person	Ahijah	亞希雅	my brother is YHWH	耶和華是我的兄弟	semantic
 E74228	אֲחִיטוּב	OT	person	Ahitub	亞希突	brother of goodness	良善之弟兄	semantic
 E74229	בֹּוצֵץ	OT	person	Bozez	播薛	shining; gleaming	光耀	uncertain
 E74230	סֶנֶּה	OT	person	Seneh	西尼	thorn; bramble	荊棘	semantic
 E74240	צֹובָא	OT	person	Zobah	瑣巴			unknown
-E74241	מַלְכִּי שׁוּעַ	OT	person	Malkisua	麥基舒亞	my king is wealth; king of deliverance	我的王是豐富	traditional
+E74241	מַלְכִּי שׁוּעַ	OT	person	Malchishua	麥基舒亞	my king is wealth; king of deliverance	我的王是豐富	traditional
 E74242	מֵרַב	OT	person	Merab	米拉	increase; abundance	增加的	semantic
 E74243	מִיכַל	OT	person	Michal	米甲	brook	小溪	traditional
 E74244	אֲחִינֹעַם	OT	person	Ahinoam	亞希暖	my brother is pleasantness	我兄是可喜的	semantic
@@ -1158,7 +1158,7 @@ E74364	שִׂפְמֹות	OT	person	Siphmoth	息末	perhaps bare heights	或為�
 E74365	רָכָל	OT	person	Racal	拉哈勒			unknown
 E74366	בֹּור עָשָׁן	OT	person	Borasan	坡拉珊	well of smoke	煙霧之井	semantic
 E74367	עֲתָךְ	OT	person	Athach	亞撻			unknown
-E74376	אִישׁ בֹּשֶׁת	OT	person	Isboset	伊施波設	man of shame	羞恥之人	semantic
+E74376	אִישׁ בֹּשֶׁת	OT	person	Ish-bosheth	伊施波設	man of shame	羞恥之人	semantic
 E74379	חֶלְקַת הַצּוּרִים	OT	person	Helqathatsurim	希利甲‧哈素林	field of the rocks; portion of the swordsmen	劍石之野	uncertain
 E74380	עֲשָׂהאֵל	OT	person	Asahel	亞撒黑	God has made	神所造的	semantic
 E74383	אַמָּה	OT	person	Ama	亞瑪	cubit; forearm	肘	semantic
@@ -1177,7 +1177,7 @@ E74397	בַּחֻרִים	OT	person	Bahurim	巴戶琳	young men	少壯者	semant
 E74399	סִרָה	OT	person	Sira	西拉井			unknown
 E74404	בַּעֲנָה	OT	person	Baanah	巴拿	in affliction; son of affliction	在苦難中	traditional
 E74405	רֵכָב	OT	person	Rechab	利甲	rider; chariot	騎馬者	semantic
-E74408	גִּתַּיִם	OT	person	Gitayema	基他音	winepresses	雙醡	semantic
+E74408	גִּתַּיִם	OT	person	Gittaim	基他音	winepresses	雙醡	semantic
 E74410	מְפִיבֹשֶׁת	OT	person	Mephibosheth	米非波設	one who scatters shame	散布羞恥者	traditional
 E74412	צִיֹּון	OT	person	Zion	錫安	fortress; parched place	堡壘	traditional
 E74414	חִירָם	OT	person	Hiram	希蘭	brother of the exalted one	尊貴者的兄弟	uncertain
@@ -1214,7 +1214,7 @@ E74464	חָנוּן	OT	person	Hanun	哈嫩	gracious; favored	蒙恩的	semantic
 E74468	אַבְשַׁי	OT	person	Abishai	亞比篩	my father is a gift	我的父是恩賜	uncertain
 E74469	חֵילָם	OT	person	Helam	希蘭	stronghold; strength	堡壘	uncertain
 E74470	שֹׁובַךְ	OT	person	Shobach	朔法	returning	歸回者	semantic
-E74471	בַּת שֶׁבַע	OT	person	Batseba	拔示巴	daughter of the oath	誓約之女	semantic
+E74471	בַּת שֶׁבַע	OT	person	Bathsheba	拔示巴	daughter of the oath	誓約之女	semantic
 E74472	אֱלִיעָם	OT	person	Eliam	以連	God of the people	子民之神	semantic
 E74473	אוּרִיָּה	OT	person	Uriah	烏利亞	YHWH is my light (flame)	耶和華是我的光	semantic
 E74474	יְרֻבֶּשֶׁת	OT	person	Jerubbesheth	耶路比設	contender with Baal (shame)	與羞恥爭競者	semantic
@@ -1243,7 +1243,7 @@ E74549	שְׁוָא	OT	person	Sheva	書記	a cry; vanity	呼喊;虛空	tradition
 E74550	עִירָא	OT	person	Ira	以拉	watchful; wakeful	警醒	semantic
 E74554	אַרְמֹנִי	OT	person	Armoni	亞摩尼	of the palace	屬宮殿的	semantic
 E74555	יִשְׁבִּי	OT	person	Ishbi-benob	以實‧比諾			unknown
-E74556;E78989	רָפָה	OT	person	Rapa	拉法	terrifying; weakness	使人畏懼的	uncertain
+E74556;E78989	רָפָה	OT	person	Raphah	拉法	terrifying; weakness	使人畏懼的	uncertain
 E74558	גֹּוב	OT	person	Gob	歌伯			unknown
 E74559	סִבְּכַי	OT	person	Sibbecai	西比該	entwining; weaver	編織的	traditional
 E74561	סַף	OT	person	Saph	撒弗	threshold; bowl	門檻	uncertain
@@ -1349,7 +1349,7 @@ E74826	חִיאֵל	OT	person	Hiel	希伊勒	God lives; life of God	神是我的
 E74828	שְׂגוּב	OT	person	Segub	西割	exalted; protected	居高; 蒙護	semantic
 E74829	אֵלִיָּהוּ	OT	person	Elijah	以利亞	YHWH is my God	耶和華是我的神	semantic
 E74831	כְּרִית	OT	person	Cherith	基立	cutting; ravine	峽谷	semantic
-E74832	צָרְפַת	OT	person	Tsarepata	撒勒法	smelting; refining furnace	熔爐	semantic
+E74832	צָרְפַת	OT	person	Zarephath	撒勒法	smelting; refining furnace	熔爐	semantic
 E74834	עֹבַדְיָהוּ	OT	person	Obadiah	俄巴底	servant of YHWH	耶和華的僕人	semantic
 E74849	חֲזָאֵל	OT	person	Hazael	哈薛	God has seen; God sees	神看見	semantic
 E74850	נִמְשִׁי	OT	person	Nimshi	寧示			unknown
@@ -1372,7 +1372,7 @@ E74892	גֵּיחֲזִי	OT	person	Gehazi	基哈西	valley of vision	異象之�
 E74899	בַּעַל שָׁלִשָׁה	OT	person	Baalsalisa	巴力‧沙利沙	Baal of three; lord of three	三之主	uncertain
 E74902	אֲמָנָה	OT	person	Abana	亞瑪拿	stony; rocky	多石之河	semantic
 E74903	פַּרְפַּר	OT	person	Pharpar	法珥法			unknown
-E74906	עֹפֶל	OT	person	Opel	俄斐勒	mound; fortified hill	土丘	semantic
+E74906	עֹפֶל	OT	person	Ophel	俄斐勒	mound; fortified hill	土丘	semantic
 E74921	צָעִיר	OT	person	Tsaira	撒益	small; little	微小的	semantic
 E74922	עֲתַלְיָהוּ	OT	person	Athaliah	亞她利雅	YHWH is exalted	耶和華被高舉	semantic
 E74926	בִּדְקַר	OT	person	Bidkar	畢甲			unknown
@@ -1413,13 +1413,13 @@ E74979	פְּקַחְיָה	OT	person	Pekahiah	比加轄	Yah has opened the eyes
 E74980	פֶּקַח	OT	person	Pekah	比加	watchful; open-eyed	儆醒; 睜眼	semantic
 E74981	רְמַלְיָהוּ	OT	person	Remaliah	利瑪利	adorned by YHWH?	耶和華所裝飾的	uncertain
 E74982	אַרְיֵה	OT	person	Arieh	亞利耶	lion	獅子	semantic
-E74983	תִּגְלַת פִּלְאֶסֶר	OT	person	Tiglatpileser	提革拉‧毗列色	my trust is in the son of Eshara (Assyrian)	我信靠以沙拉之子	traditional
+E74983	תִּגְלַת פִּלְאֶסֶר	OT	person	Tiglath-pileser	提革拉‧毗列色	my trust is in the son of Eshara (Assyrian)	我信靠以沙拉之子	traditional
 E74984	יָנֹוחַ	OT	person	Janoah	亞挪	rest	安息	semantic
 E74985	עֻזִּיָּהוּ	OT	person	Uzziah	烏西雅	my strength is YHWH	耶和華是力量	semantic
 E74986	יְרוּשָׁא	OT	person	Jerusha	耶路沙	possession	擁有	uncertain
 E74987	רְצִין	OT	person	Rezin	利汛	firm; ardent	堅定	uncertain
 E74988	אָחָז	OT	person	Ahaz	亞哈斯	he has grasped; possessor	把握者; 擁有者	semantic
-E74990	קִיר	OT	person	Qira	吉珥	wall	城牆	semantic
+E74990	קִיר	OT	person	Kir	吉珥	wall	城牆	semantic
 E74991	דּוּמֶּשֶׂק	OT	person	Damascus	大馬士革			unknown
 E74994	חִזְקִיָּהוּ	OT	person	Hezekiah	希西家	YHWH strengthens	耶和華加力	semantic
 E74995	שַׁלְמַנְאֶסֶר	OT	person	Shalmaneser	撒縵以色	Shulman (a god) is chief	沙勒曼神為首	semantic
@@ -1460,7 +1460,7 @@ E75044	תְּלַאשָּׂר	OT	person	Telassar	提‧拉撒	hill of Asshur	亞
 E75050	מָצֹור	OT	person	Egypt	埃及	the two lands; narrow lands	兩地之國	traditional
 E75057	נִסְרֹךְ	OT	person	Nisroch	尼斯洛			unknown
 E75059	שַׂרְאֶצֶר	OT	person	Sharezer	沙利色	protect the king!	願王平安	traditional
-E75060	אֵסַר חַדֹּן	OT	person	Esarhadon	以撒哈頓	Ashur has given a brother	亞述賜兄弟	traditional
+E75060	אֵסַר חַדֹּן	OT	person	Esarhaddon	以撒哈頓	Ashur has given a brother	亞述賜兄弟	traditional
 E75063	יְחִזְקִיָּהוּ	OT	person	Hezekiah	希西家	YHWH strengthens	耶和華加力	semantic
 E75064	בְּרֹאדַךְ בַּלְאֲדָן	OT	person	Baladan	巴拉但	(Bel) has given a son	神賜下一子	uncertain
 E75065	בַּלְאֲדָן	OT	person	Baladan	巴拉但			unknown
@@ -1625,7 +1625,7 @@ E78770	כְּלוּב	OT	person	Chelub	基綠	cage	籠子	traditional
 E78771	שׁוּחָה	OT	person	Shuhah	書哈	a pit; depression	坑穴	semantic
 E78772	מְחִיר	OT	person	Mehir	米黑	price; hire	身價	semantic
 E78773	אֶשְׁתֹּון	OT	person	Eshton	伊施屯			unknown
-E78774	רָפָא	OT	person	Rapa	伯拉巴	healed; healed by	醫治	semantic
+E78774	רָפָא	OT	person	Rapha	伯拉巴	healed; healed by	醫治	semantic
 E78254	פָּסֵחַ	OT	person	Paseah	巴西亞	limper; halting one	瘸腿者	semantic
 E78775	תְּחִנָּה	OT	person	Tehinnah	提欣拿	supplication; entreaty	恳求	semantic
 E78776	עִיר נָחָשׁ	OT	person	Tehinnah	提欣拿	city of the serpent	蛇之城	semantic
@@ -1853,7 +1853,7 @@ E78979	זֵכֶר	OT	person	Zecher	撒迦	remembrance; memorial	紀念	semantic
 E78980	מִקְלֹות	OT	person	Mikloth	米基羅	staves; rods	杖	semantic
 E78981	שִׁמְאָה	OT	person	Shimeah	示米暗	hearing; he hears	聽聞	semantic
 E78982	אֶשְׁבַּעַל	OT	person	Esbaal	伊施巴力	man of Baal	巴力的人	semantic
-E78983	מְרִיב בַּעַל	OT	person	Meribbaal	米非波設	contender with Baal; Baal is advocate	與巴力相爭	semantic
+E78983	מְרִיב בַּעַל	OT	person	Merib-baal	米非波設	contender with Baal; Baal is advocate	與巴力相爭	semantic
 E78984	פִּיתֹון	OT	person	Pithon	毗敦	an opening	開口	uncertain
 E78985	מֶלֶךְ	OT	person	Melech	米勒	king	王	semantic
 E78986	תַּאְרֵעַ	OT	person	Tarea	他利亞			unknown
@@ -2161,7 +2161,7 @@ E78315	אָסְנַפַּר	OT	person	Ashurbanipal	亞斯那巴	Ashur is creator
 E78318	שָׁמְרָיִן	OT	person	Samaria	撒瑪利亞	watch tower; garrison	瞭望之山	semantic
 E76674;E78351	חַגַּי	OT	person	Haggai	哈該	festal; my feast	節日的	semantic
 E78361	תַּתְּנַי	OT	person	Tattenai	達乃			unknown
-E78362	שְׁתַר בֹּוזְנַי	OT	person	Setarbozenay	示他‧波斯乃			unknown
+E78362	שְׁתַר בֹּוזְנַי	OT	person	Shethar-bozenai	示他‧波斯乃			unknown
 E77752	נְבוּכַדְנֶצַּר	OT	person	Nebuchadnezzar	尼布甲尼撒	Nabu protects the heir	拿波神守護繼承人	traditional
 E78378	אַחְמְתָא	OT	person	Ecbatana	亞馬他	place of assembly (Persian)	聚集之城	traditional
 E77585;E78402	אֲדָר	OT	person	Adar	亞達月			unknown
@@ -2208,7 +2208,7 @@ E78510	שָׁרַי	OT	person	Sharai	沙賴	my prince	我的首領	semantic
 E78513	זְבִינָא	OT	person	Zebina	西比拿	bought; purchased	被買贖的	semantic
 E78514	יַדַּי	OT	person	Yaday	雅玳	beloved	所親愛的	uncertain
 E78515	חֲכַלְיָה	OT	person	Hacaliah	哈迦利亞	waiting for YHWH	等候耶和華	uncertain
-E76697	כִּסְלֵו	OT	person	Kisleyw	基斯流			unknown
+E76697	כִּסְלֵו	OT	person	Kislev	基斯流			unknown
 E77540	שׁוּשַׁן	OT	person	Susa	書珊	lily (Persian)	百合花	traditional
 E77583	נִיסָן	OT	person	Nisan	尼散月	opening of the year	年首; 開端	traditional
 E78517	סַנְבַלַּט	OT	person	Sanballat	參巴拉	Sin (moon-god) has given life	月神賜生命	traditional
@@ -2353,8 +2353,8 @@ E77368	לְמוּאֵל	OT	person	Lemuel	利慕伊勒	devoted to God; belonging 
 E77455	קֹהֶלֶת	OT	person	Qohelet	傳道者	assembler; preacher	聚集者,傳道者	semantic
 E77448	בַּת רַבִּים	OT	person	Batrabim	巴特‧拉併	daughter of many	眾多的女兒	semantic
 E77454	בַּעַל הָמֹון	OT	person	Baalhamon	巴力‧哈們	lord of the multitude; abundance	富饒之主	semantic
-E75227	שְׁאָר יָשׁוּב	OT	person	Searyasub	施亞雅述	a remnant shall return	餘民必歸回	semantic
-E75233	עִמָּנוּ אֵל	OT	person	Imanuel	以馬內利	God with us	神與我們同在	semantic
+E75227	שְׁאָר יָשׁוּב	OT	person	Shear-jashub	施亞雅述	a remnant shall return	餘民必歸回	semantic
+E75233	עִמָּנוּ אֵל	OT	person	Immanuel	以馬內利	God with us	神與我們同在	semantic
 E75239	מַהֵר שָׁלָל חָשׁ בַּז	OT	person	Mahersalalhasbaz	瑪黑珥‧沙拉勒‧哈施‧罷斯	hasten to the spoil; speed the plunder	速速擄掠	semantic
 E75240	יְבֶרֶכְיָהוּ	OT	person	Jeberekiah	耶比利家	YHWH blesses	耶和華賜福	semantic
 E75241	שִׁלֹחַ	OT	person	Shiloah	西羅亞	sent; sent water	所差遣的	semantic
@@ -2391,7 +2391,7 @@ E75932	אוּפָז	OT	person	Uphaz	烏法			unknown
 E76001	נְבוּכַדְרֶאצַּר	OT	person	Nebuchadnezzar	尼布甲尼撒	O Nabu, protect my offspring	願拿波護佑後裔	traditional
 E76006	כָּנְיָהוּ	OT	person	Coniah	哥尼雅	YHWH establishes; appoints	耶和華所建立的	semantic
 E76017	יְכָנְיָהוּ	OT	person	Jeconiah	耶哥尼雅	YHWH establishes	耶和華所建立	semantic
-E76022	שֵׁשַׁךְ	OT	person	Sesak	巴比伦	Babel (cryptogram)	巴別	traditional
+E76022	שֵׁשַׁךְ	OT	person	Sheshach	示沙克	Babel (cryptogram)	巴別	traditional
 E76027	אוּרִיָּהוּ	OT	person	Uriah	烏利亞	YHWH is my light (flame)	耶和華是我的光	semantic
 E76031	יְכֹונְיָה	OT	person	Jeconiah	耶哥尼雅	Yah establishes	耶和華堅立	semantic
 E76036	גְּמַרְיָה	OT	person	Gemariah	基瑪利	YHWH has accomplished	耶和華所成全的	semantic

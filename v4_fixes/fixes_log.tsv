@@ -1,0 +1,433 @@
+file	lexeme	column	before	after	reason
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	ABT_EN	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	ABT_TC	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	kind	person	place	BL663 is a place, not a person
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	צְדָד	ABT_EN	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	חֲצַר עֵינָן	ABT_EN	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	עָכֹור	ABT_EN	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	קִרְיַת יְעָרִים	ABT_EN	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בַּעַל גָּד	ABT_EN	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בֶּן הִנֹּם	ABT_EN	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בֵּית שֶׁמֶשׁ	ABT_EN	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בַּעַל בְּרִית	ABT_EN	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	אֶבֶן הָעֵזֶר	ABT_EN	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	אִיכָבֹוד	ABT_EN	Ikabod	Ichabod	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	צְבֹעִים	ABT_EN	Tseboim	Zeboim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	מַלְכִּי שׁוּעַ	ABT_EN	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	אִישׁ בֹּשֶׁת	ABT_EN	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	גִּתַּיִם	ABT_EN	Gitayema	Gittaim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	בַּת שֶׁבַע	ABT_EN	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	רָפָה	ABT_EN	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	צָרְפַת	ABT_EN	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	עֹפֶל	ABT_EN	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	תִּגְלַת פִּלְאֶסֶר	ABT_EN	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	קִיר	ABT_EN	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	אֵסַר חַדֹּן	ABT_EN	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	רָפָא	ABT_EN	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	מְרִיב בַּעַל	ABT_EN	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	שְׁתַר בֹּוזְנַי	ABT_EN	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	כִּסְלֵו	ABT_EN	Kisleyw	Kislev	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	שְׁאָר יָשׁוּב	ABT_EN	Searyasub	Shear-jashub	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	עִמָּנוּ אֵל	ABT_EN	Imanuel	Immanuel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	שֵׁשַׁךְ	ABT_EN	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	שֵׁשַׁךְ	ABT_TC	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	צְדָד	EnglishName	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּעַל בְּרִית	EnglishName	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּעַל בְּרִית	EnglishName	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִיכָבֹוד	EnglishName	Ikabod	Ichabod	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	צְבֹעִים	EnglishName	Tseboim	Zeboim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	גִּתַּיִם	EnglishName	Gitayema	Gittaim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	צָרְפַת	EnglishName	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	צָרְפַת	EnglishName	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִיר	EnglishName	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Beth-rapha	Rapha	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	כִּסְלֵו	EnglishName	Kisleyw	Kislev	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שְׁאָר יָשׁוּב	EnglishName	Searyasub	Shear-jashub	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עִמָּנוּ אֵל	EnglishName	Imanuel	Immanuel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	EnglishName	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	ChineseName	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	EnglishName	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	ChineseName	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	צְדָד	EnglishName	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	קִיר	EnglishName	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	כִּסְלֵו	EnglishName	Chislev	Kislev	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	רָפָא	ABT_EN	Beth-rapha	Rapha	ETCBC fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	כִּסְלֵו	ABT_EN	Chislev	Kislev	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	ABT_EN	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	ABT_TC	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	קָדֵשׁ בַּרְנֵעַ	kind	person	place	BL663 is a place, not a person
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	צְדָד	ABT_EN	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	חֲצַר עֵינָן	ABT_EN	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	עָכֹור	ABT_EN	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	קִרְיַת יְעָרִים	ABT_EN	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בַּעַל גָּד	ABT_EN	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בֶּן הִנֹּם	ABT_EN	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בֵּית שֶׁמֶשׁ	ABT_EN	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בַּעַל בְּרִית	ABT_EN	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	אֶבֶן הָעֵזֶר	ABT_EN	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	אִיכָבֹוד	ABT_EN	Ikabod	Ichabod	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	צְבֹעִים	ABT_EN	Tseboim	Zeboim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	מַלְכִּי שׁוּעַ	ABT_EN	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	אִישׁ בֹּשֶׁת	ABT_EN	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	גִּתַּיִם	ABT_EN	Gitayema	Gittaim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	בַּת שֶׁבַע	ABT_EN	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	רָפָה	ABT_EN	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	צָרְפַת	ABT_EN	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	עֹפֶל	ABT_EN	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	תִּגְלַת פִּלְאֶסֶר	ABT_EN	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	קִיר	ABT_EN	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	אֵסַר חַדֹּן	ABT_EN	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	רָפָא	ABT_EN	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	מְרִיב בַּעַל	ABT_EN	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	שְׁתַר בֹּוזְנַי	ABT_EN	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	כִּסְלֵו	ABT_EN	Kisleyw	Kislev	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	שְׁאָר יָשׁוּב	ABT_EN	Searyasub	Shear-jashub	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	עִמָּנוּ אֵל	ABT_EN	Imanuel	Immanuel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	שֵׁשַׁךְ	ABT_EN	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	שֵׁשַׁךְ	ABT_TC	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	צְדָד	EnglishName	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּעַל גָּד	EnglishName	Baalgod	Baal-gad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	EnglishName	Qadesbarnea	Kadesh-barnea	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קָדֵשׁ בַּרְנֵעַ	ChineseName	加低斯	加低斯‧巴尼亞	TC missing suffix + U+2027
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּעַל בְּרִית	EnglishName	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּעַל בְּרִית	EnglishName	Baalberit	Baal-berith	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִיכָבֹוד	EnglishName	Ikabod	Ichabod	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֶבֶן הָעֵזֶר	EnglishName	Haebenhaezer	Ebenezer	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	צְבֹעִים	EnglishName	Tseboim	Zeboim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	גִּתַּיִם	EnglishName	Gitayema	Gittaim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אִישׁ בֹּשֶׁת	EnglishName	Isboset	Ish-bosheth	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָה	EnglishName	Rapa	Raphah	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	צָרְפַת	EnglishName	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	צָרְפַת	EnglishName	Tsarepata	Zarephath	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִיר	EnglishName	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	תִּגְלַת פִּלְאֶסֶר	EnglishName	Tiglatpileser	Tiglath-pileser	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Beth-rapha	Rapha	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שְׁאָן	EnglishName	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מְרִיב בַּעַל	EnglishName	Meribbaal	Merib-baal	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	מַלְכִּי שׁוּעַ	EnglishName	Malkisua	Malchishua	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	רָפָא	EnglishName	Rapa	Rapha	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֵּית שֶׁמֶשׁ	EnglishName	Beytsemes	Beth-shemesh	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שְׁתַר בֹּוזְנַי	EnglishName	Setarbozenay	Shethar-bozenai	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	כִּסְלֵו	EnglishName	Kisleyw	Kislev	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בַּת שֶׁבַע	EnglishName	Batseba	Bathsheba	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שְׁאָר יָשׁוּב	EnglishName	Searyasub	Shear-jashub	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עִמָּנוּ אֵל	EnglishName	Imanuel	Immanuel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	אֵסַר חַדֹּן	EnglishName	Esarhadon	Esarhaddon	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	EnglishName	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	ChineseName	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִרְיַת יְעָרִים	EnglishName	Qiryatyearim	Kiriath-jearim	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	EnglishName	Benhinom	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	בֶּן הִנֹּם	ChineseName	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	EnglishName	Sesak	Sheshach	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	שֵׁשַׁךְ	ChineseName	巴比伦	示沙克	SC/wrong TC -> Traditional Chinese 示沙克
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	צְדָד	EnglishName	Tsedada	Zedad	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	חֲצַר עֵינָן	EnglishName	Hatsareynan	Hazar-enan	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עָכֹור	EnglishName	Akor	Achor	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	קִיר	EnglishName	Qira	Kir	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	עֹפֶל	EnglishName	Opel	Ophel	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	כִּסְלֵו	EnglishName	Chislev	Kislev	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_EN	Valley	Ben-hinnom	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֶּן הִנֹּם	ABT_TC	亞割	欣嫩子	TC mistranslation (Achor->Ben-hinnom)
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	בֵּית שְׁאָן	ABT_EN	Beytsean	Beth-shean	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	רָפָא	ABT_EN	Beth-rapha	Rapha	ETCBC fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	כִּסְלֵו	ABT_EN	Chislev	Kislev	ETCBC fallback -> standard English
