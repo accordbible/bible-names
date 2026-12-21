@@ -349,9 +349,9 @@ E71519	תִּמְנָה	OT	person	Timnah	亭拿	toponym
 E71523	עֵינַיִם	OT	person	Enaim	伊拿印	toponym
 E71535	פֶּרֶץ	OT	person	Perez	法勒斯	person
 E71560;E71924	יְאֹר	OT	person	Nile	尼羅河	toponym
-E71595	צָפְנַת פַּעְנֵחַ	OT	person	Tsapenat-paneah	撒發那特‧巴內亞	person
+E71595	צָפְנַת פַּעְנֵחַ	OT	person	Zaphenath-paneah	撒發那特‧巴內亞	person
 E71596	אָסְנַת	OT	person	Asenath	亞西納	person
-E71597	פֹּוטִי פֶרַע	OT	person	Potipera	波提‧非拉	person
+E71597	פֹּוטִי פֶרַע	OT	person	Potiphera	波提‧非拉	person
 E71598	אֹן	OT	person	On	安城	toponym
 E71600	מְנַשֶּׁה	OT	person	Manasseh	瑪拿西	person
 E71603	אֶפְרַיִם	OT	person	Ephraim	以法蓮	person
@@ -499,7 +499,7 @@ E72807	חֹבָב	OT	person	Hobab	何巴	person
 E72811	תַּבְעֵרָה	OT	person	Taberah	他備拉	toponym
 E72827	אֶלְדָּד	OT	person	Eldad	伊利達	theophoric
 E72828	מֵידָד	OT	person	Medad	米達	person
-E72832	קִבְרֹות הַתַּאֲוָה	OT	person	Qibrothataawa	基博羅‧哈他瓦	toponym
+E72832	קִבְרֹות הַתַּאֲוָה	OT	person	Kibroth-hattaavah	基博羅‧哈他瓦	toponym
 E72833	חֲצֵרֹות	OT	person	Hazeroth	哈洗錄	toponym
 E72840	שַׁמּוּעַ	OT	person	Shammua	沙母亞	person
 E72841	זַכּוּר	OT	person	Zaccur	撒刻	person
@@ -538,7 +538,7 @@ E72910	הֹר	OT	person	Hor	何珥	toponym
 E72911;E78961	עֲרָד	OT	person	Arad	亞拉得	toponym
 E72912	אֲתָרִים	OT	person	Atharim	亞他林	toponym
 E72915	אֹבֹת	OT	person	Oboth	阿伯	toponym
-E72916	עִיֵּי הָעֲבָרִים	OT	person	Iyeyhaabarim	以耶‧亞巴琳	toponym
+E72916	עִיֵּי הָעֲבָרִים	OT	person	Iye-abarim	以耶‧亞巴琳	toponym
 E72917	זֶרֶד	OT	person	Zered	撒烈	toponym
 E72918	אַרְנֹון	OT	person	Arnon	亞嫩	toponym
 E72919	וָהֵב	OT	person	Waheb	哇哈伯	toponym
@@ -567,12 +567,12 @@ E72951	בָּלָק	OT	person	Balak	巴勒	person
 E72952	צִפֹּור	OT	person	Zippor	西撥	person
 E72955;E78870	בִּלְעָם	OT	person	Balaam	巴蘭	person
 E72956	פְּתֹור	OT	person	Petora	毗奪	toponym
-E72966	קִרְיַת חֻצֹות	OT	person	Qiryathutsot	基列‧胡瑣	toponym
+E72966	קִרְיַת חֻצֹות	OT	person	Kiriath-huzoth	基列‧胡瑣	toponym
 E72967	בָּמֹות בַּעַל	OT	person	Bamotbaal	巴末‧巴力	toponym
 E72980	פְּעֹור	OT	person	Peor	毗珥	toponym
 E72986	אֲגַג	OT	person	Agag	亞甲	person
 E72997	שִׁטִּים	OT	person	Shittim	什亭	toponym
-E72999	בַּעַל פְּעֹור	OT	person	Baalpeor	巴力	other
+E72999	בַּעַל פְּעֹור	OT	person	Baal-peor	巴力‧毗珥	other
 E73004;E76021	זִמְרִי	OT	person	Zimri	心利	person
 E73005	סָלוּא	OT	person	Salu	撒路	person
 E73007	כָּזְבִּי	OT	person	Cozbi	哥斯比	person
@@ -614,9 +614,9 @@ E73113	קָדֵשׁ בַּרְנֵעַ	OT	place	Kadesh-barnea	加低斯‧巴尼
 E73119	עֲרֹועֵר	OT	person	Aroer	亞羅珥	toponym
 E73120	עַטְרֹות שֹׁופָן	OT	person	Atrotsopan	亞他錄‧朔反	toponym
 E73121	יָגְבֳּהָה	OT	person	Jogbehah	約比哈	toponym
-E73122	בֵּית נִמְרָה	OT	person	Beytnimra	伯‧寧拉	toponym
+E73122	בֵּית נִמְרָה	OT	person	Beth-nimrah	伯‧寧拉	toponym
 E73123	בֵּית הָרָן	OT	person	Beytharan	伯‧哈蘭	toponym
-E73124	בַּעַל מְעֹון	OT	person	Baalmeon	巴力‧免	toponym
+E73124	בַּעַל מְעֹון	OT	person	Baal-meon	巴力‧免	toponym
 E73125	שִׂבְמָה	OT	person	Sibmah	西比瑪	toponym
 E73126	יָאִיר	OT	person	Jair	睚珥	person
 E73128;E73130	נֹבַח	OT	person	Nobah	挪巴	person
@@ -637,18 +637,18 @@ E73143	תָּרַח	OT	person	Terah	他拉	person
 E73144	מִתְקָה	OT	person	Mithkah	密加	toponym
 E73145	חַשְׁמֹנָה	OT	person	Hashmonah	哈摩拿	toponym
 E73146	מֹסֵרֹות	OT	person	Moseroth	摩西錄	toponym
-E73147	בְּנֵי יַעֲקָן	OT	person	Beneyyaaqan	比尼‧亞干	toponym
+E73147	בְּנֵי יַעֲקָן	OT	person	Bene-jaakan	比尼‧亞干	toponym
 E73148	חֹר הַגִּדְגָּד	OT	person	Horhagidgad	曷‧哈及甲	toponym
 E73149	יָטְבָתָה	OT	person	Jotbathah	約巴他	toponym
 E73150	עַבְרֹנָה	OT	person	Abronah	阿博拿	toponym
-E73151	עֶצְיֹון גֶּבֶר	OT	person	Etsyongaber	以旬‧迦別	toponym
+E73151	עֶצְיֹון גֶּבֶר	OT	person	Ezion-geber	以旬‧迦別	toponym
 E73152	צַלְמֹנָה	OT	person	Zalmonah	撒摩拿	toponym
 E73153	פּוּנֹן	OT	person	Punon	普嫩	toponym
 E73154	עִיִּים	OT	person	Iyim	以耶‧亞巴琳	toponym
-E73155	עַלְמֹון דִּבְלָתָיְמָה	OT	person	Almondiblatayema	亞門‧低比拉太音	toponym
-E73156	בֵּית הַיְשִׁמֹות	OT	person	Beythaysimot	伯‧耶施末	toponym
+E73155	עַלְמֹון דִּבְלָתָיְמָה	OT	person	Almon-diblathaim	亞門‧低比拉太音	toponym
+E73156	בֵּית הַיְשִׁמֹות	OT	person	Beth-jeshimoth	伯‧耶施末	toponym
 E73157	אָבֵל הַשִּׁטִּים	OT	person	Abel-shittim	亞伯‧什亭	toponym
-E73161	מַעֲלֵה עַקְרַבִּים	OT	person	Maaleaqrabim	亞克拉濱斜坡	toponym
+E73161	מַעֲלֵה עַקְרַבִּים	OT	person	Maaleh-akrabbim	亞克拉濱斜坡	toponym
 E73163	חֲצַר אַדָּר	OT	person	Hatsaradar	哈薩‧亞達	toponym
 E73164	עַצְמֹון	OT	person	Azmon	押們	toponym
 E73166	צְדָד	OT	person	Zedad	西達達	toponym
@@ -702,7 +702,7 @@ E73519	רָחָב	OT	person	Rahab	喇合	person
 E73524	צָרְתָן	OT	person	Zarethan	撒拉但	toponym
 E73528	עָכָן	OT	person	Achan	亞干	person
 E73529	זַבְדִּי	OT	person	Zabdi	撒底	person
-E73530	בֵּית אָוֶן	OT	person	Beytawen	伯‧亞文	toponym
+E73530	בֵּית אָוֶן	OT	person	Beth-aven	伯‧亞文	toponym
 E73532	שְׁבָרִים	OT	person	Shebarim	示巴琳	toponym
 E73535	עָכֹור	OT	person	Achor	亞割	toponym
 E73539	גִּבְעֹון	OT	person	Gibeon	基遍	toponym
@@ -718,7 +718,7 @@ E73555;E73795	יָפִיעַ	OT	person	Japhia	雅非亞	person
 E73556	לָכִישׁ	OT	person	Lachish	拉吉	toponym
 E73557	דְּבִיר	OT	person	Debir	底璧	toponym
 E73558;E73908	עֶגְלֹון	OT	person	Eglon	伊磯倫	person
-E73560	בֵּית חֹורֹון	OT	person	Beythoron	伯‧和崙	toponym
+E73560	בֵּית חֹורֹון	OT	person	Beth-horon	伯‧和崙	toponym
 E73561	עֲזֵקָה	OT	person	Azekah	亞西加	toponym
 E73562	מַקֵּדָה	OT	person	Makkedah	瑪基大	toponym
 E73563	אַיָּלֹון	OT	person	Aijalon	亞雅崙	toponym
@@ -731,7 +731,7 @@ E73571	מָדֹון	OT	person	Madon	瑪頓	toponym
 E73573	אַכְשָׁף	OT	person	Achshaph	押煞	toponym
 E73575	דֹּור	OT	person	Dor	多珥	toponym
 E73576	מֵרֹום	OT	person	Merom	米倫	toponym
-E73577	מִשְׂרְפֹות מַיִם	OT	person	Misrepotmayim	米斯利弗‧瑪音	toponym
+E73577	מִשְׂרְפֹות מַיִם	OT	person	Misrephoth-maim	米斯利弗‧瑪音	toponym
 E73578;E73619	מִצְפֶּה	OT	person	Mizpeh	米斯巴	toponym
 E73579	בַּעַל גָּד	OT	person	Baal-gad	巴力‧迦得	toponym
 E73581	עֲנָב	OT	person	Anab	亞拿伯	toponym
@@ -755,7 +755,7 @@ E73611	גְּשׁוּר	OT	person	Geshur	基述	toponym
 E73612	מַעֲכָת	OT	person	Maacath	瑪迦	person
 E73613	בֵּית בַּעַל מְעֹון	OT	person	Beytbaalmeon	伯‧巴力‧勉	toponym
 E73614	מֵיפַעַת	OT	person	Mephaath	米法押	toponym
-E73615	צֶרֶת הַשַּׁחַר	OT	person	Tserethasahar	細列‧哈沙轄	toponym
+E73615	צֶרֶת הַשַּׁחַר	OT	person	Zereth-shahar	細列‧哈沙轄	toponym
 E73617	רַבָּה	OT	person	Rabbah	拉巴	toponym
 E73620	בְּטֹנִים	OT	person	Betonim	比多寧	toponym
 E73621	לִדְבִר	OT	person	Debir	底璧	toponym
@@ -763,12 +763,12 @@ E73622	בֵּית הָרָם	OT	person	Beythorom	伯‧亞蘭	toponym
 E73623	צָפֹון	OT	person	Zaphon	撒分	toponym
 E73626;E78939	אַדָּר	OT	person	Adar	亞大	person
 E73627	קַרְקַע	OT	person	Qarqaa	甲加	toponym
-E73628	בֵּית חָגְלָה	OT	person	Beythogla	伯‧曷拉	toponym
-E73629	בֵּית הָעֲרָבָה	OT	person	Beythaaraba	伯‧亞拉巴	toponym
+E73628	בֵּית חָגְלָה	OT	person	Beth-hoglah	伯‧曷拉	toponym
+E73629	בֵּית הָעֲרָבָה	OT	person	Beth-arabah	伯‧亞拉巴	toponym
 E73630	בֹּהַן	OT	person	Bohan	波罕	toponym
 E73631	מַעֲלֵה אֲדֻמִּים	OT	person	Maaleadumim	亞都冥斜坡	toponym
 E73632	עֵין שֶׁמֶשׁ	OT	person	Eynsemes	隱‧示麥	toponym
-E73633	עֵין רֹגֵל	OT	person	Eynrogel	隱‧羅結	toponym
+E73633	עֵין רֹגֵל	OT	person	En-rogel	隱‧羅結	toponym
 E73634	בֶּן הִנֹּם	OT	person	Ben-hinnom	欣嫩子	toponym
 E73635	הִנֹּם	OT	person	Hinnom	欣嫩谷	toponym
 E73638	נֶפְתֹּוחַ	OT	person	Nephtoah	尼弗多亞	toponym
@@ -778,7 +778,7 @@ E73642	כְּסָלֹון	OT	person	Chesalon	基撒崙	toponym
 E73643	בֵּית שֶׁמֶשׁ	OT	person	Beth-shemesh	伯‧示麥	toponym
 E73644	שִׁכְּרֹון	OT	person	Sikerona	施基崙	toponym
 E73645	יַבְנְאֵל	OT	person	Jabneel	雅比聶	toponym
-E73646	קִרְיַת סֵפֶר	OT	person	Qiryatseper	基列‧西弗	toponym
+E73646	קִרְיַת סֵפֶר	OT	person	Kiriath-sepher	基列‧西弗	toponym
 E73647	עַכְסָה	OT	person	Acsah	押撒	toponym
 E73648	עָתְנִיאֵל	OT	person	Othniel	俄陀聶	theophoric
 E73652	קַבְצְאֵל	OT	person	Kabzeel	甲薛	toponym
@@ -798,8 +798,8 @@ E73665	שְׁמַע	OT	person	Shema	示瑪	toponym
 E73666	מֹולָדָה	OT	person	Moladah	摩拉大	person
 E73667	חֲצַר גַּדָּה	OT	person	Hatsargada	哈薩‧迦大	toponym
 E73668	חֶשְׁמֹון	OT	person	Heshmon	黑實門	toponym
-E73669	בֵּית פֶּלֶט	OT	person	Beytpalet	伯‧帕列	toponym
-E73670	חֲצַר שׁוּעָל	OT	person	Hatsarsual	哈薩‧書亞	toponym
+E73669	בֵּית פֶּלֶט	OT	person	Beth-pelet	伯‧帕列	toponym
+E73670	חֲצַר שׁוּעָל	OT	person	Hazar-shual	哈薩‧書亞	toponym
 E73671	בִּזְיֹותְיָה	OT	person	Biziothiah	比斯約他	toponym
 E73672	עֶצֶם	OT	person	Ezem	以森	toponym
 E73673	אֶלְתֹּולַד	OT	person	Eltolad	伊勒多臘	toponym
@@ -809,12 +809,12 @@ E73676;E78714	מַדְמַנָּה	OT	person	Madmannah	麥瑪拿	toponym
 E73677	סַנְסַנָּה	OT	person	Sansannah	三撒拿	toponym
 E73678	לְבָאֹות	OT	person	Lebaoth	利巴勿	toponym
 E73679	שִׁלְחִים	OT	person	Shilhim	實忻	toponym
-E73680	עֵין רִמֹּון	OT	person	Ayinwerimon	音‧臨門	toponym
+E73680	עֵין רִמֹּון	OT	person	En-rimmon	音‧臨門	toponym
 E73681	אֶשְׁתָּאֹל	OT	person	Eshtaol	以實陶	toponym
 E73682	צָרְעָה	OT	person	Zorah	瑣拉	toponym
 E73683	אַשְׁנָה	OT	person	Ashnah	亞實拿	toponym
 E73684;E78794	זָנֹוחַ	OT	person	Zanoah	撒挪亞	toponym
-E73685	עֵין גַּנִּים	OT	person	Eynganim	隱‧干寧	toponym
+E73685	עֵין גַּנִּים	OT	person	En-gannim	隱‧干寧	toponym
 E73686	עֵינָם	OT	person	Enam	以楠	toponym
 E73687	שֹׂוכֹה	OT	person	Socoh	梭哥	toponym
 E73688	שַׁעֲרַיִם	OT	person	Shaaraim	沙拉音	toponym
@@ -831,7 +831,7 @@ E73698	כַּבֹּון	OT	person	Cabbon	迦本	toponym
 E73699	לַחְמָס	OT	person	Lahmas	拉幔	toponym
 E73700	כִּתְלִישׁ	OT	person	Chitlish	基提利	toponym
 E73701	גְּדֵרֹות	OT	person	Gederoth	基低羅	toponym
-E73702	בֵּית דָּגֹון	OT	person	Beytdagon	伯‧大袞	toponym
+E73702	בֵּית דָּגֹון	OT	person	Beth-dagon	伯‧大袞	toponym
 E73704	עֶתֶר	OT	person	Ether	以帖	toponym
 E73705	עָשָׁן	OT	person	Ashan	亞珊	toponym
 E73706;E74040	יִפְתָּח	OT	person	Jephthah	耶弗他	person
@@ -842,7 +842,7 @@ E73710;E78699	מָרֵשָׁה	OT	person	Mareshah	瑪利沙	toponym
 E73711;E79121	שָׁמִיר	OT	person	Shamir	沙密	toponym
 E73712	יַתִּר	OT	person	Jattir	雅提珥	toponym
 E73713	דַּנָּה	OT	person	Dannah	大拿	toponym
-E73714	קִרְיַת סַנָּה	OT	person	Qiryatsana	基列‧薩拿	toponym
+E73714	קִרְיַת סַנָּה	OT	person	Kiriath-sannah	基列‧薩拿	toponym
 E73715	אֶשְׁתְּמֹעַ	OT	person	Eshtemoa	以實提莫	toponym
 E73716	עָנִים	OT	person	Anim	亞念	toponym
 E73717	חֹלֹן	OT	person	Holon	何崙	toponym
@@ -861,17 +861,17 @@ E73729;E76453	יִזְרְעֶאל	OT	person	Jezreel	耶斯列	toponym
 E73730	יָקְדְעָם	OT	person	Jokdeam	約甸	toponym
 E71797;E73732	גִּבְעָה	OT	person	Gibeah	基比亞	toponym
 E73733	חַלְחוּל	OT	person	Halhul	哈忽	toponym
-E73734	בֵּית צוּר	OT	person	Beyttsur	伯‧夙	toponym
+E73734	בֵּית צוּר	OT	person	Beth-zur	伯‧夙	toponym
 E73735	גְּדֹר	OT	person	Gedor	基多	toponym
 E73736	מַעֲרָת	OT	person	Maarath	瑪臘	toponym
 E73737	בֵּית עֲנֹות	OT	person	Beytanot	伯‧亞諾	toponym
 E73738	אֶלְתְּקֹן	OT	person	Eltekon	伊勒提君	toponym
-E73739	קִרְיַת בַּעַל	OT	person	Qiryatbaal	基列‧巴力	toponym
+E73739	קִרְיַת בַּעַל	OT	person	Kiriath-baal	基列‧巴力	toponym
 E73740	מִדִּין	OT	person	Middin	密丁	toponym
 E73741	סְכָכָה	OT	person	Secacah	西迦迦	toponym
 E73742	נִבְשָׁן	OT	person	Nibshan	匿珊	toponym
 E73743	עִיר הַמֶּלַח	OT	person	Irhamelah	鹽城	toponym
-E73744	עֵין גֶּדִי	OT	person	Eyngedi	隱‧基底	toponym
+E73744	עֵין גֶּדִי	OT	person	En-gedi	隱‧基底	toponym
 E73748	עַטְרֹות אַדָּר	OT	person	Atrotadar	亞他綠‧亞達	toponym
 E73749	מִכְמְתָת	OT	person	Michmethath	密米他	toponym
 E73750	תַּאֲנַת שִׁלֹה	OT	person	Taanatsilo	他納‧示羅	toponym
@@ -962,7 +962,7 @@ E73842	עֵין חָצֹור	OT	person	Eynhatsor	隱‧夏瑣	toponym
 E73843	יִרְאֹון	OT	person	Iron	以利穩	toponym
 E73844	מִגְדַּל אֵל	OT	person	Migdalel	密大‧伊勒	toponym
 E73845	חֳרֵם	OT	person	Horem	和璉	toponym
-E73846	בֵּית עֲנָת	OT	person	Beytanat	伯‧亞納	toponym
+E73846	בֵּית עֲנָת	OT	person	Beth-anath	伯‧亞納	toponym
 E73847	עִיר שֶׁמֶשׁ	OT	person	Irsames	伊珥‧示麥	toponym
 E73848	שַׁעֲלַבִּין	OT	person	Shaalabbin	沙拉賓	toponym
 E73849	יִתְלָה	OT	person	Ithlah	伊提拉	toponym
@@ -971,7 +971,7 @@ E73852	גִּבְּתֹון	OT	person	Gibbethon	基比頓	toponym
 E73853	בַּעֲלַת	OT	person	Baalath	巴拉	toponym
 E73854;E77746	יְהוּד	OT	person	Judah	猶大	toponym
 E73855	בְּנֵי בְרַק	OT	person	Beneyberaq	比尼‧比拉	toponym
-E73856	גַּת רִמֹּון	OT	person	Gatrimon	迦特‧臨門	toponym
+E73856	גַּת רִמֹּון	OT	person	Gath-rimmon	迦特‧臨門	toponym
 E73857	יַרְקֹון	OT	person	Yarqon	美‧耶昆	toponym
 E73858	רַקֹּון	OT	person	Rakkon	拉昆	toponym
 E73859	יָפֹו	OT	person	Joppa	約帕	toponym
@@ -1006,13 +1006,13 @@ E73898	בֹּכִים	OT	person	Bochim	波金	toponym
 E73900	תִּמְנַת חֶרֶס	OT	person	Timnatheres	亭拿‧希烈	toponym
 E73901;E74772	עַשְׁתֹּרֶת	OT	person	Ashtoreths	亞斯她錄	other
 E73905	בַּעַל חֶרְמֹון	OT	person	Baalhermon	巴力‧黑們	toponym
-E73906	כּוּשַׁן רִשְׁעָתָיִם	OT	person	Kusanrisatayim	古珊‧利薩田	person
+E73906	כּוּשַׁן רִשְׁעָתָיִם	OT	person	Cushan-rishathaim	古珊‧利薩田	person
 E73909	אֵהוּד	OT	person	Ehud	以笏	person
 E73921	שְׂעִירָה	OT	person	Seirata	西伊拉	toponym
 E73922	שַׁמְגַּר	OT	person	Shamgar	珊迦	person
 E73923	עֲנָת	OT	person	Anath	亞拿	other
 E73925	סִיסְרָא	OT	person	Sisera	西西拉	toponym
-E73926	חֲרֹשֶׁת הַגֹּויִם	OT	person	Harosethagoyim	夏羅設‧哈歌印	toponym
+E73926	חֲרֹשֶׁת הַגֹּויִם	OT	person	Harosheth-hagoyim	夏羅設‧哈歌印	toponym
 E73928	לַפִּידֹות	OT	person	Lappidoth	拉比多	person
 E73930	בָּרָק	OT	person	Barak	巴拉	person
 E73931	אֲבִינֹעַם	OT	person	Abinoam	亞比挪菴	person
@@ -1028,7 +1028,7 @@ E73998	בֵּית הַשִּׁטָּה	OT	person	Beythasitta	伯‧哈示他	top
 E73999	צְרֵרָה	OT	person	Tsererata	西利拉	toponym
 E74000	אָבֵל מְחֹולָה	OT	person	Abelmehola	亞伯‧米何拉	toponym
 E74001	טַבָּת	OT	person	Tabbath	他巴	person
-E74002	בֵּית בָּרָה	OT	person	Beytbara	伯‧巴拉	toponym
+E74002	בֵּית בָּרָה	OT	person	Beth-barah	伯‧巴拉	toponym
 E74003	עֹרֵב	OT	person	Oreb	俄立	person
 E74004	זְאֵב	OT	person	Zeeb	西伊伯	person
 E74006	זֶבַח	OT	person	Zebah	西巴	person
@@ -1066,7 +1066,7 @@ E74088	דָּגֹון	OT	person	Dagon	大袞	other
 E74091	מִיכָיְהוּ	OT	person	Micaiah	米該雅	theophoric
 E74093	מִיכָה	OT	person	Micah	米迦	person
 E74096;E74339	לַיִשׁ	OT	person	Laish	拉億	toponym
-E74101	בֵּית רְחֹוב	OT	person	Beytrehob	伯‧利合	toponym
+E74101	בֵּית רְחֹוב	OT	person	Beth-rehob	伯‧利合	toponym
 E74102	יְהֹונָתָן	OT	person	Jonathan	約拿單	toponym
 E74106	יְבוּס	OT	person	Jebus	耶布斯	toponym
 E74114	בַּעַל תָּמָר	OT	person	Baaltamar	巴力‧他瑪	toponym
@@ -1188,19 +1188,19 @@ E74418	יִבְחָר	OT	person	Ibhar	益轄	person
 E74419	אֱלִישׁוּעַ	OT	person	Elishua	以利書亞	theophoric
 E74420	אֶלְיָדָע	OT	person	Eliada	以利雅大	theophoric
 E74421	אֱלִיפֶלֶט	OT	person	Eliphelet	以利法列	person
-E74422	בַּעַל פְּרָצִים	OT	person	Baalperatsim	巴力‧毗拉心	toponym
+E74422	בַּעַל פְּרָצִים	OT	person	Baal-perazim	巴力‧毗拉心	toponym
 E74426	בַּעֲלֵי יְהוּדָה	OT	person	Baaleyyehuda	巴拉‧猶大	toponym
 E74427	עֻזָּה	OT	person	Uzzah	烏撒	person
 E74428	אַחְיֹו	OT	person	Ahio	亞希約	person
 E74432	נָכֹון	OT	person	Nacon	拿艮	toponym
 E74434	פֶּרֶץ עֻזָּה	OT	person	Peretsuza	毗列斯‧烏撒	toponym
-E74435	עֹבֵד אֱדֹום	OT	person	Obededom	俄別‧以東	person
+E74435	עֹבֵד אֱדֹום	OT	person	Obed-edom	俄別‧以東	person
 E74446	הֲדַדְעֶזֶר	OT	person	Hadadezer	哈大底謝	toponym
 E74449	בֶּטַח	OT	person	Betah	比他	toponym
 E74450	בֵּרֹתַי	OT	person	Berothai	比羅他	toponym
 E74451	תֹּעוּ	OT	person	Toi	陀以	person
 E74452	יֹורָם	OT	person	Joram	約蘭	theophoric
-E74453	גֵּיא מֶלַח	OT	person	Geymelah	鹽谷	toponym
+E74453	גֵּיא מֶלַח	OT	person	Valley of Salt	鹽谷	toponym
 E74454	יְהֹושָׁפָט	OT	person	Jehoshaphat	約沙法	theophoric
 E74455	אֲחִילוּד	OT	person	Ahilud	亞希律	person
 E74456	צָדֹוק	OT	person	Zadok	撒督	theophoric
@@ -1208,7 +1208,7 @@ E74457	שְׂרָיָה	OT	person	Seraiah	西萊雅	theophoric
 E74458	בְּנָיָהוּ	OT	person	Benaiah	比拿雅	person
 E74459	יְהֹויָדָע	OT	person	Jehoiada	耶何耶大	theophoric
 E74461	צִיבָא	OT	person	Ziba	洗巴	person
-E74462	לֹא דְבָר	OT	person	Lodebar	羅‧底巴	toponym
+E74462	לֹא דְבָר	OT	person	Lo-debar	羅‧底巴	toponym
 E74463	מִיכָא	OT	person	Mica	米迦	person
 E74464	חָנוּן	OT	person	Hanun	哈嫩	person
 E74468	אַבְשַׁי	OT	person	Abishai	亞比篩	person
@@ -1330,11 +1330,11 @@ E74805	אֲבִיָּם	OT	person	Abijam	亞比央	theophoric
 E74806	אֲבִישָׁלֹום	OT	person	Abishalom	押沙龍	person
 E74807	אָסָא	OT	person	Asa	亞撒	person
 E74809	בַּעְשָׁא	OT	person	Baasha	巴沙	person
-E74810	בֶּן הֲדַד	OT	person	Benhadad	便‧哈達	theophoric
+E74810	בֶּן הֲדַד	OT	person	Ben-hadad	便‧哈達	theophoric
 E74811	טַבְרִמֹּן	OT	person	Tabrimmon	他伯利門	person
 E74812	חֶזְיֹון	OT	person	Hezion	希旬	person
 E74813	עִיֹּון	OT	person	Ijon	以雲	toponym
-E74814	אָבֵל בֵּית מַעֲכָה	OT	person	Abelbeytmaaka	亞伯‧伯‧瑪迦	toponym
+E74814	אָבֵל בֵּית מַעֲכָה	OT	person	Abel-beth-maacah	亞伯‧伯‧瑪迦	toponym
 E74815	יֵהוּא	OT	person	Jehu	耶戶	theophoric
 E74816	חֲנָנִי	OT	person	Hanani	哈拿尼	person
 E74817	אַרְצָא	OT	person	Arza	亞雜	person
@@ -1367,7 +1367,7 @@ E74875	יְהֹורָם	OT	person	Jehoram	約蘭	theophoric
 E74876	אֲחַזְיָה	OT	person	Ahaziah	亞哈謝	theophoric
 E74878	אֵלִיָּה	OT	person	Elijah	以利亞	theophoric
 E74884	מֵישַׁע	OT	person	Mesha	米沙	person
-E74888	קִיר חֲרָשֶׂת	OT	person	Qirharaset	吉珥‧哈列設	toponym
+E74888	קִיר חֲרָשֶׂת	OT	person	Kir-hareseth	吉珥‧哈列設	toponym
 E74892	גֵּיחֲזִי	OT	person	Gehazi	基哈西	person
 E74899	בַּעַל שָׁלִשָׁה	OT	person	Baalsalisa	巴力‧沙利沙	toponym
 E74902	אֲמָנָה	OT	person	Abana	亞瑪拿	toponym
@@ -1616,7 +1616,7 @@ E78759	חֶלְאָה	OT	person	Helah	希拉	person
 E78761	אֲחֻזָּם	OT	person	Ahuzzam	亞戶撒	person
 E78764	צֶרֶת	OT	person	Zereth	洗列	person
 E78765	אֶתְנָן	OT	person	Etnan	伊提南	person
-E78283	קֹוץ	OT	person	Qots	哥斯	person
+E78283	קֹוץ	OT	person	Koz	哥斯	person
 E78766	עָנוּב	OT	person	Anub	亞諾	person
 E78767	הַצֹּבֵבָה	OT	person	Hatsobeba	瑣比巴	person
 E78768	אֲחַרְחֵל	OT	person	Aharhel	亞哈黑	person
@@ -1655,7 +1655,7 @@ E78802	זֹוחֵת	OT	person	Zoheth	梭黑	person
 E78803	בֶּן זֹוחֵת	OT	person	Benzohet	便‧梭黑	person
 E78804	לֵכָה	OT	person	Lecah	利迦	person
 E78805	לַעְדָּה	OT	person	Laadah	拉大	person
-E78806	אַשְׁבֵּעַ	OT	person	Asbea	伯亚实比	toponym
+E78806	אַשְׁבֵּעַ	OT	person	Ashbea	伯亞實比	toponym
 E78807	יֹוקִים	OT	person	Jokim	約敬	person
 E78808	כֹּזֵבָא	OT	person	Cozeba	哥西巴	toponym
 E78809	שָׂרָף	OT	person	Saraph	薩拉	person
@@ -1686,7 +1686,7 @@ E78832	שִׁמְרִי	OT	person	Shimri	申利	person
 E78257	מְעוּנִים	OT	person	Meunim	米烏寧	gentilic
 E76402	גֹּוג	OT	person	Gog	歌革	person
 E78834	בְּאֵרָה	OT	person	Beerah	備拉	person
-E78835	תִּלְּגַת פִּלְנְאֶסֶר	OT	person	Tilegatpilneeser	提革拉‧毗列色	person
+E78835	תִּלְּגַת פִּלְנְאֶסֶר	OT	person	Tiglath-pileser	提革拉‧毗列色	person
 E78456	יְעִיאֵל	OT	person	Jeiel	耶利	theophoric
 E78836	עָזָז	OT	person	Azaz	亞撒	person
 E76925;E79030	הַגְרִי	OT	person	Hagri	夏甲人	gentilic
@@ -2086,7 +2086,7 @@ E78207	מִסְפָּר	OT	person	Mispar	米斯拔	person
 E78208	בִּגְוַי	OT	person	Bigvai	比革瓦伊	person
 E78209;E78298	רְחוּם	OT	person	Rehum	利宏	person
 E78210	פַּרְעֹשׁ	OT	person	Parosh	巴錄	person
-E78212	פַּחַת מֹואָב	OT	person	Pahatmoab	巴哈‧摩押	person
+E78212	פַּחַת מֹואָב	OT	person	Pahath-moab	巴哈‧摩押	person
 E78213	זַתּוּא	OT	person	Zattu	薩土	person
 E78214	זַכָּי	OT	person	Zaccai	薩改	person
 E78215	בֵּבַי	OT	person	Bebai	比拜	person
@@ -2139,7 +2139,7 @@ E78271	פְּרוּדָא	OT	person	Peruda	比路大	person
 E78272	יַעְלָה	OT	person	Jaala	雅拉	person
 E78273	דַּרְקֹון	OT	person	Darkon	達昆	person
 E78274	חַטִּיל	OT	person	Hattil	哈替	person
-E78275	פֹּכֶרֶת הַצְּבָיִים	OT	person	Pokerethatsebayim	玻黑列‧哈斯巴音	person
+E78275	פֹּכֶרֶת הַצְּבָיִים	OT	person	Pochereth-hazzebaim	玻黑列‧哈斯巴音	person
 E78276	אָמִי	OT	person	Ami	亞米	person
 E78277	תֵּל מֶלַח	OT	person	Telmelah	特‧米拉	person
 E78278	תֵּל חַרְשָׁא	OT	person	Telharsa	特‧哈薩	toponym
@@ -2225,7 +2225,7 @@ E78530	חַרְהֲיָה	OT	person	Harhaiah	哈海雅	theophoric
 E78535	חֲרוּמַף	OT	person	Harumaph	哈路抹	person
 E78536	חֲשַׁבְנְיָה	OT	person	Hashabneiah	哈沙尼	theophoric
 E78538	לֹוחֵשׁ	OT	person	Lohes	哈羅黑	person
-E75895	בֵּית הַכֶּרֶם	OT	person	Beythakarem	伯‧哈基琳	toponym
+E75895	בֵּית הַכֶּרֶם	OT	person	Beth-hakkerem	伯‧哈基琳	toponym
 E78539	שַׁלּוּן	OT	person	Salun	沙崙	person
 E78540	כָּל חֹזֶה	OT	person	Kolhozeh	各荷西	theophoric
 E78543	עַזְבּוּק	OT	person	Azbuk	押卜	person
@@ -2342,7 +2342,7 @@ E75565	רַהַב	OT	person	Rahab	拉哈伯	other
 E77181	בַּרַכְאֵל	OT	person	Barachel	巴拉迦	person
 E77255	יְמִימָה	OT	person	Jemimah	耶米瑪	person
 E77256	קְצִיעָה	OT	person	Keziah	基洗亞	person
-E77257	קֶרֶן הַפּוּךְ	OT	person	Qerenhappuk	基連‧哈樸	person
+E77257	קֶרֶן הַפּוּךְ	OT	person	Keren-happuch	基連‧哈樸	person
 E76924	יְהֹוסֵף	OT	person	Joseph	約瑟	person
 E76926	גְּבָל	OT	person	Gebal	迦巴勒	gentilic
 E76064	יִשְׂחָק	OT	person	Isaac	以撒	person
@@ -2364,16 +2364,16 @@ E75288	לַיְשָׁה	OT	person	Laishah	萊煞	toponym
 E75289	מַדְמֵנָה	OT	person	Madmenah	瑪得米那	toponym
 E75290	גֵּבִים	OT	person	Gebim	基柄	toponym
 E75305	פַּתְרֹוס	OT	person	Pathros	巴特羅	toponym
-E75351	קִיר מֹואָב	OT	person	Qirmoab	基珥	toponym
+E75351	קִיר מֹואָב	OT	person	Kir of Moab	基珥	toponym
 E75352	יַהַץ	OT	person	Jahaz	雅雜	toponym
-E75354	עֶגְלַת שְׁלִשִׁיָּה	OT	person	Eglatselisiya	伊基拉‧施利施亞	person
+E75354	עֶגְלַת שְׁלִשִׁיָּה	OT	person	Eglath-shelishiyah	伊基拉‧施利施亞	person
 E75355	לוּחִית	OT	person	Luhith	魯希	toponym
 E75356	חֹרֹונָיִם	OT	person	Horonaim	何羅念	toponym
 E75357	נִמְרִים	OT	person	Nimrim	寧林	toponym
 E75360	אֶגְלַיִם	OT	person	Eglaim	以基蓮	toponym
 E75362	בְּאֵר אֵילִים	OT	person	Beereylim	比珥‧以琳	person
 E75363	דִּימֹון	OT	person	Dimon	底本	toponym
-E75375	קִיר חֶרֶשׂ	OT	person	Qirhares	吉珥‧哈列設	toponym
+E75375	קִיר חֶרֶשׂ	OT	person	Kir-hareseth	吉珥‧哈列設	toponym
 E75421	נֹף	OT	person	Memphis	挪弗	toponym
 E75426	סַרְגֹון	OT	person	Sargon	撒珥根	person
 E75442	שֹׁועַ	OT	person	Shua	書亞	person
@@ -2412,8 +2412,8 @@ E76086	יְהוּכַל	OT	person	Jehucal	猶甲	theophoric
 E76090	יִרְאִיָּיה	OT	person	Irijah	伊利雅	theophoric
 E76092	יוּכַל	OT	person	Jucal	猶甲	person
 E76093	מַלְכִּיָּהוּ	OT	person	Malchiah	瑪基雅	person
-E76094	עֶבֶד מֶלֶךְ	OT	person	Ebedmelek	以伯‧米勒	person
-E76100	נֵרְגַל שַׂר אֶצֶר	OT	person	Neregalsaretser	尼甲‧沙利薛	person
+E76094	עֶבֶד מֶלֶךְ	OT	person	Ebed-melech	以伯‧米勒	person
+E76100	נֵרְגַל שַׂר אֶצֶר	OT	person	Nergal-sharezer	尼甲‧沙利薛	person
 E76101	סַמְגַּר נְבוּ	OT	person	Samgarnebu	三甲‧尼波	person
 E76102	שַׂר סְכִים	OT	person	Sarsekim	撒西金	person
 E76105	נְבוּשַׁזְבָּן	OT	person	Nebushazban	尼布沙斯班	theophoric
@@ -2472,7 +2472,7 @@ E78177	בֵּלְאשַׁצַּר	OT	person	Belshazzar	伯沙撒	person
 E78179	אוּלַי	OT	person	Ulai	烏萊	toponym
 E78182	גַּבְרִיאֵל	OT	person	Gabriel	加百列	person
 E76452	דִּבְלָיִם	OT	person	Diblaim	滴拉音	person
-E76454	לֹא רֻחָמָה	OT	person	Loruhama	羅‧路哈瑪	person
+E76454	לֹא רֻחָמָה	OT	person	Lo-ruhamah	羅‧路哈瑪	person
 E76455	לֹא עַמִּי	OT	person	Loami	羅‧阿米	person
 E76456	עַמִּי	OT	person	Ami	亞米	person
 E76457	רֻחָמָה	OT	person	Ruhama	路哈瑪	toponym
@@ -2593,7 +2593,7 @@ G4947	Συρία	NT	place	Syria	敘利亞	toponym
 G1179	Δεκάπολις	NT	place	Decapolis	低加坡里	toponym
 G1067	γέεννα	NT	title	Hell	地獄	toponym
 G3475	Μωϋσῆς, Μωσῆς	NT	person	Moses	摩西	person
-G1046	Γαδαρηνός	NT	gentilic	Gadarenos	加大拉	gentilic
+G1046	Γαδαρηνός	NT	gentilic	Gadarene	加大拉	gentilic
 G3156	Ματθαῖος	NT	person	Matthew	馬太	theophoric
 G5376	Φίλιππος	NT	person	Philip	腓力	toponym
 G918	Βαρθολομαῖος	NT	person	Bartholomew	巴多羅買	person
@@ -2618,10 +2618,10 @@ G1082	Γεννησαρέτ	NT	place	Gennesaret	革尼撒勒	toponym
 G5478	Χανααναῖος	NT	gentilic	Canaanite	迦南	gentilic
 G3093	Μαγδαλά, Μαγαδάν	NT	place	Magadan	馬加丹	toponym
 G2542	Καισάρεια	NT	place	Caesarea	凱撒利亞	toponym
-G920	Βαριωνᾶς	NT	person	Barionas	約拿的兒子	person
+G920	Βαριωνᾶς	NT	person	Bar-Jonah	約拿的兒子	person
 G2410	Ἱεριχώ	NT	place	Jericho	耶利哥	theophoric
 G967	Βηθφαγή	NT	place	Bethphage	伯法其	toponym
-G1638	ἐλαιών	NT	place	Elaion	橄欖山	toponym
+G1638	ἐλαιών	NT	place	Olives	橄欖山	toponym
 G4622	Σιών	NT	place	Zion	錫安	toponym
 G963	Βηθανία	NT	place	Bethany	伯大尼	toponym
 G2265	Ἡρωδιανοί	NT	title	Herodians	希律黨	title
@@ -2634,7 +2634,7 @@ G1158	Δανιήλ	NT	person	Daniel	但以理	theophoric
 G3575	Νῶε	NT	person	Noah	挪亞	person
 G2533	Καϊάφας	NT	person	Caiaphas	該亞法	person
 G1068	Γεθσημανῆ	NT	place	Gethsemane	客西馬尼	toponym
-G1057	Γαλιλαῖος	NT	gentilic	Galilaios	加利利人	gentilic
+G1057	Γαλιλαῖος	NT	gentilic	Galilean	加利利人	gentilic
 G4091	Πιλᾶτος	NT	person	Pilate	彼拉多	person
 G912	Βαραββᾶς	NT	person	Barabbas	巴拉巴	person
 G2956	Κυρηναῖος	NT	gentilic	Cyrenian	古利奈	gentilic
@@ -2649,7 +2649,7 @@ G2401	Ἰδουμαία	NT	place	Idumea	以土買	toponym
 G993	Βοανεργές	NT	person	Boanerges	半尼其	title
 G1086	Γεργεσηνός, Γερασηνός	NT	gentilic	Gergesenos	格拉森	gentilic
 G2383	Ἰάειρος	NT	person	Jairus	葉魯	person
-G2500	Ἰωσῆς	NT	person	Ioses	約西	person
+G2500	Ἰωσῆς	NT	person	Joses	約西	person
 G2878	κορβᾶν	NT	title	Corban	各耳板	other
 G1674	Ἑλληνίς	NT	gentilic	Greek	希臘	theophoric
 G4949	Συροφοίνισσα	NT	gentilic	Syrophoenician	敘利亞的腓尼基	gentilic
@@ -2726,7 +2726,7 @@ G4606	Σιδώνιος	NT	gentilic	Sidonian	西頓	gentilic
 G1666	Ἐλισσαῖος	NT	person	Elisha	以利沙	gentilic
 G3497	Νεεμάν, Ναιμάν	NT	person	Naaman	乃縵	person
 G4948	Σύρος	NT	gentilic	Syrian	敘利亞	gentilic
-G2207	ζηλωτής	NT	title	Zelotes	西門	title
+G2207	ζηλωτής	NT	title	Zealot	奮銳黨	title
 G3484	Ναΐν	NT	place	Nain	拿因	toponym
 G2489	Ἰωάννα, Ἰωανάν	NT	person	Joanna	約亞拿	theophoric
 G5529	Χουζᾶς	NT	person	Chuza	苦撒	person
@@ -2749,7 +2749,7 @@ G3530	Νικόδημος	NT	person	Nicodemus	尼哥德慕	person
 G137	Αἰνών	NT	place	Aenon	哀嫩	toponym
 G4530	Σαλείμ	NT	place	Salim	撒冷	gentilic
 G4965	Συχάρ	NT	place	Sychar	敘加	toponym
-G4542	Σαμαρεῖτις	NT	gentilic	Samareitis	撒馬利亞女人	gentilic
+G4542	Σαμαρεῖτις	NT	gentilic	Samaritan	撒瑪利亞女人	gentilic
 G4262	προβατικός	NT	place	Sheep Gate	羊門	toponym
 G964	Βηθεσδά	NT	place	Bethesda	畢士大	toponym
 G5085	Τιβεριάς	NT	place	Tiberias	提比哩亞	toponym
@@ -2786,9 +2786,9 @@ G367	Ἀνανίας	NT	person	Ananias	亞拿尼亞	theophoric
 G4551	Σαπφείρη	NT	person	Sapphira	撒非喇	person
 G1059	Γαμαλιήλ	NT	person	Gamaliel	迦瑪列	theophoric
 G2333	Θευδᾶς	NT	person	Theudas	杜達	person
-G1675	Ἑλληνιστής	NT	gentilic	Grecian	說希臘話的猶太	gentilic
+G1675	Ἑλληνιστής	NT	gentilic	Hellenists	說希臘話的猶太人	gentilic
 G1445	Ἑβραῖος	NT	place	Hebrews	希伯來	title
-G4736	Στέφανος	NT	person	Stephanos	司提反	person
+G4736	Στέφανος	NT	person	Stephen	司提反	person
 G4402	Πρόχορος	NT	person	Prochorus	伯羅哥羅	person
 G3527	Νικάνωρ	NT	person	Nicanor	尼迦挪	person
 G5096	Τίμων	NT	person	Timon	提門	person
@@ -2807,7 +2807,7 @@ G1697	Ἐμμόρ	NT	person	Hamor	哈抹	toponym
 G124	Αἰγύπτιος	NT	place	Egyptian	埃及人	gentilic
 G3099	Μαδιάν	NT	place	Midian	米甸	toponym
 G4614	Σινᾶ	NT	place	Sinai	西奈	toponym
-G2281	θάλασσα	NT	place	Thalassa	紅海	toponym
+G2281	θάλασσα	NT	place	Red Sea	紅海	toponym
 G3434	Μολόχ	NT	title	Molech	摩洛	other
 G4481	Ῥεμφάν, Ῥαιφάν	NT	title	Rephan	理番	person
 G4569	Σαῦλος	NT	person	Saul	掃羅	person
@@ -2836,19 +2836,19 @@ G2804	Κλαύδιος	NT	person	Claudius	克勞第	person
 G3138	Μάρκος	NT	person	Mark	馬可	person
 G4498	Ῥόδη	NT	person	Rhoda	羅大	person
 G5183	Τύριος	NT	gentilic	Tyrian	推羅	gentilic
-G986	Βλάστος	NT	person	Blastos	推羅	person
+G986	Βλάστος	NT	person	Blastus	伯拉士都	person
 G3526	Νίγερ	NT	person	Niger	尼結	person
 G3066	Λούκιος	NT	person	Lucius	路求	person
 G3127	Μαναήν	NT	person	Manaen	馬念	person
 G4581	Σελεύκεια	NT	place	Barnabas, Seleucia	西流基	toponym
 G4529	Σαλαμίς	NT	place	Salamis	撒拉米	toponym
 G3974	Πάφος	NT	place	Paphos	帕弗	toponym
-G919	Βαριησοῦς	NT	person	Bariesous	巴耶穌	toponym
+G919	Βαριησοῦς	NT	person	Bar-Jesus	巴耶穌	toponym
 G4588	Σέργιος	NT	person	Sergius	士求	person
 G3972	Παῦλος	NT	person	Paul	保羅	person
 G1681	Ἐλύμας	NT	person	Elymas	以呂馬	title
 G4011	Πέργη	NT	place	Perga	別加	toponym
-G4099	Πισιδία	NT	place	Pisidian	彼西底	toponym
+G4099	Πισιδία	NT	place	Pisidia	彼西底	toponym
 G2797	Κίς	NT	person	Kish	基士	person
 G958	Βενιαμίν	NT	person	Benjamin	便雅憫	person
 G2430	Ἰκόνιον	NT	place	Iconium	以哥念	theophoric
@@ -2878,7 +2878,7 @@ G960	Βέροια	NT	place	Berea	庇哩亞	toponym
 G116	Ἀθῆναι	NT	place	Athens	雅典	toponym
 G1946	Ἐπικούρειος	NT	title	Epicurean	伊壁鳩魯	title
 G4770	Στωϊκός	NT	place	Stoic	斯多亞	title
-G697	Ἄρειος Πάγος	NT	place	Areiospagos	亞略巴古	toponym
+G697	Ἄρειος Πάγος	NT	place	Areopagus	亞略巴古	toponym
 G117	Ἀθηναῖος	NT	place	Athenians	雅典人	gentilic
 G1354	Διονύσιος	NT	person	Dionysius	丟尼修	person
 G698	Ἀρεοπαγίτης	NT	gentilic	Areopagite	亞略巴古	gentilic
@@ -2937,7 +2937,7 @@ G67	Ἀγρίππας	NT	person	Agrippa	亞基帕	person
 G959	Βερνίκη	NT	person	Bernice	百妮基	person
 G2457	Ἰούλιος	NT	person	Julius	猶流	person
 G98	Ἀδραμυττηνός	NT	gentilic	Adramyttium	亞大米田	gentilic
-G3460	Μύρα	NT	place	Mura	每拉	toponym
+G3460	Μύρα	NT	place	Myra	每拉	toponym
 G3073	Λυκία	NT	place	Lycia	呂家	toponym
 G222	Ἀλεξανδρῖνος	NT	gentilic	Alexandrian	亞歷山大	toponym
 G2834	Κνίδος	NT	place	Cnidus	革尼土	toponym
@@ -2955,11 +2955,11 @@ G1359	Διόσκουροι	NT	title	twin	宙斯雙子	other
 G4946	Συράκουσαι	NT	place	Syracuse	敘拉古	toponym
 G4484	Ῥήγιον	NT	place	Rhegium	利基翁	toponym
 G4223	Ποτίολοι	NT	place	Puteoli	部丟利	toponym
-G675	Ἄππιος	NT	place	Appios	亞比烏市	other
+G675	Ἄππιος	NT	place	Appius	亞比烏市	other
 G5410	Φόρον	NT	place	Forum	亞比烏	toponym
-G4999	Ταβέρναι	NT	place	Tabernai	三館	toponym
+G4999	Ταβέρναι	NT	place	Taverns	三館	toponym
 G4564	Σάρρα	NT	person	Sarah	撒拉	person
-G4479	Ῥεβέκκα	NT	person	Rebekka	利百加	person
+G4479	Ῥεβέκκα	NT	person	Rebekah	利百加	person
 G2269	Ἠσαῦ	NT	place	Esau	以掃	person
 G5617	Ὡσηέ	NT	person	Hosea	何西阿書	person
 G4519	σαβαώθ	NT	title	Hosts	萬軍	divine
@@ -2973,7 +2973,7 @@ G408	Ἀνδρόνικος	NT	person	Andronicus	安多尼古	person
 G2458	Ἰουνιᾶς	NT	person	Junia	猶尼亞	person
 G291	Ἀμπλίας	NT	person	Ampliatus	暗伯利	person
 G3773	Οὐρβανός	NT	person	Urbanus	耳巴奴	person
-G4720	Στάχυς	NT	person	Stachus	士大古	person
+G4720	Στάχυς	NT	person	Stachys	士大古	person
 G559	Ἀπελλῆς	NT	person	Apelles	亞比利	person
 G711	Ἀριστόβουλος	NT	person	Aristobulus	亞利多布	person
 G2267	Ἡρωδίων	NT	person	Herodion	希羅天	person
@@ -3009,7 +3009,7 @@ G28	Ἄγαρ	NT	person	Hagar	夏甲	person
 G1891	Ἐπαφρόδιτος	NT	person	Epaphroditus	以巴弗提	person
 G2136	Εὐοδία	NT	person	Euodia	友阿蝶	person
 G4941	Συντύχη	NT	person	Syntyche	循都基	person
-G2815	Κλήμης	NT	person	Klemes	革利免	person
+G2815	Κλήμης	NT	person	Clement	革利免	person
 G5374	Φιλιππήσιος	NT	gentilic	Philippians	腓立比人	gentilic
 G2857	Κολοσσαί, Κολασσαί	NT	place	Colossae	歌羅西	person
 G1889	Ἐπαφρᾶς	NT	person	Epaphras	以巴弗	person
@@ -3060,7 +3060,7 @@ G3413	Μιχαήλ	NT	person	Michael	米迦勒	person
 G2879	Κορέ	NT	person	Korah	可拉	person
 G1	Ἀλφα	NT	title	Alpha	阿拉法	title
 G3963	Πάτμος	NT	place	Patmos	拔摩	toponym
-G4667	Σμύρνα	NT	place	Smurna	士每拿	toponym
+G4667	Σμύρνα	NT	place	Smyrna	士每拿	toponym
 G4010	Πέργαμος	NT	place	Pergamum	別迦摩	toponym
 G4554	Σάρδεις	NT	place	Sardis	撒狄	toponym
 G5359	Φιλαδέλφεια	NT	place	Philadelphia	非拉鐵非	toponym
@@ -3071,7 +3071,7 @@ G2403	Ἰεζαβήλ	NT	person	Jezebel	耶洗別	person
 G4502	Ῥουβήν	NT	person	Reuben	呂便	person
 G1045	Γάδ	NT	person	Gad	迦得	person
 G2466	Ἰσαχάρ	NT	person	Issachar	以薩迦	person
-G894	ἄψινθος	NT	title	Apsinthos	苦艾	other
+G894	ἄψινθος	NT	title	Wormwood	苦艾	other
 G3	Ἀβαδδών	NT	title	Abaddon	亞巴頓	person
 G623	Ἀπολλύων	NT	title	Apollyon	亞玻倫	person
 G2166	Εὐφράτης	NT	place	Euphrates	幼發拉底	toponym

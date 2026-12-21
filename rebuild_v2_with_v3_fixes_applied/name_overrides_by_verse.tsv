@@ -1373,7 +1373,7 @@ lexeme	Book	Chapter	Verse	WordID	Word	ABT_EN	ABT_TC	Evidence
 Ἕλλην	51	3	11	108981	Ἕλλην	Greek	希臘	code;token:Greek;row-rcuv2011t;exlb-id
 Ἰοῦστος	44	18	7	76438	Ἰούστου	Justus	提多‧猶士都	code;token:Justus;row-rcuv2011t;exlb-id
 Κύπριος	44	21	16	78548	Κυπρίῳ	Cyprus	塞浦路斯	code;default-22;lexeme-tc-seed;kind22;manual-fix-2026-12-18;user-confirmed;prev-token:Kuprios(translit-fallback);note:bsb-phrase-token-override-under-default-Cypriot-per-06-survey-case7
-Ἑλληνιστής	44	11	20	72147	Ἑλληνιστάς	Hellenists	希臘	code;token:Hellenists;row-rcuv2011t;exlb-id
+Ἑλληνιστής	44	11	20	72147	Ἑλληνιστάς	Hellenists	說希臘話的猶太人	code;token:Hellenists;row-rcuv2011t;exlb-id
 Ἑβραῖος	44	6	1	68085	Ἑβραίους	Jews	說希臘話的猶太	code;token:Jews;row-rcuv2011t;nt-extra-person
 Ἑβραῖος	50	3	5	107290	Ἑβραῖος	Hebrew	希伯來	code;token:Hebrew;row-rcuv2011t;nt-extra-person
 Ἀλεξανδρεύς	44	18	24	76722	Ἀλεξανδρεὺς	Alexandria	亞歷山大	code;token:Alexandria;row-rcuv2011t;exlb-id

@@ -14,8 +14,8 @@ G913	NT	Βαράκ	Barak	58	Hebrews	11	32	Hebrews 11:32	119603
 G912	NT	Βαραββᾶς	Barabbas	40	Matthew	27	16	Matthew 27:16	17236
 G914	NT	Βαραχίας	Berechiah	40	Matthew	23	35	Matthew 23:35	14119
 G918	NT	Βαρθολομαῖος	Bartholomew	40	Matthew	10	3	Matthew 10:3	4932
-G919	NT	Βαριησοῦς	Bariesous	44	Acts	13	6	Acts 13:6	72930
-G920	NT	Βαριωνᾶς	Barionas	40	Matthew	16	17	Matthew 16:17	9503
+G919	NT	Βαριησοῦς	Bar-Jesus	44	Acts	13	6	Acts 13:6	72930
+G920	NT	Βαριωνᾶς	Bar-Jonah	40	Matthew	16	17	Matthew 16:17	9503
 G921	NT	Βαρνάβας	Barnabas	44	Acts	4	36	Acts 4:36	67272
 G923	NT	Βαρσαβᾶς	Barsabbas	44	Acts	1	23	Acts 1:23	65218
 G924	NT	Βαρτιμαῖος	Bartimaeus	41	Mark	10	46	Mark 10:46	25378
@@ -30,7 +30,7 @@ G965	NT	Βηθλεέμ	Bethlehem	40	Matthew	2	1	Matthew 2:1	442
 G966	NT	Βηθσαϊδά	Bethsaida	40	Matthew	11	21	Matthew 11:21	5910
 G967	NT	Βηθφαγή	Bethphage	40	Matthew	21	1	Matthew 21:1	12021
 G978	NT	Βιθυνία	Bithynia	44	Acts	16	7	Acts 16:7	75035
-G986	NT	Βλάστος	Blastos	44	Acts	12	20	Acts 12:20	72730
+G986	NT	Βλάστος	Blastus	44	Acts	12	20	Acts 12:20	72730
 G993	NT	Βοανεργές	Boanerges	41	Mark	3	17	Mark 3:17	19854
 G1007	NT	Βοσόρ, Βεώρ	Beor	61	2 Peter	2	15	2 Peter 2:15	124630
 G1003	NT	Βοόζ	Boaz	40	Matthew	1	5	Matthew 1:5	67
@@ -38,12 +38,12 @@ G1045	NT	Γάδ	Gad	66	Revelation	7	5	Revelation 7:5	130939
 G1048	NT	Γάζα	Gaza	44	Acts	8	26	Acts 8:26	69908
 G1050	NT	Γάϊος	Gaius	44	Acts	19	29	Acts 19:29	77373
 G1043	NT	Γαβριήλ	Gabriel	42	Luke	1	19	Luke 1:19	29947
-G1046	NT	Γαδαρηνός	Gadarenos	40	Matthew	8	28	Matthew 8:28	4109
+G1046	NT	Γαδαρηνός	Gadarene	40	Matthew	8	28	Matthew 8:28	4109
 G1052	NT	Γαλάτης	Galatians	48	Galatians	3	1	Galatians 3:1	102388
 G1053	NT	Γαλατία	Galatia	46	1 Corinthians	16	1	1 Corinthians 16:1	96849
 G1054	NT	Γαλατικός	Galatian	44	Acts	16	6	Acts 16:6	75014
 G1056	NT	Γαλιλαία	Galilee	40	Matthew	2	22	Matthew 2:22	876
-G1057	NT	Γαλιλαῖος	Galilaios	40	Matthew	26	69	Matthew 26:69	16914
+G1057	NT	Γαλιλαῖος	Galilean	40	Matthew	26	69	Matthew 26:69	16914
 G1058	NT	Γαλλίων	Gallio	44	Acts	18	12	Acts 18:12	76520
 G1059	NT	Γαμαλιήλ	Gamaliel	44	Acts	5	34	Acts 5:34	67902
 G1066	NT	Γεδεών	Gideon	58	Hebrews	11	32	Hebrews 11:32	119602
@@ -108,7 +108,7 @@ G2541	NT	Καῖσαρ	Caesar	40	Matthew	22	17	Matthew 22:17	13156
 G2747	NT	Κεγχρεαί	Cenchrea	44	Acts	18	18	Acts 18:18	76643
 G2786	NT	Κηφᾶς	Cephas	43	John	1	42	John 1:42	49789
 G2791	NT	Κιλικία, Κιλικία	Cilicia	44	Acts	6	9	Acts 6:9	68240
-G2815	NT	Κλήμης	Klemes	50	Philippians	4	3	Philippians 4:3	107601
+G2815	NT	Κλήμης	Clement	50	Philippians	4	3	Philippians 4:3	107601
 G2803	NT	Κλαυδία	Claudia	55	2 Timothy	4	21	2 Timothy 4:21	114617
 G2802	NT	Κλαύδη, Καῦδα	Cauda	44	Acts	27	16	Acts 27:16	82135
 G2804	NT	Κλαύδιος	Claudius	44	Acts	11	28	Acts 11:28	72290
@@ -188,7 +188,7 @@ G3416	NT	Μνάσων	Mnason	44	Acts	21	16	Acts 21:16	78546
 G3434	NT	Μολόχ	Molech	44	Acts	7	43	Acts 7:43	69177
 G3465	NT	Μυσία	Mysia	44	Acts	16	7	Acts 16:7	75031
 G3475	NT	Μωϋσῆς, Μωσῆς	Moses	40	Matthew	8	4	Matthew 8:4	3707
-G3460	NT	Μύρα	Mura	44	Acts	27	5	Acts 27:5	81950
+G3460	NT	Μύρα	Myra	44	Acts	27	5	Acts 27:5	81950
 G3370	NT	Μῆδος	Medes	44	Acts	2	9	Acts 2:9	65396
 G3488	NT	Νάρκισσος	Narcissus	45	Romans	16	11	Romans 16:11	90064
 G3526	NT	Νίγερ	Niger	44	Acts	13	1	Acts 13:1	72832
@@ -229,7 +229,7 @@ G3969	NT	Πατροβᾶς	Patrobas	45	Romans	16	14	Romans 16:14	90102
 G3972	NT	Παῦλος	Paul	44	Acts	13	7	Acts 13:7	72937
 G4069	NT	Περσίς	Persis	45	Romans	16	12	Romans 16:12	90078
 G4091	NT	Πιλᾶτος	Pilate	40	Matthew	27	2	Matthew 27:2	17035
-G4099	NT	Πισιδία	Pisidian	44	Acts	13	14	Acts 13:14	73075
+G4099	NT	Πισιδία	Pisidia	44	Acts	13	14	Acts 13:14	73075
 G4223	NT	Ποτίολοι	Puteoli	44	Acts	28	13	Acts 28:13	82854
 G4227	NT	Πούδης	Pudens	55	2 Timothy	4	21	2 Timothy 4:21	114613
 G4251	NT	Πρίσκα	Prisca	45	Romans	16	3	Romans 16:3	89947
@@ -263,7 +263,7 @@ G4534	NT	Σαλμώνη	Salmone	44	Acts	27	7	Acts 27:7	81987
 G4539	NT	Σαλώμη	Salome	41	Mark	15	40	Mark 15:40	29189
 G4540	NT	Σαμάρεια	Samaria	42	Luke	17	11	Luke 17:11	43273
 G4541	NT	Σαμαρείτης	Samaritans	40	Matthew	10	5	Matthew 10:5	4972
-G4542	NT	Σαμαρεῖτις	Samareitis	43	John	4	9	John 4:9	51166
+G4542	NT	Σαμαρεῖτις	Samaritan	43	John	4	9	John 4:9	51166
 G4543	NT	Σαμοθρᾴκη	Samothrace	44	Acts	16	11	Acts 16:11	75098
 G4545	NT	Σαμουήλ	Samuel	44	Acts	3	24	Acts 3:24	66550
 G4546	NT	Σαμψών	Samson	58	Hebrews	11	32	Hebrews 11:32	119604
@@ -283,12 +283,12 @@ G4614	NT	Σινᾶ	Sinai	44	Acts	7	30	Acts 7:30	68895
 G4622	NT	Σιών	Zion	40	Matthew	21	5	Matthew 21:5	12084
 G4630	NT	Σκευᾶς	Sceva	44	Acts	19	14	Acts 19:14	77064
 G4658	NT	Σκύθης	Scythian	51	Colossians	3	11	Colossians 3:11	108988
-G4667	NT	Σμύρνα	Smurna	66	Revelation	1	11	Revelation 1:11	128418
+G4667	NT	Σμύρνα	Smyrna	66	Revelation	1	11	Revelation 1:11	128418
 G4672	NT	Σολομών, Σαλωμών	Solomon	40	Matthew	1	6	Matthew 1:6	95
 G4677	NT	Σουσάννα	Susanna	42	Luke	8	3	Luke 8:3	35662
 G4681	NT	Σπανία	Spain	45	Romans	15	24	Romans 15:24	89753
-G4720	NT	Στάχυς	Stachus	45	Romans	16	9	Romans 16:9	90040
-G4736	NT	Στέφανος	Stephanos	44	Acts	6	5	Acts 6:5	68154
+G4720	NT	Στάχυς	Stachys	45	Romans	16	9	Romans 16:9	90040
+G4736	NT	Στέφανος	Stephen	44	Acts	6	5	Acts 6:5	68154
 G4734	NT	Στεφανᾶς	Stephanas	46	1 Corinthians	1	16	1 Corinthians 1:16	90578
 G4770	NT	Στωϊκός	Stoic	44	Acts	17	18	Acts 17:18	75984
 G4826	NT	Συμεών	Simeon	42	Luke	2	25	Luke 2:25	31232
@@ -307,7 +307,7 @@ G5060	NT	Τέρτιος	Tertius	45	Romans	16	22	Romans 16:22	90248
 G5061	NT	Τέρτυλλος	Tertullus	44	Acts	24	1	Acts 24:1	80294
 G5096	NT	Τίμων	Timon	44	Acts	6	5	Acts 6:5	68168
 G5103	NT	Τίτος	Titus	47	2 Corinthians	2	13	2 Corinthians 2:13	97843
-G4999	NT	Ταβέρναι	Tabernai	44	Acts	28	15	Acts 28:15	82886
+G4999	NT	Ταβέρναι	Taverns	44	Acts	28	15	Acts 28:15	82886
 G5000	NT	Ταβιθά	Tabitha	44	Acts	9	36	Acts 9:36	70800
 G5018	NT	Ταρσεύς	Tarsus	44	Acts	9	11	Acts 9:11	70354
 G5019	NT	Ταρσός	Tarsus	44	Acts	9	30	Acts 9:30	70702
@@ -359,15 +359,15 @@ G5546	NT	Χριστιανός	Christian	44	Acts	11	26	Acts 11:26	72256
 G5547	NT	Χριστός	Christ	40	Matthew	1	1	Matthew 1:1	4
 G1067	NT	γέεννα	Hell	40	Matthew	5	22	Matthew 5:22	2023
 G1042	NT	γαββαθά	Gabbatha	43	John	19	13	John 19:13	63038
-G2207	NT	ζηλωτής	Zelotes	42	Luke	6	15	Luke 6:15	34069
-G2281	NT	θάλασσα	Thalassa	44	Acts	7	36	Acts 7:36	69023
+G2207	NT	ζηλωτής	Zealot	42	Luke	6	15	Luke 6:15	34069
+G2281	NT	θάλασσα	Red Sea	44	Acts	7	36	Acts 7:36	69023
 G2748	NT	κέδρος	Kidron	43	John	18	1	John 18:1	62009
 G2878	NT	κορβᾶν	Corban	41	Mark	7	11	Mark 7:11	22690
 G4262	NT	προβατικός	Sheep Gate	43	John	5	2	John 5:2	52006
 G4519	NT	σαβαώθ	Hosts	45	Romans	9	29	Romans 9:29	87416
 G4950	NT	σύρτις	Syrtis	44	Acts	27	17	Acts 27:17	82154
 G5502	NT	χερουβίμ	cherubim	58	Hebrews	9	5	Hebrews 9:5	118107
-G894	NT	ἄψινθος	Apsinthos	66	Revelation	8	11	Revelation 8:11	131455
+G894	NT	ἄψινθος	Wormwood	66	Revelation	8	11	Revelation 8:11	131455
 G2	NT	Ἀαρών	Aaron	42	Luke	1	5	Luke 1:5	29714
 G3	NT	Ἀβαδδών	Abaddon	66	Revelation	9	11	Revelation 9:11	131782
 G7	NT	Ἀβιά	Abijah	40	Matthew	1	7	Matthew 1:7	109
@@ -435,13 +435,13 @@ G28	NT	Ἄγαρ	Hagar	48	Galatians	4	24	Galatians 4:24	103173
 G108	NT	Ἄζωτος	Azotus	44	Acts	8	40	Acts 8:40	70154
 G451	NT	Ἄννα	Anna	42	Luke	2	36	Luke 2:36	31402
 G452	NT	Ἄννας	Annas	42	Luke	3	2	Luke 3:2	31722
-G675	NT	Ἄππιος	Appios	44	Acts	28	15	Acts 28:15	82882
+G675	NT	Ἄππιος	Appius	44	Acts	28	15	Acts 28:15	82882
 G690	NT	Ἄραψ	Arabs	44	Acts	2	11	Acts 2:11	65435
-G697	NT	Ἄρειος Πάγος	Areiospagos	44	Acts	17	19	Acts 17:19	76017
+G697	NT	Ἄρειος Πάγος	Areopagus	44	Acts	17	19	Acts 17:19	76017
 G735	NT	Ἄρτεμις	Artemis	44	Acts	19	24	Acts 19:24	77255
 G751	NT	Ἄρχιππος	Archippus	51	Colossians	4	17	Colossians 4:17	109474
 G789	NT	Ἄσσος	Assos	44	Acts	20	13	Acts 20:13	77796
-G1638	NT	ἐλαιών	Elaion	40	Matthew	21	1	Matthew 21:1	12026
+G1638	NT	ἐλαιών	Olives	40	Matthew	21	1	Matthew 21:1	12026
 G1443	NT	Ἐβέρ	Eber	42	Luke	3	35	Luke 3:35	32243
 G1478	NT	Ἐζεκίας	Hezekiah	40	Matthew	1	9	Matthew 1:9	144
 G1639	NT	Ἐλαμίτης	Elamites	44	Acts	2	9	Acts 2:9	65398
@@ -469,7 +469,7 @@ G2187	NT	Ἐφραίμ	Ephraim	43	John	11	54	John 11:54	58214
 G1445	NT	Ἑβραῖος	Hebrews	44	Acts	6	1	Acts 6:1	68085
 G1671	NT	Ἑλλάς	Greece	44	Acts	20	2	Acts 20:2	77607
 G1674	NT	Ἑλληνίς	Greek	41	Mark	7	26	Mark 7:26	22905
-G1675	NT	Ἑλληνιστής	Grecian	44	Acts	6	1	Acts 6:1	68082
+G1675	NT	Ἑλληνιστής	Hellenists	44	Acts	6	1	Acts 6:1	68082
 G2061	NT	Ἑρμογένης	Hermogenes	55	2 Timothy	1	15	2 Timothy 1:15	113664
 G2057	NT	Ἑρμᾶς	Hermas	45	Romans	16	14	Romans 16:14	90103
 G2060	NT	Ἑρμῆς	Hermes	44	Acts	14	12	Acts 14:12	73936
@@ -533,7 +533,7 @@ G2501	NT	Ἰωσήφ	Joseph	40	Matthew	1	16	Matthew 1:16	236
 G6044	NT	Ἰωσήχ	Josech	42	Luke	3	26	Luke 3:26	32151
 G2502	NT	Ἰωσίας	Josiah	40	Matthew	1	10	Matthew 1:10	159
 G2498	NT	Ἰωσαφάτ	Jehoshaphat	40	Matthew	1	8	Matthew 1:8	119
-G2500	NT	Ἰωσῆς	Ioses	41	Mark	6	3	Mark 6:3	21581
+G2500	NT	Ἰωσῆς	Joses	41	Mark	6	3	Mark 6:3	21581
 G2445	NT	Ἰόππη	Joppa	44	Acts	9	36	Acts 9:36	70794
 G2492	NT	Ἰώβ	Job	59	James	5	11	James 5:11	122145
 G2404	NT	Ἱεράπολις	Hierapolis	51	Colossians	4	13	Colossians 4:13	109426
@@ -555,7 +555,7 @@ G4466	NT	Ῥαγαῦ	Reu	42	Luke	3	35	Luke 3:35	32239
 G4471	NT	Ῥαμᾶ	Ramah	40	Matthew	2	18	Matthew 2:18	783
 G4477	NT	Ῥαχάβ	Rahab	40	Matthew	1	5	Matthew 1:5	70
 G4478	NT	Ῥαχήλ	Rachel	40	Matthew	2	18	Matthew 2:18	789
-G4479	NT	Ῥεβέκκα	Rebekka	45	Romans	9	10	Romans 9:10	87116
+G4479	NT	Ῥεβέκκα	Rebekah	45	Romans	9	10	Romans 9:10	87116
 G4481	NT	Ῥεμφάν, Ῥαιφάν	Rephan	44	Acts	7	43	Acts 7:43	69184
 G4488	NT	Ῥησά	Rhesa	42	Luke	3	27	Luke 3:27	32157
 G4497	NT	Ῥοβοάμ	Rehoboam	40	Matthew	1	7	Matthew 1:7	104
@@ -850,7 +850,7 @@ E78413	OT	אַרְתַּחְשַׁסְתְּא	Artaxerxes	15	Ezra	7	1	Ezra 7:1	3
 E78303	OT	אַרְתַּחְשַׁשְׂתְּא	Artaxerxes	15	Ezra	4	8	Ezra 4:8	379675
 E78293	OT	אַרְתַּחְשַׁשְׂתָּא	Artaxerxes	15	Ezra	4	7	Ezra 4:7	379642
 E71695	OT	אַשְׁבֵּל	Ashbel	1	Genesis	46	21	Genesis 46:21	26322
-E78806	OT	אַשְׁבֵּעַ	Asbea	13	1 Chronicles	4	21	1 Chronicles 4:21	393139
+E78806	OT	אַשְׁבֵּעַ	Ashbea	13	1 Chronicles	4	21	1 Chronicles 4:21	393139
 E73583	OT	אַשְׁדֹּוד	Ashdod	6	Joshua	11	22	Joshua 11:22	119976
 E78675	OT	אַשְׁחוּר	Ashhur	13	1 Chronicles	2	24	1 Chronicles 2:24	392153
 E70492	OT	אַשְׁכֲּנַז	Ashkenaz	1	Genesis	10	3	Genesis 10:3	4573
@@ -861,7 +861,7 @@ E70161	OT	אַשּׁוּר	Assyria	1	Genesis	2	14	Genesis 2:14	937
 E71064	OT	אַשּׁוּרִים	Asshurites	1	Genesis	25	3	Genesis 25:3	12466
 E73049	OT	אַשְׂרִיאֵל	Asriel	4	Numbers	26	31	Numbers 26:31	86368
 E74542	OT	אָבֵל	Abel	10	2 Samuel	20	14	2 Samuel 20:14	173440
-E74814	OT	אָבֵל בֵּית מַעֲכָה	Abelbeytmaaka	11	1 Kings	15	20	1 Kings 15:20	188750
+E74814	OT	אָבֵל בֵּית מַעֲכָה	Abel-beth-maacah	11	1 Kings	15	20	1 Kings 15:20	188750
 E73157	OT	אָבֵל הַשִּׁטִּים	Abel-shittim	4	Numbers	33	49	Numbers 33:49	91243
 E74044	OT	אָבֵל כְּרָמִים	Abelkeramim	7	Judges	11	33	Judges 11:33	135190
 E74000	OT	אָבֵל מְחֹולָה	Abelmehola	7	Judges	7	22	Judges 7:22	132034
@@ -932,7 +932,7 @@ E73620	OT	בְּטֹנִים	Betonim	6	Joshua	13	26	Joshua 13:26	120853
 E74191	OT	בְּכֹורַת	Becorath	9	1 Samuel	9	1	1 Samuel 9:1	145497
 E78591	OT	בְּנִינוּ	Beninu	16	Nehemiah	10	13	Nehemiah 10:13	388789
 E73855	OT	בְּנֵי בְרַק	Beneyberaq	6	Joshua	19	45	Joshua 19:45	123986
-E73147	OT	בְּנֵי יַעֲקָן	Beneyyaaqan	4	Numbers	33	31	Numbers 33:31	91025
+E73147	OT	בְּנֵי יַעֲקָן	Bene-jaakan	4	Numbers	33	31	Numbers 33:31	91025
 E74547	OT	בְּנָיָה	Benaiah	10	2 Samuel	20	23	2 Samuel 20:23	173670
 E74458	OT	בְּנָיָהוּ	Benaiah	10	2 Samuel	8	18	2 Samuel 8:18	164944
 E78526	OT	בְּסֹודְיָה	Besodeya	16	Nehemiah	3	6	Nehemiah 3:6	384374
@@ -976,45 +976,45 @@ E78215	OT	בֵּבַי	Bebai	15	Ezra	2	11	Ezra 2:11	378528
 E78504	OT	בֵּדְיָה	Bedeiah	15	Ezra	10	35	Ezra 10:35	383361
 E70623	OT	בֵּית אֵל	Bethel	1	Genesis	12	8	Genesis 12:8	5642
 E76494	OT	בֵּית אַרְבֵאל	Beytarebel	28	Hosea	10	14	Hosea 10:14	293288
-E73530	OT	בֵּית אָוֶן	Beytawen	6	Joshua	7	2	Joshua 7:2	116116
+E73530	OT	בֵּית אָוֶן	Beth-aven	6	Joshua	7	2	Joshua 7:2	116116
 E78817	OT	בֵּית בִּרְאִי	Beytbiri	13	1 Chronicles	4	31	1 Chronicles 4:31	393255
 E73613	OT	בֵּית בַּעַל מְעֹון	Beytbaalmeon	6	Joshua	13	17	Joshua 13:17	120710
-E74002	OT	בֵּית בָּרָה	Beytbara	7	Judges	7	24	Judges 7:24	132075
+E74002	OT	בֵּית בָּרָה	Beth-barah	7	Judges	7	24	Judges 7:24	132075
 E78718	OT	בֵּית גָּדֵר	Beytgader	13	1 Chronicles	2	51	1 Chronicles 2:51	392476
 E76133	OT	בֵּית גָּמוּל	Beytgamul	24	Jeremiah	48	23	Jeremiah 48:23	260706
 E76132	OT	בֵּית דִּבְלָתָיִם	Beytdiblatayim	24	Jeremiah	48	22	Jeremiah 48:22	260700
-E73702	OT	בֵּית דָּגֹון	Beytdagon	6	Joshua	15	41	Joshua 15:41	121971
+E73702	OT	בֵּית דָּגֹון	Beth-dagon	6	Joshua	15	41	Joshua 15:41	121971
 E78646	OT	בֵּית הַגִּלְגָּל	Beythagilgal	16	Nehemiah	12	29	Nehemiah 12:29	390085
 E74928	OT	בֵּית הַגָּן	Beythagan	12	2 Kings	9	27	2 Kings 9:27	200905
-E73156	OT	בֵּית הַיְשִׁמֹות	Beythaysimot	4	Numbers	33	49	Numbers 33:49	91241
-E75895	OT	בֵּית הַכֶּרֶם	Beythakarem	16	Nehemiah	3	14	Nehemiah 3:14	384525
+E73156	OT	בֵּית הַיְשִׁמֹות	Beth-jeshimoth	4	Numbers	33	49	Numbers 33:49	91241
+E75895	OT	בֵּית הַכֶּרֶם	Beth-hakkerem	16	Nehemiah	3	14	Nehemiah 3:14	384525
 E73784	OT	בֵּית הַמַּרְכָּבֹות	Beythamarkabot	6	Joshua	19	5	Joshua 19:5	123459
 E73998	OT	בֵּית הַשִּׁטָּה	Beythasitta	7	Judges	7	22	Judges 7:22	132030
 E76582	OT	בֵּית הָאֵצֶל	Beythaetsel	33	Micah	1	11	Micah 1:11	299736
-E73629	OT	בֵּית הָעֲרָבָה	Beythaaraba	6	Joshua	15	6	Joshua 15:6	121499
+E73629	OT	בֵּית הָעֲרָבָה	Beth-arabah	6	Joshua	15	6	Joshua 15:6	121499
 E73823	OT	בֵּית הָעֵמֶק	Beythaemeq	6	Joshua	19	27	Joshua 19:27	123763
 E73622	OT	בֵּית הָרָם	Beythorom	6	Joshua	13	27	Joshua 13:27	120864
 E73123	OT	בֵּית הָרָן	Beytharan	4	Numbers	32	36	Numbers 32:36	90570
-E73628	OT	בֵּית חָגְלָה	Beythogla	6	Joshua	15	6	Joshua 15:6	121493
+E73628	OT	בֵּית חָגְלָה	Beth-hoglah	6	Joshua	15	6	Joshua 15:6	121493
 E74663	OT	בֵּית חָנָן	Beythanans	11	1 Kings	4	9	1 Kings 4:9	179192
-E73560	OT	בֵּית חֹורֹון	Beythoron	6	Joshua	10	10	Joshua 10:10	118584
+E73560	OT	בֵּית חֹורֹון	Beth-horon	6	Joshua	10	10	Joshua 10:10	118584
 E74181	OT	בֵּית כָּר	Beytkar	9	1 Samuel	7	11	1 Samuel 7:11	144951
 E73786	OT	בֵּית לְבָאֹות	Beytlebaot	6	Joshua	19	6	Joshua 19:6	123463
 E71402	OT	בֵּית לֶחֶם	Bethlehem	1	Genesis	35	19	Genesis 35:19	19408
 E76134	OT	בֵּית מְעֹון	Beytmeon	24	Jeremiah	48	23	Jeremiah 48:23	260709
 E78815	OT	בֵּית מַרְכָּבֹות	Beytmarkabot	13	1 Chronicles	4	31	1 Chronicles 4:31	393249
-E73122	OT	בֵּית נִמְרָה	Beytnimra	4	Numbers	32	36	Numbers 32:36	90567
-E73846	OT	בֵּית עֲנָת	Beytanat	6	Joshua	19	38	Joshua 19:38	123926
+E73122	OT	בֵּית נִמְרָה	Beth-nimrah	4	Numbers	32	36	Numbers 32:36	90567
+E73846	OT	בֵּית עֲנָת	Beth-anath	6	Joshua	19	38	Joshua 19:38	123926
 E73737	OT	בֵּית עֲנֹות	Beytanot	6	Joshua	15	59	Joshua 15:59	122119
 E74935	OT	בֵּית עֵקֶד	Beyteqed	12	2 Kings	10	14	2 Kings 10:14	201467
 E74934	OT	בֵּית עֵקֶד הָרֹעִים	Beyteqedharoim	12	2 Kings	10	12	2 Kings 10:12	201424
 E76528	OT	בֵּית עֶדֶן	Beyteden	30	Amos	1	5	Amos 1:5	295478
 E78568	OT	בֵּית עַזְמָוֶת	Beytazmawet	16	Nehemiah	7	28	Nehemiah 7:28	386657
 E73240	OT	בֵּית פְּעֹור	Beth Peor	5	Deuteronomy	3	29	Deuteronomy 3:29	95155
-E73669	OT	בֵּית פֶּלֶט	Beytpalet	6	Joshua	15	27	Joshua 15:27	121872
+E73669	OT	בֵּית פֶּלֶט	Beth-pelet	6	Joshua	15	27	Joshua 15:27	121872
 E73813	OT	בֵּית פַּצֵּץ	Beytpatsets	6	Joshua	19	21	Joshua 19:21	123678
-E73734	OT	בֵּית צוּר	Beyttsur	6	Joshua	15	58	Joshua 15:58	122113
-E74101	OT	בֵּית רְחֹוב	Beytrehob	7	Judges	18	28	Judges 18:28	139006
+E73734	OT	בֵּית צוּר	Beth-zur	6	Joshua	15	58	Joshua 15:58	122113
+E74101	OT	בֵּית רְחֹוב	Beth-rehob	7	Judges	18	28	Judges 18:28	139006
 E73757	OT	בֵּית שְׁאָן	Beth-shean	6	Joshua	17	11	Joshua 17:11	122638
 E73643	OT	בֵּית שֶׁמֶשׁ	Beth-shemesh	6	Joshua	15	10	Joshua 15:10	121625
 E73723	OT	בֵּית תַּפּוּחַ	Beyttappuah	6	Joshua	15	53	Joshua 15:53	122076
@@ -1034,7 +1034,7 @@ E74449	OT	בֶּטַח	Betah	10	2 Samuel	8	8	2 Samuel 8:8	164749
 E71694	OT	בֶּכֶר	Becher	1	Genesis	46	21	Genesis 46:21	26320
 E70682;E71448	OT	בֶּלַע	Bela	1	Genesis	14	2	Genesis 14:2	6249
 E71400	OT	בֶּן אֹונִי	Ben-oni	1	Genesis	35	18	Genesis 35:18	19393
-E74810	OT	בֶּן הֲדַד	Benhadad	11	1 Kings	15	18	1 Kings 15:18	188682
+E74810	OT	בֶּן הֲדַד	Ben-hadad	11	1 Kings	15	18	1 Kings 15:18	188682
 E73634	OT	בֶּן הִנֹּם	Ben-hinnom	6	Joshua	15	8	Joshua 15:8	121549
 E78803	OT	בֶּן זֹוחֵת	Benzohet	13	1 Chronicles	4	20	1 Chronicles 4:20	393119
 E79198	OT	בֶּן חַיִל	Benhayil	14	2 Chronicles	17	7	2 Chronicles 17:7	414679
@@ -1065,9 +1065,9 @@ E77454	OT	בַּעַל הָמֹון	Baalhamon	22	Song of Songs	8	11	Song of Song
 E73905	OT	בַּעַל חֶרְמֹון	Baalhermon	7	Judges	3	3	Judges 3:3	128769
 E71461	OT	בַּעַל חָנָן	Baal-hanan	1	Genesis	36	38	Genesis 36:38	20094
 E74491	OT	בַּעַל חָצֹור	Baalhatsor	10	2 Samuel	13	23	2 Samuel 13:23	167647
-E73124	OT	בַּעַל מְעֹון	Baalmeon	4	Numbers	32	38	Numbers 32:38	90593
-E72999	OT	בַּעַל פְּעֹור	Baalpeor	4	Numbers	25	3	Numbers 25:3	85654
-E74422	OT	בַּעַל פְּרָצִים	Baalperatsim	10	2 Samuel	5	20	2 Samuel 5:20	163313
+E73124	OT	בַּעַל מְעֹון	Baal-meon	4	Numbers	32	38	Numbers 32:38	90593
+E72999	OT	בַּעַל פְּעֹור	Baal-peor	4	Numbers	25	3	Numbers 25:3	85654
+E74422	OT	בַּעַל פְּרָצִים	Baal-perazim	10	2 Samuel	5	20	2 Samuel 5:20	163313
 E72023	OT	בַּעַל צְפֹן	Baal-zephon	2	Exodus	14	2	Exodus 14:2	36256
 E74899	OT	בַּעַל שָׁלִשָׁה	Baalsalisa	12	2 Kings	4	42	2 Kings 4:42	197392
 E74114	OT	בַּעַל תָּמָר	Baaltamar	7	Judges	20	33	Judges 20:33	140640
@@ -1153,7 +1153,7 @@ E78587	OT	גִּנְּתֹון	Ginnethon	16	Nehemiah	10	6	Nehemiah 10:6	388751
 E78622	OT	גִּשְׁפָּא	Gishpa	16	Nehemiah	11	21	Nehemiah 11:21	389594
 E74408	OT	גִּתַּיִם	Gittaim	10	2 Samuel	4	3	2 Samuel 4:3	162648
 E75290	OT	גֵּבִים	Gebim	23	Isaiah	10	31	Isaiah 10:31	216038
-E74453	OT	גֵּיא מֶלַח	Geymelah	10	2 Samuel	8	13	2 Samuel 8:13	164873
+E74453	OT	גֵּיא מֶלַח	Valley of Salt	10	2 Samuel	8	13	2 Samuel 8:13	164873
 E74892	OT	גֵּיחֲזִי	Gehazi	12	2 Kings	4	12	2 Kings 4:12	196714
 E78709	OT	גֵּישָׁן	Geshan	13	1 Chronicles	2	47	1 Chronicles 2:47	392429
 E71669	OT	גֵּרְשֹׁון	Gershon	1	Genesis	46	11	Genesis 46:11	26166
@@ -1183,7 +1183,7 @@ E73882	OT	גַּעַשׁ	Gaash	6	Joshua	24	30	Joshua 24:30	127367
 E78558	OT	גַּשְׁמוּ	Geshem	16	Nehemiah	6	6	Nehemiah 6:6	386027
 E73582	OT	גַּת	Gath	6	Joshua	11	22	Joshua 11:22	119973
 E74967	OT	גַּת הַחֵפֶר	Gathaheper	12	2 Kings	14	25	2 Kings 14:25	204179
-E73856	OT	גַּת רִמֹּון	Gatrimon	6	Joshua	19	45	Joshua 19:45	123988
+E73856	OT	גַּת רִמֹּון	Gath-rimmon	6	Joshua	19	45	Joshua 19:45	123988
 E71229	OT	גָּד	Gad	1	Genesis	30	11	Genesis 30:11	15752
 E74977	OT	גָּדִי	Gadi	12	2 Kings	15	14	2 Kings 15:14	204515
 E78706	OT	גָּזֵז	Gazez	13	1 Chronicles	2	46	1 Chronicles 2:46	392416
@@ -1392,11 +1392,11 @@ E78816	OT	חֲצַר סוּסִים	Hatsarsusim	13	1 Chronicles	4	31	1 Chronicle
 E73785	OT	חֲצַר סוּסָה	Hatsarsusa	6	Joshua	19	5	Joshua 19:5	123461
 E73168	OT	חֲצַר עֵינָן	Hazar-enan	4	Numbers	34	9	Numbers 34:9	91545
 E76447	OT	חֲצַר עֵינֹון	Hatsareynon	26	Ezekiel	47	17	Ezekiel 47:17	290046
-E73670	OT	חֲצַר שׁוּעָל	Hatsarsual	6	Joshua	15	28	Joshua 15:28	121874
+E73670	OT	חֲצַר שׁוּעָל	Hazar-shual	6	Joshua	15	28	Joshua 15:28	121874
 E70567	OT	חֲצַרְמָוֶת	Hazarmaveth	1	Genesis	10	26	Genesis 10:26	4890
 E78260	OT	חֲקוּפָא	Hakupha	15	Ezra	2	51	Ezra 2:51	378826
 E73140	OT	חֲרָדָה	Haradah	4	Numbers	33	24	Numbers 33:24	90969
-E73926	OT	חֲרֹשֶׁת הַגֹּויִם	Harosethagoyim	7	Judges	4	2	Judges 4:2	129419
+E73926	OT	חֲרֹשֶׁת הַגֹּויִם	Harosheth-hagoyim	7	Judges	4	2	Judges 4:2	129419
 E78535	OT	חֲרוּמַף	Harumaph	16	Nehemiah	3	10	Nehemiah 3:10	384446
 E78464	OT	חֲשַׁבְיָה	Hashabiah	13	1 Chronicles	6	45	1 Chronicles 6:45	394361
 E79127	OT	חֲשַׁבְיָהוּ	Hashabiah	13	1 Chronicles	25	3	1 Chronicles 25:3	403932
@@ -1895,7 +1895,7 @@ E76373	OT	כּוּב	Libya	26	Ezekiel	30	5	Ezekiel 30:5	279353
 E79088	OT	כּוּן	Cun	13	1 Chronicles	18	8	1 Chronicles 18:8	400926
 E70157;E70504	OT	כּוּשׁ	Cush	1	Genesis	2	13	Genesis 2:13	925
 E76078	OT	כּוּשִׁי	Cushi	24	Jeremiah	36	14	Jeremiah 36:14	254583
-E73906	OT	כּוּשַׁן רִשְׁעָתָיִם	Kusanrisatayim	7	Judges	3	8	Judges 3:8	128868
+E73906	OT	כּוּשַׁן רִשְׁעָתָיִם	Cushan-rishathaim	7	Judges	3	8	Judges 3:8	128868
 E76646	OT	כּוּשָׁן	Cushan	35	Habakkuk	3	7	Habakkuk 3:7	302887
 E75002	OT	כּוּת	Kuta	12	2 Kings	17	24	2 Kings 17:24	206093
 E71066	OT	לְאֻמִּים	Leummites	1	Genesis	25	3	Genesis 25:3	12470
@@ -1930,9 +1930,9 @@ E72770	OT	לָאֵל	Lael	4	Numbers	3	24	Numbers 3:24	71269
 E71037;E73196	OT	לָבָן	Laban	1	Genesis	24	29	Genesis 24:29	11658
 E78753	OT	לָהַד	Lahad	13	1 Chronicles	4	2	1 Chronicles 4:2	392832
 E73556	OT	לָכִישׁ	Lachish	6	Joshua	10	3	Joshua 10:3	118431
-E74462	OT	לֹא דְבָר	Lodebar	10	2 Samuel	9	4	2 Samuel 9:4	165049
+E74462	OT	לֹא דְבָר	Lo-debar	10	2 Samuel	9	4	2 Samuel 9:4	165049
 E76455	OT	לֹא עַמִּי	Loami	28	Hosea	1	9	Hosea 1:9	291083
-E76454	OT	לֹא רֻחָמָה	Loruhama	28	Hosea	1	6	Hosea 1:6	291031
+E76454	OT	לֹא רֻחָמָה	Lo-ruhamah	28	Hosea	1	6	Hosea 1:6	291031
 E78228	OT	לֹד	Lod	13	1 Chronicles	8	12	1 Chronicles 8:12	395700
 E78538	OT	לֹוחֵשׁ	Lohes	16	Nehemiah	3	12	Nehemiah 3:12	384479
 E70604	OT	לֹוט	Lot	1	Genesis	11	27	Genesis 11:27	5389
@@ -2025,7 +2025,7 @@ E73821	OT	מִשְׁאָל	Mishal	6	Joshua	19	26	Joshua 19:26	123738
 E79062	OT	מִשְׁמַנָּה	Mishmannah	13	1 Chronicles	12	10	1 Chronicles 12:10	397883
 E71078	OT	מִשְׁמָע	Mishma	1	Genesis	25	14	Genesis 25:14	12639
 E78958	OT	מִשְׁעָם	Misham	13	1 Chronicles	8	12	1 Chronicles 8:12	395691
-E73577	OT	מִשְׂרְפֹות מַיִם	Misrepotmayim	6	Joshua	11	8	Joshua 11:8	119615
+E73577	OT	מִשְׂרְפֹות מַיִם	Misrephoth-maim	6	Joshua	11	8	Joshua 11:8	119615
 E73144	OT	מִתְקָה	Mithkah	4	Numbers	33	28	Numbers 33:28	91001
 E78197	OT	מִתְרְדָת	Mithredath	15	Ezra	1	8	Ezra 1:8	378358
 E78522	OT	מֵאָה	Mea	16	Nehemiah	3	1	Nehemiah 3:1	384287
@@ -2087,7 +2087,7 @@ E73612	OT	מַעֲכָת	Maacath	6	Joshua	13	13	Joshua 13:13	120636
 E73631	OT	מַעֲלֵה אֲדֻמִּים	Maaleadumim	6	Joshua	15	7	Joshua 15:7	121525
 E74929	OT	מַעֲלֵה גוּר	Maalegur	12	2 Kings	9	27	2 Kings 9:27	200919
 E74010	OT	מַעֲלֵה הֶחָרֶס	Maalehehares	7	Judges	8	13	Judges 8:13	132423
-E73161	OT	מַעֲלֵה עַקְרַבִּים	Maaleaqrabim	4	Numbers	34	4	Numbers 34:4	91460
+E73161	OT	מַעֲלֵה עַקְרַבִּים	Maaleh-akrabbim	4	Numbers	34	4	Numbers 34:4	91460
 E73736	OT	מַעֲרָת	Maarath	6	Joshua	15	59	Joshua 15:59	122117
 E76000	OT	מַעֲשֵׂיָה	Maaseiah	15	Ezra	10	18	Ezra 10:18	383171
 E76070	OT	מַעֲשֵׂיָהוּ	Maaseiah	13	1 Chronicles	15	18	1 Chronicles 15:18	399355
@@ -2190,7 +2190,7 @@ E78593	OT	נֵיבַי	Bezai	16	Nehemiah	10	19	Nehemiah 10:19	388812
 E73797	OT	נֵעָה	Neah	6	Joshua	19	13	Joshua 19:13	123596
 E74247	OT	נֵר	Ner	9	1 Samuel	14	50	1 Samuel 14:50	149494
 E75007	OT	נֵרְגַל	Nergal	12	2 Kings	17	30	2 Kings 17:30	206266
-E76100	OT	נֵרְגַל שַׂר אֶצֶר	Neregalsaretser	24	Jeremiah	39	3	Jeremiah 39:3	256414
+E76100	OT	נֵרְגַל שַׂר אֶצֶר	Nergal-sharezer	24	Jeremiah	39	3	Jeremiah 39:3	256414
 E76058	OT	נֵרִיָּה	Neriah	24	Jeremiah	32	12	Jeremiah 32:12	251727
 E76079	OT	נֵרִיָּהוּ	Neriah	24	Jeremiah	36	14	Jeremiah 36:14	254604
 E73638	OT	נֶפְתֹּוחַ	Nephtoah	6	Joshua	15	9	Joshua 15:9	121589
@@ -2342,7 +2342,7 @@ E70708;E79124	OT	עִבְרִי	Hebrew	1	Genesis	14	13	Genesis 14:13	6450
 E76681	OT	עִדֹּו	Iddo	13	1 Chronicles	6	21	1 Chronicles 6:21	394140
 E74671;E78354	OT	עִדֹּוא	Iddo	11	1 Kings	4	14	1 Kings 4:14	179271
 E73154	OT	עִיִּים	Iyim	4	Numbers	33	45	Numbers 33:45	91193
-E72916	OT	עִיֵּי הָעֲבָרִים	Iyeyhaabarim	4	Numbers	21	11	Numbers 21:11	83363
+E72916	OT	עִיֵּי הָעֲבָרִים	Iye-abarim	4	Numbers	21	11	Numbers 21:11	83363
 E74813	OT	עִיֹּון	Ijon	11	1 Kings	15	20	1 Kings 15:20	188744
 E79015	OT	עִילַי	Ilai	13	1 Chronicles	11	29	1 Chronicles 11:29	397572
 E78887	OT	עִיר	Ir	13	1 Chronicles	7	12	1 Chronicles 7:12	395163
@@ -2363,8 +2363,8 @@ E78545	OT	עֵזֶר	Ezer	13	1 Chronicles	4	4	1 Chronicles 4:4	392855
 E71434;E73286	OT	עֵיבָל	Ebal	1	Genesis	36	23	Genesis 36:23	19908
 E74073	OT	עֵיטָם	Etam	7	Judges	15	8	Judges 15:8	136914
 E70553	OT	עֵילָם	Elam	1	Genesis	10	22	Genesis 10:22	4831
-E73744	OT	עֵין גֶּדִי	Eyngedi	6	Joshua	15	62	Joshua 15:62	122149
-E73685	OT	עֵין גַּנִּים	Eynganim	6	Joshua	15	34	Joshua 15:34	121921
+E73744	OT	עֵין גֶּדִי	En-gedi	6	Joshua	15	62	Joshua 15:62	122149
+E73685	OT	עֵין גַּנִּים	En-gannim	6	Joshua	15	34	Joshua 15:34	121921
 E73760	OT	עֵין דֹּור	Eyndor	6	Joshua	17	11	Joshua 17:11	122653
 E78519	OT	עֵין הַתַּנִּין	Eynhatanin	16	Nehemiah	2	13	Nehemiah 2:13	384035
 E73990	OT	עֵין חֲרֹד	Eynharod	7	Judges	7	1	Judges 7:1	131411
@@ -2372,8 +2372,8 @@ E73812	OT	עֵין חַדָּה	Eynhada	6	Joshua	19	21	Joshua 19:21	123676
 E73842	OT	עֵין חָצֹור	Eynhatsor	6	Joshua	19	37	Joshua 19:37	123919
 E70699	OT	עֵין מִשְׁפָּט	En-mishpat	1	Genesis	14	7	Genesis 14:7	6323
 E76439	OT	עֵין עֶגְלַיִם	Eyneglayim	26	Ezekiel	47	10	Ezekiel 47:10	289895
-E73680	OT	עֵין רִמֹּון	Ayinwerimon	6	Joshua	15	32	Joshua 15:32	121902
-E73633	OT	עֵין רֹגֵל	Eynrogel	6	Joshua	15	7	Joshua 15:7	121543
+E73680	OT	עֵין רִמֹּון	En-rimmon	6	Joshua	15	32	Joshua 15:32	121902
+E73633	OT	עֵין רֹגֵל	En-rogel	6	Joshua	15	7	Joshua 15:7	121543
 E73632	OT	עֵין שֶׁמֶשׁ	Eynsemes	6	Joshua	15	7	Joshua 15:7	121538
 E73756	OT	עֵין תַּפּוּחַ	Eyntappuah	6	Joshua	17	7	Joshua 17:7	122560
 E71523	OT	עֵינַיִם	Enaim	1	Genesis	38	14	Genesis 38:14	21078
@@ -2392,8 +2392,8 @@ E71130	OT	עֵשֶׂק	Esek	1	Genesis	26	20	Genesis 26:20	13365
 E71101	OT	עֵשָׂו	Esau	1	Genesis	25	25	Genesis 25:25	12823
 E73826	OT	עֶבְרֹן	Ebron	6	Joshua	19	28	Joshua 19:28	123773
 E74024	OT	עֶבֶד	Ebed	7	Judges	9	26	Judges 9:26	133411
-E76094	OT	עֶבֶד מֶלֶךְ	Ebedmelek	24	Jeremiah	38	7	Jeremiah 38:7	255777
-E75354	OT	עֶגְלַת שְׁלִשִׁיָּה	Eglatselisiya	23	Isaiah	15	5	Isaiah 15:5	217398
+E76094	OT	עֶבֶד מֶלֶךְ	Ebed-melech	24	Jeremiah	38	7	Jeremiah 38:7	255777
+E75354	OT	עֶגְלַת שְׁלִשִׁיָּה	Eglath-shelishiyah	23	Isaiah	15	5	Isaiah 15:5	217398
 E74395	OT	עֶגְלָה	Eglah	10	2 Samuel	3	5	2 Samuel 3:5	161759
 E73558;E73908	OT	עֶגְלֹון	Eglon	6	Joshua	10	3	Joshua 10:3	118436
 E75043	OT	עֶדֶן	Eden	12	2 Kings	19	12	2 Kings 19:12	207665
@@ -2403,7 +2403,7 @@ E78414;E78421	OT	עֶזְרָא	Ezra	15	Ezra	7	1	Ezra 7:1	380956
 E78788	OT	עֶזְרָה	Ezrah	13	1 Chronicles	4	17	1 Chronicles 4:17	393043
 E79191	OT	עֶפְרַיִן	Ephron	14	2 Chronicles	13	19	2 Chronicles 13:19	413421
 E71002;E73639	OT	עֶפְרֹון	Ephron	1	Genesis	23	8	Genesis 23:8	10865
-E73151	OT	עֶצְיֹון גֶּבֶר	Etsyongaber	4	Numbers	33	35	Numbers 33:35	91057
+E73151	OT	עֶצְיֹון גֶּבֶר	Ezion-geber	4	Numbers	33	35	Numbers 33:35	91057
 E73672	OT	עֶצֶם	Ezem	6	Joshua	15	29	Joshua 15:29	121884
 E73601	OT	עֶקְרֹון	Ekron	6	Joshua	13	3	Joshua 13:3	120406
 E74762	OT	עֶרֶב	Arab	11	1 Kings	10	15	1 Kings 10:15	184691
@@ -2445,7 +2445,7 @@ E71468	OT	עַלְוָה	Alvah	1	Genesis	36	40	Genesis 36:40	20132
 E71432	OT	עַלְוָן	Alvan	1	Genesis	36	23	Genesis 36:23	19904
 E78659	OT	עַלְיָן	Alvan	13	1 Chronicles	1	40	1 Chronicles 1:40	391659
 E73866	OT	עַלְמֹון	Almon	6	Joshua	21	18	Joshua 21:18	124761
-E73155	OT	עַלְמֹון דִּבְלָתָיְמָה	Almondiblatayema	4	Numbers	33	46	Numbers 33:46	91207
+E73155	OT	עַלְמֹון דִּבְלָתָיְמָה	Almon-diblathaim	4	Numbers	33	46	Numbers 33:46	91207
 E73820	OT	עַמְעָד	Amad	6	Joshua	19	26	Joshua 19:26	123736
 E71896	OT	עַמְרָם	Amram	2	Exodus	6	18	Exodus 6:18	31569
 E76456	OT	עַמִּי	Ami	28	Hosea	2	1	Hosea 2:1	291148
@@ -2491,7 +2491,7 @@ E77376	OT	עָרְפָּה	Orpah	8	Ruth	1	4	Ruth 1:4	355867
 E73705	OT	עָשָׁן	Ashan	6	Joshua	15	42	Joshua 15:42	121985
 E79144	OT	עָתְנִי	Othni	13	1 Chronicles	26	7	1 Chronicles 26:7	404371
 E73648	OT	עָתְנִיאֵל	Othniel	6	Joshua	15	17	Joshua 15:17	121748
-E74435	OT	עֹבֵד אֱדֹום	Obededom	10	2 Samuel	6	10	2 Samuel 6:10	163636
+E74435	OT	עֹבֵד אֱדֹום	Obed-edom	10	2 Samuel	6	10	2 Samuel 6:10	163636
 E76561	OT	עֹבַדְיָה	Obadiah	13	1 Chronicles	3	21	1 Chronicles 3:21	392762
 E74834	OT	עֹבַדְיָהוּ	Obadiah	11	1 Kings	18	3	1 Kings 18:3	190365
 E79195	OT	עֹדֵד	Oded	14	2 Chronicles	15	1	2 Chronicles 15:1	413816
@@ -2560,7 +2560,7 @@ E74434	OT	פֶּרֶץ עֻזָּה	Peretsuza	10	2 Samuel	6	8	2 Samuel 6:8	16359
 E78891	OT	פֶּרֶשׁ	Peresh	13	1 Chronicles	7	16	1 Chronicles 7:16	395223
 E72757	OT	פַּגְעִיאֵל	Pagiel	4	Numbers	1	13	Numbers 1:13	69749
 E71090	OT	פַּדָּן	Paddan	1	Genesis	48	7	Genesis 48:7	27424
-E78212	OT	פַּחַת מֹואָב	Pahatmoab	15	Ezra	2	6	Ezra 2:6	378488
+E78212	OT	פַּחַת מֹואָב	Pahath-moab	15	Ezra	2	6	Ezra 2:6	378488
 E72847;E74608	OT	פַּלְטִי	Palti	4	Numbers	13	9	Numbers 13:9	77946
 E73184	OT	פַּלְטִיאֵל	Paltiel	4	Numbers	34	26	Numbers 34:26	91778
 E71662	OT	פַּלּוּא	Pallu	1	Genesis	46	9	Genesis 46:9	26141
@@ -2585,10 +2585,10 @@ E71464	OT	פָּעוּ	Pau	1	Genesis	36	39	Genesis 36:39	20109
 E76332;E78066	OT	פָּרַס	Persia	14	2 Chronicles	36	20	2 Chronicles 36:20	426487
 E73767	OT	פָּרָה	Parah	6	Joshua	18	23	Joshua 18:23	123351
 E74672	OT	פָּרוּחַ	Paruah	11	1 Kings	4	17	1 Kings 4:17	179294
-E71597	OT	פֹּוטִי פֶרַע	Potipera	1	Genesis	41	45	Genesis 41:45	23177
+E71597	OT	פֹּוטִי פֶרַע	Potiphera	1	Genesis	41	45	Genesis 41:45	23177
 E71506	OT	פֹּוטִיפַר	Potiphar	1	Genesis	37	36	Genesis 37:36	20838
 E77608	OT	פֹּורָתָא	Poratha	17	Esther	9	8	Esther 9:8	369342
-E78275	OT	פֹּכֶרֶת הַצְּבָיִים	Pokerethatsebayim	15	Ezra	2	57	Ezra 2:57	378866
+E78275	OT	פֹּכֶרֶת הַצְּבָיִים	Pochereth-hazzebaim	15	Ezra	2	57	Ezra 2:57	378866
 E71674	OT	פֻּוָּה	Puvah	1	Genesis	46	13	Genesis 46:13	26202
 E73995	OT	פֻּרָה	Purah	7	Judges	7	10	Judges 7:10	131681
 E74037	OT	פּוּאָה	Puah	7	Judges	10	1	Judges 10:1	134106
@@ -2641,7 +2641,7 @@ E74202	OT	צֶלְצַח	Zelzah	9	1 Samuel	10	2	1 Samuel 10:2	146251
 E74633	OT	צֶלֶק	Zelek	10	2 Samuel	23	37	2 Samuel 23:37	175395
 E70901	OT	צֶמַח	Branch	38	Zechariah	3	8	Zechariah 3:8	305833
 E78764	OT	צֶרֶת	Zereth	13	1 Chronicles	4	7	1 Chronicles 4:7	392898
-E73615	OT	צֶרֶת הַשַּׁחַר	Tserethasahar	6	Joshua	13	19	Joshua 13:19	120722
+E73615	OT	צֶרֶת הַשַּׁחַר	Zereth-shahar	6	Joshua	13	19	Joshua 13:19	120722
 E76581	OT	צַאֲנָן	Zaanan	33	Micah	1	11	Micah 1:11	299734
 E74031;E74612	OT	צַלְמֹון	Zalmon	7	Judges	9	48	Judges 9:48	133875
 E73152	OT	צַלְמֹנָה	Zalmonah	4	Numbers	33	41	Numbers 33:41	91162
@@ -2651,7 +2651,7 @@ E74456	OT	צָדֹוק	Zadok	10	2 Samuel	8	17	2 Samuel 8:17	164932
 E76344	OT	צָחַר	Zohar	26	Ezekiel	27	18	Ezekiel 27:18	278093
 E78549	OT	צָלָף	Zalaph	16	Nehemiah	3	30	Nehemiah 3:30	384829
 E74921	OT	צָעִיר	Tsaira	12	2 Kings	8	21	2 Kings 8:21	200030
-E71595	OT	צָפְנַת פַּעְנֵחַ	Tsapenat-paneah	1	Genesis	41	45	Genesis 41:45	23170
+E71595	OT	צָפְנַת פַּעְנֵחַ	Zaphenath-paneah	1	Genesis	41	45	Genesis 41:45	23170
 E73623	OT	צָפֹון	Zaphon	6	Joshua	13	27	Joshua 13:27	120870
 E73682	OT	צָרְעָה	Zorah	6	Joshua	15	33	Joshua 15:33	121915
 E74832	OT	צָרְפַת	Zarephath	11	1 Kings	17	9	1 Kings 17:9	189951
@@ -2683,24 +2683,24 @@ E77256	OT	קְצִיעָה	Keziah	18	Job	42	14	Job 42:14	346880
 E73765	OT	קְצִיץ	Emek-keziz	6	Joshua	18	21	Joshua 18:21	123339
 E73663	OT	קְרִיֹּות	Kerioth	6	Joshua	15	25	Joshua 15:25	121858
 E73867	OT	קִבְצַיִם	Kibzaim	6	Joshua	21	22	Joshua 21:22	124821
-E72832	OT	קִבְרֹות הַתַּאֲוָה	Qibrothataawa	4	Numbers	11	34	Numbers 11:34	77568
+E72832	OT	קִבְרֹות הַתַּאֲוָה	Kibroth-hattaavah	4	Numbers	11	34	Numbers 11:34	77568
 E74507	OT	קִדְרֹון	Kidron	10	2 Samuel	15	23	2 Samuel 15:23	169419
 E73888	OT	קִטְרֹון	Kitron	7	Judges	1	30	Judges 1:30	128073
 E73655	OT	קִינָה	Kinah	6	Joshua	15	22	Joshua 15:22	121839
 E74990	OT	קִיר	Kir	12	2 Kings	16	9	2 Kings 16:9	205249
-E74888	OT	קִיר חֲרָשֶׂת	Qirharaset	12	2 Kings	3	25	2 Kings 3:25	196394
-E75375	OT	קִיר חֶרֶשׂ	Qirhares	23	Isaiah	16	11	Isaiah 16:11	217655
-E75351	OT	קִיר מֹואָב	Qirmoab	23	Isaiah	15	1	Isaiah 15:1	217334
+E74888	OT	קִיר חֲרָשֶׂת	Kir-hareseth	12	2 Kings	3	25	2 Kings 3:25	196394
+E75375	OT	קִיר חֶרֶשׂ	Kir-hareseth	23	Isaiah	16	11	Isaiah 16:11	217655
+E75351	OT	קִיר מֹואָב	Kir of Moab	23	Isaiah	15	1	Isaiah 15:1	217334
 E74188	OT	קִישׁ	Kish	9	1 Samuel	9	1	1 Samuel 9:1	145491
 E78866	OT	קִישִׁי	Kishi	13	1 Chronicles	6	44	1 Chronicles 6:44	394355
 E73932	OT	קִישֹׁון	Kishon	7	Judges	4	7	Judges 4:7	129524
 E73781	OT	קִרְיַת	Kiriath-jearim	6	Joshua	18	28	Joshua 18:28	123399
 E70996	OT	קִרְיַת אַרְבַּע	Kiriath-arba	1	Genesis	23	2	Genesis 23:2	10754
-E73739	OT	קִרְיַת בַּעַל	Qiryatbaal	6	Joshua	15	60	Joshua 15:60	122126
-E72966	OT	קִרְיַת חֻצֹות	Qiryathutsot	4	Numbers	22	39	Numbers 22:39	84648
+E73739	OT	קִרְיַת בַּעַל	Kiriath-baal	6	Joshua	15	60	Joshua 15:60	122126
+E72966	OT	קִרְיַת חֻצֹות	Kiriath-huzoth	4	Numbers	22	39	Numbers 22:39	84648
 E73549	OT	קִרְיַת יְעָרִים	Kiriath-jearim	6	Joshua	9	17	Joshua 9:17	118108
-E73646	OT	קִרְיַת סֵפֶר	Qiryatseper	6	Joshua	15	15	Joshua 15:15	121728
-E73714	OT	קִרְיַת סַנָּה	Qiryatsana	6	Joshua	15	49	Joshua 15:49	122048
+E73646	OT	קִרְיַת סֵפֶר	Kiriath-sepher	6	Joshua	15	15	Joshua 15:15	121728
+E73714	OT	קִרְיַת סַנָּה	Kiriath-sannah	6	Joshua	15	49	Joshua 15:49	122048
 E70694	OT	קִרְיָתָיִם	Kiriathaim	1	Genesis	14	5	Genesis 14:5	6304
 E73809	OT	קִשְׁיֹון	Kishion	6	Joshua	19	20	Joshua 19:20	123668
 E71085	OT	קֵדְמָה	Kedemah	1	Genesis	25	15	Genesis 25:15	12650
@@ -2709,7 +2709,7 @@ E70347	OT	קֵינָן	Kenan	1	Genesis	5	9	Genesis 5:9	2250
 E78242	OT	קֵירֹס	Keros	15	Ezra	2	44	Ezra 2:44	378782
 E78479	OT	קֵלָיָה	Kelaiah	15	Ezra	10	23	Ezra 10:23	383229
 E73595	OT	קֶדֶשׁ	Kedesh	6	Joshua	12	22	Joshua 12:22	120331
-E77257	OT	קֶרֶן הַפּוּךְ	Qerenhappuk	18	Job	42	14	Job 42:14	346885
+E77257	OT	קֶרֶן הַפּוּךְ	Keren-happuch	18	Job	42	14	Job 42:14	346885
 E73652	OT	קַבְצְאֵל	Kabzeel	6	Joshua	15	21	Joshua 15:21	121833
 E78232	OT	קַדְמִיאֵל	Kadmiel	15	Ezra	2	40	Ezra 2:40	378737
 E73800	OT	קַטָּת	Kattath	6	Joshua	19	15	Joshua 19:15	123611
@@ -2731,7 +2731,7 @@ E75117	OT	קָרֵחַ	Kareah	12	2 Kings	25	23	2 Kings 25:23	211877
 E77455	OT	קֹהֶלֶת	Qohelet	21	Ecclesiastes	12	9	Ecclesiastes 12:9	363416
 E76039	OT	קֹולָיָה	Kolaiah	16	Nehemiah	11	7	Nehemiah 11:7	389371
 E76299	OT	קֹועַ	Koa	26	Ezekiel	23	23	Ezekiel 23:23	276061
-E78283	OT	קֹוץ	Qots	13	1 Chronicles	4	8	1 Chronicles 4:8	392904
+E78283	OT	קֹוץ	Koz	13	1 Chronicles	4	8	1 Chronicles 4:8	392904
 E79004	OT	קֹורֵא	Kore	13	1 Chronicles	9	19	1 Chronicles 9:19	396277
 E71412	OT	קֹרַח	Korah	1	Genesis	36	5	Genesis 36:5	19607
 E79070	OT	קוּשָׁיָהוּ	Kushaiah	13	1 Chronicles	15	17	1 Chronicles 15:17	399335
@@ -3021,7 +3021,7 @@ E70675	OT	תִּדְעָל	Tidal	1	Genesis	14	1	Genesis 14:1	6226
 E78801	OT	תִּילֹון	Tilon	13	1 Chronicles	4	20	1 Chronicles 4:20	393113
 E78786	OT	תִּירְיָא	Tiria	13	1 Chronicles	4	16	1 Chronicles 4:16	393038
 E70491	OT	תִּירָס	Tiras	1	Genesis	10	2	Genesis 10:2	4569
-E78835	OT	תִּלְּגַת פִּלְנְאֶסֶר	Tilegatpilneeser	13	1 Chronicles	5	6	1 Chronicles 5:6	393535
+E78835	OT	תִּלְּגַת פִּלְנְאֶסֶר	Tiglath-pileser	13	1 Chronicles	5	6	1 Chronicles 5:6	393535
 E73900	OT	תִּמְנַת חֶרֶס	Timnatheres	7	Judges	2	9	Judges 2:9	128383
 E73861	OT	תִּמְנַת סֶרַח	Timnatserah	6	Joshua	19	50	Joshua 19:50	124083
 E71519	OT	תִּמְנָה	Timnah	1	Genesis	38	12	Genesis 38:12	21047

@@ -63,6 +63,30 @@ Building on v3, [`v4_fixes/`](v4_fixes/) resolves **30 OT lexemes** where missin
 
 ---
 
+## 🛠️ v5 fixes — NT raw-Greek fallback spellings & TC corrections (2026-12-21)
+
+Building on v4, [`v5_fixes/`](v5_fixes/) resolves **22 NT lexemes** (`557` cell edits) that carried raw-Greek fallback spellings (`Stephanos` → `Stephen`, `Galilaios` → `Galilean`, `Smurna` → `Smyrna`, `Klemes` → `Clement`, `Mura` → `Myra`, `Bariesous` → `Bar-Jesus`, `Barionas` → `Bar-Jonah`, `Apsinthos` → `Wormwood`, `Rebekka` → `Rebekah`, etc.) plus critical TC fixes (`Βλάστος` `推羅` → **`伯拉士都`**, `ζηλωτής` `西門` → **`奮銳黨`**, `Σαμαρεῖτις` `撒馬利亞女人` → **`撒瑪利亞女人`**, `Ἑλληνιστής` → **`說希臘話的猶太人`**).
+
+- Full narrative & table: [`v5_fixes/README.md`](v5_fixes/README.md)
+- Cell-by-cell audit trail (`557` edits): [`v5_fixes/fixes_log.tsv`](v5_fixes/fixes_log.tsv)
+- Notice to translation agents: [`10_translation_agent_v5_fixes_notice.md`](10_translation_agent_v5_fixes_notice.md)
+- Recommended deliverable: **`word_name_map_master_v5.tsv`** (`38,537 × 24`; also synced to `v4`, `v3`, `rebuild_v2`, `rebuild_v1`, and `v3_additional_features/`).
+
+---
+
+## 🛠️ v6 fixes — 56 OT fused / ETCBC-fallback spellings & 2 TC bugs (2026-12-21)
+
+Building on v5, [`v6_fixes/`](v6_fixes/) resolves **`56` OT lexemes** (`1,484` cell edits): `54` fused/ETCBC-fallback English spellings (`Ben-hadad`, `Obed-edom`, `Beth-horon`, `En-gedi`, `Ezion-geber`, `Kibroth-hattaavah`, `Baal-peor`, `Cushan-rishathaim`, `Potiphera`, `Nergal-sharezer`, `Lo-ruhamah`, `Zaphenath-paneah`, etc.) plus `2` TC bugs (`אַשְׁבֵּעַ` `伯亚实比` → **`伯亞實比`**, `בַּעַל פְּעֹור` `巴力` → **`巴力‧毗珥`**).
+
+- Full summary: [`v6_fixes/README.md`](v6_fixes/README.md)
+- Cell-by-cell audit trail (`1,484` edits): [`v6_fixes/fixes_log.tsv`](v6_fixes/fixes_log.tsv)
+- Notice to translation agents: [`11_translation_agent_v6_fixes_notice.md`](11_translation_agent_v6_fixes_notice.md)
+- Recommended deliverable: **`word_name_map_master_v6.tsv`** (`38,537 × 24`; also synced to `v5`, `v4`, `v3`, `rebuild_v2`, `rebuild_v1`, `v3_additional_features/`, and `27_Translation_HebrewOT_GreekNT_Grok/sources/`).
+
+**Published**: download `word_name_map_master_v6.tsv` from the GitHub release **[v6.0](https://github.com/accordbible/bible-names/releases/tag/v6.0)** (2026-12-21) — same file as here, published so translation pipelines can pin to a release instead of the working tree.
+
+---
+
 ## Issues Report: `translators_notes/names_master.tsv`
 
 > **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) / [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.

@@ -283,7 +283,7 @@ E78413	OT	אַרְתַּחְשַׁסְתְּא	Artaxerxes	ʾrtḥšstʾ	hebrew
 E78303	OT	אַרְתַּחְשַׁשְׂתְּא	Artaxerxes	ʾrtḥšštʾ	hebrew
 E78293	OT	אַרְתַּחְשַׁשְׂתָּא	Artaxerxes	ʾrtḥšštʾ	hebrew
 E71695	OT	אַשְׁבֵּל	Ashbel	ʾšbl	hebrew
-E78806	OT	אַשְׁבֵּעַ	Asbea	ʾšbʿ	hebrew
+E78806	OT	אַשְׁבֵּעַ	Ashbea	ʾšbʿ	hebrew
 E73583	OT	אַשְׁדֹּוד	Ashdod	ʾšdwd	hebrew
 E78675	OT	אַשְׁחוּר	Ashhur	ʾšḥwr	hebrew
 E70492	OT	אַשְׁכֲּנַז	Ashkenaz	ʾšknz	hebrew
@@ -294,7 +294,7 @@ E70161	OT	אַשּׁוּר	Assyria	ʾšwr	hebrew
 E71064	OT	אַשּׁוּרִים	Asshurites	ʾšwrym	hebrew
 E73049	OT	אַשְׂרִיאֵל	Asriel	ʾšryʾl	hebrew
 E74542	OT	אָבֵל	Abel	ʾbl	hebrew
-E74814	OT	אָבֵל בֵּית מַעֲכָה	Abelbeytmaaka	ʾbl byt mʿkh	hebrew
+E74814	OT	אָבֵל בֵּית מַעֲכָה	Abel-beth-maacah	ʾbl byt mʿkh	hebrew
 E73157	OT	אָבֵל הַשִּׁטִּים	Abel-shittim	ʾbl hšṭym	hebrew
 E74044	OT	אָבֵל כְּרָמִים	Abelkeramim	ʾbl krmym	hebrew
 E74000	OT	אָבֵל מְחֹולָה	Abelmehola	ʾbl mḥwlh	hebrew
@@ -365,7 +365,7 @@ E73620	OT	בְּטֹנִים	Betonim	bṭnym	hebrew
 E74191	OT	בְּכֹורַת	Becorath	bkwrt	hebrew
 E78591	OT	בְּנִינוּ	Beninu	bnynw	hebrew
 E73855	OT	בְּנֵי בְרַק	Beneyberaq	bny brq	hebrew
-E73147	OT	בְּנֵי יַעֲקָן	Beneyyaaqan	bny yʿqn	hebrew
+E73147	OT	בְּנֵי יַעֲקָן	Bene-jaakan	bny yʿqn	hebrew
 E74547	OT	בְּנָיָה	Benaiah	bnyh	hebrew
 E74458	OT	בְּנָיָהוּ	Benaiah	bnyhw	hebrew
 E78526	OT	בְּסֹודְיָה	Besodeya	bswdyh	hebrew
@@ -409,45 +409,45 @@ E78215	OT	בֵּבַי	Bebai	bby	hebrew
 E78504	OT	בֵּדְיָה	Bedeiah	bdyh	hebrew
 E70623	OT	בֵּית אֵל	Bethel	byt ʾl	hebrew
 E76494	OT	בֵּית אַרְבֵאל	Beytarebel	byt ʾrbʾl	hebrew
-E73530	OT	בֵּית אָוֶן	Beytawen	byt ʾwn	hebrew
+E73530	OT	בֵּית אָוֶן	Beth-aven	byt ʾwn	hebrew
 E78817	OT	בֵּית בִּרְאִי	Beytbiri	byt brʾy	hebrew
 E73613	OT	בֵּית בַּעַל מְעֹון	Beytbaalmeon	byt bʿl mʿwn	hebrew
-E74002	OT	בֵּית בָּרָה	Beytbara	byt brh	hebrew
+E74002	OT	בֵּית בָּרָה	Beth-barah	byt brh	hebrew
 E78718	OT	בֵּית גָּדֵר	Beytgader	byt gdr	hebrew
 E76133	OT	בֵּית גָּמוּל	Beytgamul	byt gmwl	hebrew
 E76132	OT	בֵּית דִּבְלָתָיִם	Beytdiblatayim	byt dbltym	hebrew
-E73702	OT	בֵּית דָּגֹון	Beytdagon	byt dgwn	hebrew
+E73702	OT	בֵּית דָּגֹון	Beth-dagon	byt dgwn	hebrew
 E78646	OT	בֵּית הַגִּלְגָּל	Beythagilgal	byt hglgl	hebrew
 E74928	OT	בֵּית הַגָּן	Beythagan	byt hgn	hebrew
-E73156	OT	בֵּית הַיְשִׁמֹות	Beythaysimot	byt hyšmwt	hebrew
-E75895	OT	בֵּית הַכֶּרֶם	Beythakarem	byt hkrm	hebrew
+E73156	OT	בֵּית הַיְשִׁמֹות	Beth-jeshimoth	byt hyšmwt	hebrew
+E75895	OT	בֵּית הַכֶּרֶם	Beth-hakkerem	byt hkrm	hebrew
 E73784	OT	בֵּית הַמַּרְכָּבֹות	Beythamarkabot	byt hmrkbwt	hebrew
 E73998	OT	בֵּית הַשִּׁטָּה	Beythasitta	byt hšṭh	hebrew
 E76582	OT	בֵּית הָאֵצֶל	Beythaetsel	byt hʾṣl	hebrew
-E73629	OT	בֵּית הָעֲרָבָה	Beythaaraba	byt hʿrbh	hebrew
+E73629	OT	בֵּית הָעֲרָבָה	Beth-arabah	byt hʿrbh	hebrew
 E73823	OT	בֵּית הָעֵמֶק	Beythaemeq	byt hʿmq	hebrew
 E73622	OT	בֵּית הָרָם	Beythorom	byt hrm	hebrew
 E73123	OT	בֵּית הָרָן	Beytharan	byt hrn	hebrew
-E73628	OT	בֵּית חָגְלָה	Beythogla	byt ḥglh	hebrew
+E73628	OT	בֵּית חָגְלָה	Beth-hoglah	byt ḥglh	hebrew
 E74663	OT	בֵּית חָנָן	Beythanans	byt ḥnn	hebrew
-E73560	OT	בֵּית חֹורֹון	Beythoron	byt ḥwrwn	hebrew
+E73560	OT	בֵּית חֹורֹון	Beth-horon	byt ḥwrwn	hebrew
 E74181	OT	בֵּית כָּר	Beytkar	byt kr	hebrew
 E73786	OT	בֵּית לְבָאֹות	Beytlebaot	byt lbʾwt	hebrew
 E71402	OT	בֵּית לֶחֶם	Bethlehem	byt lḥm	hebrew
 E76134	OT	בֵּית מְעֹון	Beytmeon	byt mʿwn	hebrew
 E78815	OT	בֵּית מַרְכָּבֹות	Beytmarkabot	byt mrkbwt	hebrew
-E73122	OT	בֵּית נִמְרָה	Beytnimra	byt nmrh	hebrew
-E73846	OT	בֵּית עֲנָת	Beytanat	byt ʿnt	hebrew
+E73122	OT	בֵּית נִמְרָה	Beth-nimrah	byt nmrh	hebrew
+E73846	OT	בֵּית עֲנָת	Beth-anath	byt ʿnt	hebrew
 E73737	OT	בֵּית עֲנֹות	Beytanot	byt ʿnwt	hebrew
 E74935	OT	בֵּית עֵקֶד	Beyteqed	byt ʿqd	hebrew
 E74934	OT	בֵּית עֵקֶד הָרֹעִים	Beyteqedharoim	byt ʿqd hrʿym	hebrew
 E76528	OT	בֵּית עֶדֶן	Beyteden	byt ʿdn	hebrew
 E78568	OT	בֵּית עַזְמָוֶת	Beytazmawet	byt ʿzmwt	hebrew
 E73240	OT	בֵּית פְּעֹור	Beth Peor	byt pʿwr	hebrew
-E73669	OT	בֵּית פֶּלֶט	Beytpalet	byt plṭ	hebrew
+E73669	OT	בֵּית פֶּלֶט	Beth-pelet	byt plṭ	hebrew
 E73813	OT	בֵּית פַּצֵּץ	Beytpatsets	byt pṣṣ	hebrew
-E73734	OT	בֵּית צוּר	Beyttsur	byt ṣwr	hebrew
-E74101	OT	בֵּית רְחֹוב	Beytrehob	byt rḥwb	hebrew
+E73734	OT	בֵּית צוּר	Beth-zur	byt ṣwr	hebrew
+E74101	OT	בֵּית רְחֹוב	Beth-rehob	byt rḥwb	hebrew
 E73757	OT	בֵּית שְׁאָן	Beth-shean	byt šʾn	hebrew
 E73643	OT	בֵּית שֶׁמֶשׁ	Beth-shemesh	byt šmš	hebrew
 E73723	OT	בֵּית תַּפּוּחַ	Beyttappuah	byt tpwḥ	hebrew
@@ -467,7 +467,7 @@ E74449	OT	בֶּטַח	Betah	bṭḥ	hebrew
 E71694	OT	בֶּכֶר	Becher	bkr	hebrew
 E70682;E71448	OT	בֶּלַע	Bela	blʿ	hebrew
 E71400	OT	בֶּן אֹונִי	Ben-oni	bn ʾwny	hebrew
-E74810	OT	בֶּן הֲדַד	Benhadad	bn hdd	hebrew
+E74810	OT	בֶּן הֲדַד	Ben-hadad	bn hdd	hebrew
 E73634	OT	בֶּן הִנֹּם	Ben-hinnom	bn hnm	hebrew
 E78803	OT	בֶּן זֹוחֵת	Benzohet	bn zwḥt	hebrew
 E79198	OT	בֶּן חַיִל	Benhayil	bn ḥyl	hebrew
@@ -498,9 +498,9 @@ E77454	OT	בַּעַל הָמֹון	Baalhamon	bʿl hmwn	hebrew
 E73905	OT	בַּעַל חֶרְמֹון	Baalhermon	bʿl ḥrmwn	hebrew
 E71461	OT	בַּעַל חָנָן	Baal-hanan	bʿl ḥnn	hebrew
 E74491	OT	בַּעַל חָצֹור	Baalhatsor	bʿl ḥṣwr	hebrew
-E73124	OT	בַּעַל מְעֹון	Baalmeon	bʿl mʿwn	hebrew
-E72999	OT	בַּעַל פְּעֹור	Baalpeor	bʿl pʿwr	hebrew
-E74422	OT	בַּעַל פְּרָצִים	Baalperatsim	bʿl prṣym	hebrew
+E73124	OT	בַּעַל מְעֹון	Baal-meon	bʿl mʿwn	hebrew
+E72999	OT	בַּעַל פְּעֹור	Baal-peor	bʿl pʿwr	hebrew
+E74422	OT	בַּעַל פְּרָצִים	Baal-perazim	bʿl prṣym	hebrew
 E72023	OT	בַּעַל צְפֹן	Baal-zephon	bʿl ṣpn	hebrew
 E74899	OT	בַּעַל שָׁלִשָׁה	Baalsalisa	bʿl šlšh	hebrew
 E74114	OT	בַּעַל תָּמָר	Baaltamar	bʿl tmr	hebrew
@@ -586,7 +586,7 @@ E78587	OT	גִּנְּתֹון	Ginnethon	gntwn	hebrew
 E78622	OT	גִּשְׁפָּא	Gishpa	gšpʾ	hebrew
 E74408	OT	גִּתַּיִם	Gittaim	gtym	hebrew
 E75290	OT	גֵּבִים	Gebim	gbym	hebrew
-E74453	OT	גֵּיא מֶלַח	Geymelah	gyʾ mlḥ	hebrew
+E74453	OT	גֵּיא מֶלַח	Valley of Salt	gyʾ mlḥ	hebrew
 E74892	OT	גֵּיחֲזִי	Gehazi	gyḥzy	hebrew
 E78709	OT	גֵּישָׁן	Geshan	gyšn	hebrew
 E71669	OT	גֵּרְשֹׁון	Gershon	gršwn	hebrew
@@ -616,7 +616,7 @@ E73882	OT	גַּעַשׁ	Gaash	gʿš	hebrew
 E78558	OT	גַּשְׁמוּ	Geshem	gšmw	hebrew
 E73582	OT	גַּת	Gath	gt	hebrew
 E74967	OT	גַּת הַחֵפֶר	Gathaheper	gt hḥpr	hebrew
-E73856	OT	גַּת רִמֹּון	Gatrimon	gt rmwn	hebrew
+E73856	OT	גַּת רִמֹּון	Gath-rimmon	gt rmwn	hebrew
 E71229	OT	גָּד	Gad	gd	hebrew
 E74977	OT	גָּדִי	Gadi	gdy	hebrew
 E78706	OT	גָּזֵז	Gazez	gzz	hebrew
@@ -825,11 +825,11 @@ E78816	OT	חֲצַר סוּסִים	Hatsarsusim	ḥṣr swsym	hebrew
 E73785	OT	חֲצַר סוּסָה	Hatsarsusa	ḥṣr swsh	hebrew
 E73168	OT	חֲצַר עֵינָן	Hazar-enan	ḥṣr ʿynn	hebrew
 E76447	OT	חֲצַר עֵינֹון	Hatsareynon	ḥṣr ʿynwn	hebrew
-E73670	OT	חֲצַר שׁוּעָל	Hatsarsual	ḥṣr šwʿl	hebrew
+E73670	OT	חֲצַר שׁוּעָל	Hazar-shual	ḥṣr šwʿl	hebrew
 E70567	OT	חֲצַרְמָוֶת	Hazarmaveth	ḥṣrmwt	hebrew
 E78260	OT	חֲקוּפָא	Hakupha	ḥqwpʾ	hebrew
 E73140	OT	חֲרָדָה	Haradah	ḥrdh	hebrew
-E73926	OT	חֲרֹשֶׁת הַגֹּויִם	Harosethagoyim	ḥršt hgwym	hebrew
+E73926	OT	חֲרֹשֶׁת הַגֹּויִם	Harosheth-hagoyim	ḥršt hgwym	hebrew
 E78535	OT	חֲרוּמַף	Harumaph	ḥrwmp	hebrew
 E78464	OT	חֲשַׁבְיָה	Hashabiah	ḥšbyh	hebrew
 E79127	OT	חֲשַׁבְיָהוּ	Hashabiah	ḥšbyhw	hebrew
@@ -1328,7 +1328,7 @@ E76373	OT	כּוּב	Libya	kwb	hebrew
 E79088	OT	כּוּן	Cun	kwn	hebrew
 E70157;E70504	OT	כּוּשׁ	Cush	kwš	hebrew
 E76078	OT	כּוּשִׁי	Cushi	kwšy	hebrew
-E73906	OT	כּוּשַׁן רִשְׁעָתָיִם	Kusanrisatayim	kwšn ršʿtym	hebrew
+E73906	OT	כּוּשַׁן רִשְׁעָתָיִם	Cushan-rishathaim	kwšn ršʿtym	hebrew
 E76646	OT	כּוּשָׁן	Cushan	kwšn	hebrew
 E75002	OT	כּוּת	Kuta	kwt	hebrew
 E71066	OT	לְאֻמִּים	Leummites	lʾmym	hebrew
@@ -1363,9 +1363,9 @@ E72770	OT	לָאֵל	Lael	lʾl	hebrew
 E71037;E73196	OT	לָבָן	Laban	lbn	hebrew
 E78753	OT	לָהַד	Lahad	lhd	hebrew
 E73556	OT	לָכִישׁ	Lachish	lkyš	hebrew
-E74462	OT	לֹא דְבָר	Lodebar	lʾ dbr	hebrew
+E74462	OT	לֹא דְבָר	Lo-debar	lʾ dbr	hebrew
 E76455	OT	לֹא עַמִּי	Loami	lʾ ʿmy	hebrew
-E76454	OT	לֹא רֻחָמָה	Loruhama	lʾ rḥmh	hebrew
+E76454	OT	לֹא רֻחָמָה	Lo-ruhamah	lʾ rḥmh	hebrew
 E78228	OT	לֹד	Lod	ld	hebrew
 E78538	OT	לֹוחֵשׁ	Lohes	lwḥš	hebrew
 E70604	OT	לֹוט	Lot	lwṭ	hebrew
@@ -1458,7 +1458,7 @@ E73821	OT	מִשְׁאָל	Mishal	mšʾl	hebrew
 E79062	OT	מִשְׁמַנָּה	Mishmannah	mšmnh	hebrew
 E71078	OT	מִשְׁמָע	Mishma	mšmʿ	hebrew
 E78958	OT	מִשְׁעָם	Misham	mšʿm	hebrew
-E73577	OT	מִשְׂרְפֹות מַיִם	Misrepotmayim	mšrpwt mym	hebrew
+E73577	OT	מִשְׂרְפֹות מַיִם	Misrephoth-maim	mšrpwt mym	hebrew
 E73144	OT	מִתְקָה	Mithkah	mtqh	hebrew
 E78197	OT	מִתְרְדָת	Mithredath	mtrdt	hebrew
 E78522	OT	מֵאָה	Mea	mʾh	hebrew
@@ -1520,7 +1520,7 @@ E73612	OT	מַעֲכָת	Maacath	mʿkt	hebrew
 E73631	OT	מַעֲלֵה אֲדֻמִּים	Maaleadumim	mʿlh ʾdmym	hebrew
 E74929	OT	מַעֲלֵה גוּר	Maalegur	mʿlh gwr	hebrew
 E74010	OT	מַעֲלֵה הֶחָרֶס	Maalehehares	mʿlh hḥrs	hebrew
-E73161	OT	מַעֲלֵה עַקְרַבִּים	Maaleaqrabim	mʿlh ʿqrbym	hebrew
+E73161	OT	מַעֲלֵה עַקְרַבִּים	Maaleh-akrabbim	mʿlh ʿqrbym	hebrew
 E73736	OT	מַעֲרָת	Maarath	mʿrt	hebrew
 E76000	OT	מַעֲשֵׂיָה	Maaseiah	mʿšyh	hebrew
 E76070	OT	מַעֲשֵׂיָהוּ	Maaseiah	mʿšyhw	hebrew
@@ -1623,7 +1623,7 @@ E78593	OT	נֵיבַי	Bezai	nyby	hebrew
 E73797	OT	נֵעָה	Neah	nʿh	hebrew
 E74247	OT	נֵר	Ner	nr	hebrew
 E75007	OT	נֵרְגַל	Nergal	nrgl	hebrew
-E76100	OT	נֵרְגַל שַׂר אֶצֶר	Neregalsaretser	nrgl šr ʾṣr	hebrew
+E76100	OT	נֵרְגַל שַׂר אֶצֶר	Nergal-sharezer	nrgl šr ʾṣr	hebrew
 E76058	OT	נֵרִיָּה	Neriah	nryh	hebrew
 E76079	OT	נֵרִיָּהוּ	Neriah	nryhw	hebrew
 E73638	OT	נֶפְתֹּוחַ	Nephtoah	nptwḥ	hebrew
@@ -1775,7 +1775,7 @@ E70708;E79124	OT	עִבְרִי	Hebrew	ʿbry	hebrew
 E76681	OT	עִדֹּו	Iddo	ʿdw	hebrew
 E74671;E78354	OT	עִדֹּוא	Iddo	ʿdwʾ	hebrew
 E73154	OT	עִיִּים	Iyim	ʿyym	hebrew
-E72916	OT	עִיֵּי הָעֲבָרִים	Iyeyhaabarim	ʿyy hʿbrym	hebrew
+E72916	OT	עִיֵּי הָעֲבָרִים	Iye-abarim	ʿyy hʿbrym	hebrew
 E74813	OT	עִיֹּון	Ijon	ʿywn	hebrew
 E79015	OT	עִילַי	Ilai	ʿyly	hebrew
 E78887	OT	עִיר	Ir	ʿyr	hebrew
@@ -1796,8 +1796,8 @@ E78545	OT	עֵזֶר	Ezer	ʿzr	hebrew
 E71434;E73286	OT	עֵיבָל	Ebal	ʿybl	hebrew
 E74073	OT	עֵיטָם	Etam	ʿyṭm	hebrew
 E70553	OT	עֵילָם	Elam	ʿylm	hebrew
-E73744	OT	עֵין גֶּדִי	Eyngedi	ʿyn gdy	hebrew
-E73685	OT	עֵין גַּנִּים	Eynganim	ʿyn gnym	hebrew
+E73744	OT	עֵין גֶּדִי	En-gedi	ʿyn gdy	hebrew
+E73685	OT	עֵין גַּנִּים	En-gannim	ʿyn gnym	hebrew
 E73760	OT	עֵין דֹּור	Eyndor	ʿyn dwr	hebrew
 E78519	OT	עֵין הַתַּנִּין	Eynhatanin	ʿyn htnyn	hebrew
 E73990	OT	עֵין חֲרֹד	Eynharod	ʿyn ḥrd	hebrew
@@ -1805,8 +1805,8 @@ E73812	OT	עֵין חַדָּה	Eynhada	ʿyn ḥdh	hebrew
 E73842	OT	עֵין חָצֹור	Eynhatsor	ʿyn ḥṣwr	hebrew
 E70699	OT	עֵין מִשְׁפָּט	En-mishpat	ʿyn mšpṭ	hebrew
 E76439	OT	עֵין עֶגְלַיִם	Eyneglayim	ʿyn ʿglym	hebrew
-E73680	OT	עֵין רִמֹּון	Ayinwerimon	ʿyn rmwn	hebrew
-E73633	OT	עֵין רֹגֵל	Eynrogel	ʿyn rgl	hebrew
+E73680	OT	עֵין רִמֹּון	En-rimmon	ʿyn rmwn	hebrew
+E73633	OT	עֵין רֹגֵל	En-rogel	ʿyn rgl	hebrew
 E73632	OT	עֵין שֶׁמֶשׁ	Eynsemes	ʿyn šmš	hebrew
 E73756	OT	עֵין תַּפּוּחַ	Eyntappuah	ʿyn tpwḥ	hebrew
 E71523	OT	עֵינַיִם	Enaim	ʿynym	hebrew
@@ -1825,8 +1825,8 @@ E71130	OT	עֵשֶׂק	Esek	ʿšq	hebrew
 E71101	OT	עֵשָׂו	Esau	ʿšw	hebrew
 E73826	OT	עֶבְרֹן	Ebron	ʿbrn	hebrew
 E74024	OT	עֶבֶד	Ebed	ʿbd	hebrew
-E76094	OT	עֶבֶד מֶלֶךְ	Ebedmelek	ʿbd mlk	hebrew
-E75354	OT	עֶגְלַת שְׁלִשִׁיָּה	Eglatselisiya	ʿglt šlšyh	hebrew
+E76094	OT	עֶבֶד מֶלֶךְ	Ebed-melech	ʿbd mlk	hebrew
+E75354	OT	עֶגְלַת שְׁלִשִׁיָּה	Eglath-shelishiyah	ʿglt šlšyh	hebrew
 E74395	OT	עֶגְלָה	Eglah	ʿglh	hebrew
 E73558;E73908	OT	עֶגְלֹון	Eglon	ʿglwn	hebrew
 E75043	OT	עֶדֶן	Eden	ʿdn	hebrew
@@ -1836,7 +1836,7 @@ E78414;E78421	OT	עֶזְרָא	Ezra	ʿzrʾ	hebrew
 E78788	OT	עֶזְרָה	Ezrah	ʿzrh	hebrew
 E79191	OT	עֶפְרַיִן	Ephron	ʿpryn	hebrew
 E71002;E73639	OT	עֶפְרֹון	Ephron	ʿprwn	hebrew
-E73151	OT	עֶצְיֹון גֶּבֶר	Etsyongaber	ʿṣywn gbr	hebrew
+E73151	OT	עֶצְיֹון גֶּבֶר	Ezion-geber	ʿṣywn gbr	hebrew
 E73672	OT	עֶצֶם	Ezem	ʿṣm	hebrew
 E73601	OT	עֶקְרֹון	Ekron	ʿqrwn	hebrew
 E74762	OT	עֶרֶב	Arab	ʿrb	hebrew
@@ -1878,7 +1878,7 @@ E71468	OT	עַלְוָה	Alvah	ʿlwh	hebrew
 E71432	OT	עַלְוָן	Alvan	ʿlwn	hebrew
 E78659	OT	עַלְיָן	Alvan	ʿlyn	hebrew
 E73866	OT	עַלְמֹון	Almon	ʿlmwn	hebrew
-E73155	OT	עַלְמֹון דִּבְלָתָיְמָה	Almondiblatayema	ʿlmwn dbltymh	hebrew
+E73155	OT	עַלְמֹון דִּבְלָתָיְמָה	Almon-diblathaim	ʿlmwn dbltymh	hebrew
 E73820	OT	עַמְעָד	Amad	ʿmʿd	hebrew
 E71896	OT	עַמְרָם	Amram	ʿmrm	hebrew
 E76456	OT	עַמִּי	Ami	ʿmy	hebrew
@@ -1924,7 +1924,7 @@ E77376	OT	עָרְפָּה	Orpah	ʿrph	hebrew
 E73705	OT	עָשָׁן	Ashan	ʿšn	hebrew
 E79144	OT	עָתְנִי	Othni	ʿtny	hebrew
 E73648	OT	עָתְנִיאֵל	Othniel	ʿtnyʾl	hebrew
-E74435	OT	עֹבֵד אֱדֹום	Obededom	ʿbd ʾdwm	hebrew
+E74435	OT	עֹבֵד אֱדֹום	Obed-edom	ʿbd ʾdwm	hebrew
 E76561	OT	עֹבַדְיָה	Obadiah	ʿbdyh	hebrew
 E74834	OT	עֹבַדְיָהוּ	Obadiah	ʿbdyhw	hebrew
 E79195	OT	עֹדֵד	Oded	ʿdd	hebrew
@@ -1993,7 +1993,7 @@ E74434	OT	פֶּרֶץ עֻזָּה	Peretsuza	prṣ ʿzh	hebrew
 E78891	OT	פֶּרֶשׁ	Peresh	prš	hebrew
 E72757	OT	פַּגְעִיאֵל	Pagiel	pgʿyʾl	hebrew
 E71090	OT	פַּדָּן	Paddan	pdn	hebrew
-E78212	OT	פַּחַת מֹואָב	Pahatmoab	pḥt mwʾb	hebrew
+E78212	OT	פַּחַת מֹואָב	Pahath-moab	pḥt mwʾb	hebrew
 E72847;E74608	OT	פַּלְטִי	Palti	plṭy	hebrew
 E73184	OT	פַּלְטִיאֵל	Paltiel	plṭyʾl	hebrew
 E71662	OT	פַּלּוּא	Pallu	plwʾ	hebrew
@@ -2018,10 +2018,10 @@ E71464	OT	פָּעוּ	Pau	pʿw	hebrew
 E76332;E78066	OT	פָּרַס	Persia	prs	hebrew
 E73767	OT	פָּרָה	Parah	prh	hebrew
 E74672	OT	פָּרוּחַ	Paruah	prwḥ	hebrew
-E71597	OT	פֹּוטִי פֶרַע	Potipera	pwṭy prʿ	hebrew
+E71597	OT	פֹּוטִי פֶרַע	Potiphera	pwṭy prʿ	hebrew
 E71506	OT	פֹּוטִיפַר	Potiphar	pwṭypr	hebrew
 E77608	OT	פֹּורָתָא	Poratha	pwrtʾ	hebrew
-E78275	OT	פֹּכֶרֶת הַצְּבָיִים	Pokerethatsebayim	pkrt hṣbyym	hebrew
+E78275	OT	פֹּכֶרֶת הַצְּבָיִים	Pochereth-hazzebaim	pkrt hṣbyym	hebrew
 E71674	OT	פֻּוָּה	Puvah	pwh	hebrew
 E73995	OT	פֻּרָה	Purah	prh	hebrew
 E74037	OT	פּוּאָה	Puah	pwʾh	hebrew
@@ -2074,7 +2074,7 @@ E74202	OT	צֶלְצַח	Zelzah	ṣlṣḥ	hebrew
 E74633	OT	צֶלֶק	Zelek	ṣlq	hebrew
 E70901	OT	צֶמַח	Branch	ṣmḥ	hebrew
 E78764	OT	צֶרֶת	Zereth	ṣrt	hebrew
-E73615	OT	צֶרֶת הַשַּׁחַר	Tserethasahar	ṣrt hšḥr	hebrew
+E73615	OT	צֶרֶת הַשַּׁחַר	Zereth-shahar	ṣrt hšḥr	hebrew
 E76581	OT	צַאֲנָן	Zaanan	ṣʾnn	hebrew
 E74031;E74612	OT	צַלְמֹון	Zalmon	ṣlmwn	hebrew
 E73152	OT	צַלְמֹנָה	Zalmonah	ṣlmnh	hebrew
@@ -2084,7 +2084,7 @@ E74456	OT	צָדֹוק	Zadok	ṣdwq	hebrew
 E76344	OT	צָחַר	Zohar	ṣḥr	hebrew
 E78549	OT	צָלָף	Zalaph	ṣlp	hebrew
 E74921	OT	צָעִיר	Tsaira	ṣʿyr	hebrew
-E71595	OT	צָפְנַת פַּעְנֵחַ	Tsapenat-paneah	ṣpnt pʿnḥ	hebrew
+E71595	OT	צָפְנַת פַּעְנֵחַ	Zaphenath-paneah	ṣpnt pʿnḥ	hebrew
 E73623	OT	צָפֹון	Zaphon	ṣpwn	hebrew
 E73682	OT	צָרְעָה	Zorah	ṣrʿh	hebrew
 E74832	OT	צָרְפַת	Zarephath	ṣrpt	hebrew
@@ -2116,24 +2116,24 @@ E77256	OT	קְצִיעָה	Keziah	qṣyʿh	hebrew
 E73765	OT	קְצִיץ	Emek-keziz	qṣyṣ	hebrew
 E73663	OT	קְרִיֹּות	Kerioth	qrywt	hebrew
 E73867	OT	קִבְצַיִם	Kibzaim	qbṣym	hebrew
-E72832	OT	קִבְרֹות הַתַּאֲוָה	Qibrothataawa	qbrwt htʾwh	hebrew
+E72832	OT	קִבְרֹות הַתַּאֲוָה	Kibroth-hattaavah	qbrwt htʾwh	hebrew
 E74507	OT	קִדְרֹון	Kidron	qdrwn	hebrew
 E73888	OT	קִטְרֹון	Kitron	qṭrwn	hebrew
 E73655	OT	קִינָה	Kinah	qynh	hebrew
 E74990	OT	קִיר	Kir	qyr	hebrew
-E74888	OT	קִיר חֲרָשֶׂת	Qirharaset	qyr ḥršt	hebrew
-E75375	OT	קִיר חֶרֶשׂ	Qirhares	qyr ḥrš	hebrew
-E75351	OT	קִיר מֹואָב	Qirmoab	qyr mwʾb	hebrew
+E74888	OT	קִיר חֲרָשֶׂת	Kir-hareseth	qyr ḥršt	hebrew
+E75375	OT	קִיר חֶרֶשׂ	Kir-hareseth	qyr ḥrš	hebrew
+E75351	OT	קִיר מֹואָב	Kir of Moab	qyr mwʾb	hebrew
 E74188	OT	קִישׁ	Kish	qyš	hebrew
 E78866	OT	קִישִׁי	Kishi	qyšy	hebrew
 E73932	OT	קִישֹׁון	Kishon	qyšwn	hebrew
 E73781	OT	קִרְיַת	Kiriath-jearim	qryt	hebrew
 E70996	OT	קִרְיַת אַרְבַּע	Kiriath-arba	qryt ʾrbʿ	hebrew
-E73739	OT	קִרְיַת בַּעַל	Qiryatbaal	qryt bʿl	hebrew
-E72966	OT	קִרְיַת חֻצֹות	Qiryathutsot	qryt ḥṣwt	hebrew
+E73739	OT	קִרְיַת בַּעַל	Kiriath-baal	qryt bʿl	hebrew
+E72966	OT	קִרְיַת חֻצֹות	Kiriath-huzoth	qryt ḥṣwt	hebrew
 E73549	OT	קִרְיַת יְעָרִים	Kiriath-jearim	qryt yʿrym	hebrew
-E73646	OT	קִרְיַת סֵפֶר	Qiryatseper	qryt spr	hebrew
-E73714	OT	קִרְיַת סַנָּה	Qiryatsana	qryt snh	hebrew
+E73646	OT	קִרְיַת סֵפֶר	Kiriath-sepher	qryt spr	hebrew
+E73714	OT	קִרְיַת סַנָּה	Kiriath-sannah	qryt snh	hebrew
 E70694	OT	קִרְיָתָיִם	Kiriathaim	qrytym	hebrew
 E73809	OT	קִשְׁיֹון	Kishion	qšywn	hebrew
 E71085	OT	קֵדְמָה	Kedemah	qdmh	hebrew
@@ -2142,7 +2142,7 @@ E70347	OT	קֵינָן	Kenan	qynn	hebrew
 E78242	OT	קֵירֹס	Keros	qyrs	hebrew
 E78479	OT	קֵלָיָה	Kelaiah	qlyh	hebrew
 E73595	OT	קֶדֶשׁ	Kedesh	qdš	hebrew
-E77257	OT	קֶרֶן הַפּוּךְ	Qerenhappuk	qrn hpwk	hebrew
+E77257	OT	קֶרֶן הַפּוּךְ	Keren-happuch	qrn hpwk	hebrew
 E73652	OT	קַבְצְאֵל	Kabzeel	qbṣʾl	hebrew
 E78232	OT	קַדְמִיאֵל	Kadmiel	qdmyʾl	hebrew
 E73800	OT	קַטָּת	Kattath	qṭt	hebrew
@@ -2164,7 +2164,7 @@ E75117	OT	קָרֵחַ	Kareah	qrḥ	hebrew
 E77455	OT	קֹהֶלֶת	Qohelet	qhlt	hebrew
 E76039	OT	קֹולָיָה	Kolaiah	qwlyh	hebrew
 E76299	OT	קֹועַ	Koa	qwʿ	hebrew
-E78283	OT	קֹוץ	Qots	qwṣ	hebrew
+E78283	OT	קֹוץ	Koz	qwṣ	hebrew
 E79004	OT	קֹורֵא	Kore	qwrʾ	hebrew
 E71412	OT	קֹרַח	Korah	qrḥ	hebrew
 E79070	OT	קוּשָׁיָהוּ	Kushaiah	qwšyhw	hebrew
@@ -2454,7 +2454,7 @@ E70675	OT	תִּדְעָל	Tidal	tdʿl	hebrew
 E78801	OT	תִּילֹון	Tilon	tylwn	hebrew
 E78786	OT	תִּירְיָא	Tiria	tyryʾ	hebrew
 E70491	OT	תִּירָס	Tiras	tyrs	hebrew
-E78835	OT	תִּלְּגַת פִּלְנְאֶסֶר	Tilegatpilneeser	tlgt plnʾsr	hebrew
+E78835	OT	תִּלְּגַת פִּלְנְאֶסֶר	Tiglath-pileser	tlgt plnʾsr	hebrew
 E73900	OT	תִּמְנַת חֶרֶס	Timnatheres	tmnt ḥrs	hebrew
 E73861	OT	תִּמְנַת סֶרַח	Timnatserah	tmnt srḥ	hebrew
 E71519	OT	תִּמְנָה	Timnah	tmnh	hebrew
@@ -2526,8 +2526,8 @@ G913	NT	Βαράκ	Barak	Βαράκ	greek
 G912	NT	Βαραββᾶς	Barabbas	Βαραββᾶς	greek
 G914	NT	Βαραχίας	Berechiah	Βαραchίας	greek
 G918	NT	Βαρθολομαῖος	Bartholomew	Βαρthολομai͂ος	greek
-G919	NT	Βαριησοῦς	Bariesous	Βαριēσou͂ς	greek
-G920	NT	Βαριωνᾶς	Barionas	Βαριōνᾶς	greek
+G919	NT	Βαριησοῦς	Bar-Jesus	Βαριēσou͂ς	greek
+G920	NT	Βαριωνᾶς	Bar-Jonah	Βαριōνᾶς	greek
 G921	NT	Βαρνάβας	Barnabas	Βαρνάβας	greek
 G923	NT	Βαρσαβᾶς	Barsabbas	Βαρσαβᾶς	greek
 G924	NT	Βαρτιμαῖος	Bartimaeus	Βαρτιμai͂ος	greek
@@ -2542,7 +2542,7 @@ G965	NT	Βηθλεέμ	Bethlehem	Βēthλεέμ	greek
 G966	NT	Βηθσαϊδά	Bethsaida	Βēthσaïδά	greek
 G967	NT	Βηθφαγή	Bethphage	Βēthphαγḗ	greek
 G978	NT	Βιθυνία	Bithynia	Βιthyνία	greek
-G986	NT	Βλάστος	Blastos	Βλάστος	greek
+G986	NT	Βλάστος	Blastus	Βλάστος	greek
 G993	NT	Βοανεργές	Boanerges	Βοανεργές	greek
 G1007	NT	Βοσόρ, Βεώρ	Beor	Βοσόρ, Βεṓρ	greek
 G1003	NT	Βοόζ	Boaz	Βοόζ	greek
@@ -2550,12 +2550,12 @@ G1045	NT	Γάδ	Gad	Γάδ	greek
 G1048	NT	Γάζα	Gaza	Γάζα	greek
 G1050	NT	Γάϊος	Gaius	Γάϊος	greek
 G1043	NT	Γαβριήλ	Gabriel	Γαβριḗλ	greek
-G1046	NT	Γαδαρηνός	Gadarenos	Γαδαρēνός	greek
+G1046	NT	Γαδαρηνός	Gadarene	Γαδαρēνός	greek
 G1052	NT	Γαλάτης	Galatians	Γαλάτēς	greek
 G1053	NT	Γαλατία	Galatia	Γαλατία	greek
 G1054	NT	Γαλατικός	Galatian	Γαλατικός	greek
 G1056	NT	Γαλιλαία	Galilee	Γαλιλaíα	greek
-G1057	NT	Γαλιλαῖος	Galilaios	Γαλιλai͂ος	greek
+G1057	NT	Γαλιλαῖος	Galilean	Γαλιλai͂ος	greek
 G1058	NT	Γαλλίων	Gallio	Γαλλίōν	greek
 G1059	NT	Γαμαλιήλ	Gamaliel	Γαμαλιḗλ	greek
 G1066	NT	Γεδεών	Gideon	Γεδεṓν	greek
@@ -2620,7 +2620,7 @@ G2541	NT	Καῖσαρ	Caesar	Κai͂σαρ	greek
 G2747	NT	Κεγχρεαί	Cenchrea	Κεnchρεaí	greek
 G2786	NT	Κηφᾶς	Cephas	Κēphᾶς	greek
 G2791	NT	Κιλικία, Κιλικία	Cilicia	Κιλικία, Κιλικία	greek
-G2815	NT	Κλήμης	Klemes	Κλḗμēς	greek
+G2815	NT	Κλήμης	Clement	Κλḗμēς	greek
 G2803	NT	Κλαυδία	Claudia	Κλauδία	greek
 G2802	NT	Κλαύδη, Καῦδα	Cauda	Κλaúδē, Κau͂δα	greek
 G2804	NT	Κλαύδιος	Claudius	Κλaúδιος	greek
@@ -2700,7 +2700,7 @@ G3416	NT	Μνάσων	Mnason	Μνάσōν	greek
 G3434	NT	Μολόχ	Molech	Μολόch	greek
 G3465	NT	Μυσία	Mysia	Μyσία	greek
 G3475	NT	Μωϋσῆς, Μωσῆς	Moses	Μōÿσē͂ς, Μōσē͂ς	greek
-G3460	NT	Μύρα	Mura	Μýρα	greek
+G3460	NT	Μύρα	Myra	Μýρα	greek
 G3370	NT	Μῆδος	Medes	Μē͂δος	greek
 G3488	NT	Νάρκισσος	Narcissus	Νάρκισσος	greek
 G3526	NT	Νίγερ	Niger	Νίγερ	greek
@@ -2741,7 +2741,7 @@ G3969	NT	Πατροβᾶς	Patrobas	Πατροβᾶς	greek
 G3972	NT	Παῦλος	Paul	Πau͂λος	greek
 G4069	NT	Περσίς	Persis	Περσίς	greek
 G4091	NT	Πιλᾶτος	Pilate	Πιλᾶτος	greek
-G4099	NT	Πισιδία	Pisidian	Πισιδία	greek
+G4099	NT	Πισιδία	Pisidia	Πισιδία	greek
 G4223	NT	Ποτίολοι	Puteoli	Ποτίολoi	greek
 G4227	NT	Πούδης	Pudens	Πoúδēς	greek
 G4251	NT	Πρίσκα	Prisca	Πρίσκα	greek
@@ -2775,7 +2775,7 @@ G4534	NT	Σαλμώνη	Salmone	Σαλμṓνē	greek
 G4539	NT	Σαλώμη	Salome	Σαλṓμē	greek
 G4540	NT	Σαμάρεια	Samaria	Σαμάρeiα	greek
 G4541	NT	Σαμαρείτης	Samaritans	Σαμαρeíτēς	greek
-G4542	NT	Σαμαρεῖτις	Samareitis	Σαμαρei͂τις	greek
+G4542	NT	Σαμαρεῖτις	Samaritan	Σαμαρei͂τις	greek
 G4543	NT	Σαμοθρᾴκη	Samothrace	Σαμοthρᾴκē	greek
 G4545	NT	Σαμουήλ	Samuel	Σαμouḗλ	greek
 G4546	NT	Σαμψών	Samson	Σαμpsṓν	greek
@@ -2795,12 +2795,12 @@ G4614	NT	Σινᾶ	Sinai	Σινᾶ	greek
 G4622	NT	Σιών	Zion	Σιṓν	greek
 G4630	NT	Σκευᾶς	Sceva	Σκeuᾶς	greek
 G4658	NT	Σκύθης	Scythian	Σκýthēς	greek
-G4667	NT	Σμύρνα	Smurna	Σμýρνα	greek
+G4667	NT	Σμύρνα	Smyrna	Σμýρνα	greek
 G4672	NT	Σολομών, Σαλωμών	Solomon	Σολομṓν, Σαλōμṓν	greek
 G4677	NT	Σουσάννα	Susanna	Σouσάννα	greek
 G4681	NT	Σπανία	Spain	Σπανία	greek
-G4720	NT	Στάχυς	Stachus	Στάchyς	greek
-G4736	NT	Στέφανος	Stephanos	Στέphανος	greek
+G4720	NT	Στάχυς	Stachys	Στάchyς	greek
+G4736	NT	Στέφανος	Stephen	Στέphανος	greek
 G4734	NT	Στεφανᾶς	Stephanas	Στεphανᾶς	greek
 G4770	NT	Στωϊκός	Stoic	Στōϊκός	greek
 G4826	NT	Συμεών	Simeon	Σyμεṓν	greek
@@ -2819,7 +2819,7 @@ G5060	NT	Τέρτιος	Tertius	Τέρτιος	greek
 G5061	NT	Τέρτυλλος	Tertullus	Τέρτyλλος	greek
 G5096	NT	Τίμων	Timon	Τίμōν	greek
 G5103	NT	Τίτος	Titus	Τίτος	greek
-G4999	NT	Ταβέρναι	Tabernai	Ταβέρνai	greek
+G4999	NT	Ταβέρναι	Taverns	Ταβέρνai	greek
 G5000	NT	Ταβιθά	Tabitha	Ταβιthά	greek
 G5018	NT	Ταρσεύς	Tarsus	Ταρσeúς	greek
 G5019	NT	Ταρσός	Tarsus	Ταρσός	greek
@@ -2871,15 +2871,15 @@ G5546	NT	Χριστιανός	Christian	Χριστιανός	greek
 G5547	NT	Χριστός	Christ	Χριστός	greek
 G1067	NT	γέεννα	Hell	γέεννα	greek
 G1042	NT	γαββαθά	Gabbatha	γαββαthά	greek
-G2207	NT	ζηλωτής	Zelotes	ζēλōτḗς	greek
-G2281	NT	θάλασσα	Thalassa	thάλασσα	greek
+G2207	NT	ζηλωτής	Zealot	ζēλōτḗς	greek
+G2281	NT	θάλασσα	Red Sea	thάλασσα	greek
 G2748	NT	κέδρος	Kidron	κέδρος	greek
 G2878	NT	κορβᾶν	Corban	κορβᾶν	greek
 G4262	NT	προβατικός	Sheep Gate	προβατικός	greek
 G4519	NT	σαβαώθ	Hosts	σαβαṓth	greek
 G4950	NT	σύρτις	Syrtis	σýρτις	greek
 G5502	NT	χερουβίμ	cherubim	chερouβίμ	greek
-G894	NT	ἄψινθος	Apsinthos	ἄpsινthος	greek
+G894	NT	ἄψινθος	Wormwood	ἄpsινthος	greek
 G2	NT	Ἀαρών	Aaron	Ἀαρṓν	greek
 G3	NT	Ἀβαδδών	Abaddon	Ἀβαδδṓν	greek
 G7	NT	Ἀβιά	Abijah	Ἀβιά	greek
@@ -2947,13 +2947,13 @@ G28	NT	Ἄγαρ	Hagar	Ἄγαρ	greek
 G108	NT	Ἄζωτος	Azotus	Ἄζōτος	greek
 G451	NT	Ἄννα	Anna	Ἄννα	greek
 G452	NT	Ἄννας	Annas	Ἄννας	greek
-G675	NT	Ἄππιος	Appios	Ἄππιος	greek
+G675	NT	Ἄππιος	Appius	Ἄππιος	greek
 G690	NT	Ἄραψ	Arabs	Ἄραps	greek
-G697	NT	Ἄρειος Πάγος	Areiospagos	Ἄρeiος Πάγος	greek
+G697	NT	Ἄρειος Πάγος	Areopagus	Ἄρeiος Πάγος	greek
 G735	NT	Ἄρτεμις	Artemis	Ἄρτεμις	greek
 G751	NT	Ἄρχιππος	Archippus	Ἄρchιππος	greek
 G789	NT	Ἄσσος	Assos	Ἄσσος	greek
-G1638	NT	ἐλαιών	Elaion	ἐλaiṓν	greek
+G1638	NT	ἐλαιών	Olives	ἐλaiṓν	greek
 G1443	NT	Ἐβέρ	Eber	Ἐβέρ	greek
 G1478	NT	Ἐζεκίας	Hezekiah	Ἐζεκίας	greek
 G1639	NT	Ἐλαμίτης	Elamites	Ἐλαμίτēς	greek
@@ -2981,7 +2981,7 @@ G2187	NT	Ἐφραίμ	Ephraim	Ἐphρaíμ	greek
 G1445	NT	Ἑβραῖος	Hebrews	Ἑβρai͂ος	greek
 G1671	NT	Ἑλλάς	Greece	Ἑλλάς	greek
 G1674	NT	Ἑλληνίς	Greek	Ἑλλēνίς	greek
-G1675	NT	Ἑλληνιστής	Grecian	Ἑλλēνιστḗς	greek
+G1675	NT	Ἑλληνιστής	Hellenists	Ἑλλēνιστḗς	greek
 G2061	NT	Ἑρμογένης	Hermogenes	Ἑρμογένēς	greek
 G2057	NT	Ἑρμᾶς	Hermas	Ἑρμᾶς	greek
 G2060	NT	Ἑρμῆς	Hermes	Ἑρμē͂ς	greek
@@ -3045,7 +3045,7 @@ G2501	NT	Ἰωσήφ	Joseph	Ἰōσḗph	greek
 G6044	NT	Ἰωσήχ	Josech	Ἰōσḗch	greek
 G2502	NT	Ἰωσίας	Josiah	Ἰōσίας	greek
 G2498	NT	Ἰωσαφάτ	Jehoshaphat	Ἰōσαphάτ	greek
-G2500	NT	Ἰωσῆς	Ioses	Ἰōσē͂ς	greek
+G2500	NT	Ἰωσῆς	Joses	Ἰōσē͂ς	greek
 G2445	NT	Ἰόππη	Joppa	Ἰόππē	greek
 G2492	NT	Ἰώβ	Job	Ἰṓβ	greek
 G2404	NT	Ἱεράπολις	Hierapolis	Ἱεράπολις	greek
@@ -3067,7 +3067,7 @@ G4466	NT	Ῥαγαῦ	Reu	Ῥαγau͂	greek
 G4471	NT	Ῥαμᾶ	Ramah	Ῥαμᾶ	greek
 G4477	NT	Ῥαχάβ	Rahab	Ῥαchάβ	greek
 G4478	NT	Ῥαχήλ	Rachel	Ῥαchḗλ	greek
-G4479	NT	Ῥεβέκκα	Rebekka	Ῥεβέκκα	greek
+G4479	NT	Ῥεβέκκα	Rebekah	Ῥεβέκκα	greek
 G4481	NT	Ῥεμφάν, Ῥαιφάν	Rephan	Ῥεμphάν, Ῥaiphάν	greek
 G4488	NT	Ῥησά	Rhesa	Ῥēσά	greek
 G4497	NT	Ῥοβοάμ	Rehoboam	Ῥοβοάμ	greek

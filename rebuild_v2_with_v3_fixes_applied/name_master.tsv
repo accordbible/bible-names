@@ -349,9 +349,9 @@ E71519	תִּמְנָה	OT	person	12	Timnah	亭拿	0	Timnah	bsb	Genesis 38 has n
 E71523	עֵינַיִם	OT	person	2	Enaim	伊拿印	0	Enaim	bsb	Genesis 38:14 and 38:21 bsb is Enaim. Eynayim is not used. | 			0	0	hebrew
 E71535	פֶּרֶץ	OT	person	15	Perez	法勒斯	0	Perez	bsb	Nehemiah 11 bsb is Perez. Verse 4 is the qamats spelling. Perez is printed. | 	BP2338		0	0	hebrew
 E71560;E71924	יְאֹר	OT	person	45	Nile	尼羅河	0	Nile	bsb	Genesis 41:2 and 41:18 the bsb cell is empty. The esv cell is Nile. Genesis 41:1, 41:3, and 41:17 bsb is Nile. | 3 TC variant verse(s)		BL259	0	3	hebrew
-E71595	צָפְנַת פַּעְנֵחַ	OT	person	1	Tsapenat-paneah	撒發那特‧巴內亞	0		bsb	Genesis 41:45 has no names-file row. The one WordID is Tsapenat-paneah. Tsapenatpaneah is not used. | 			0	0	hebrew
+E71595	צָפְנַת פַּעְנֵחַ	OT	person	1	Zaphenath-paneah	撒發那特‧巴內亞	0		bsb	Genesis 41:45 has no names-file row. The one WordID is Tsapenat-paneah. Tsapenatpaneah is not used. | 			0	0	hebrew
 E71596	אָסְנַת	OT	person	3	Asenath	亞西納	0	Asenath	bsb	Genesis 41:45 and 41:50 bsb is Asenath. Asenat is not used. | 	BP335		0	0	hebrew
-E71597	פֹּוטִי פֶרַע	OT	person	3	Potipera	波提‧非拉	0		bsb	Genesis 41:45 and 41:50 have no names-file row. Potipera is printed. | 			0	0	hebrew
+E71597	פֹּוטִי פֶרַע	OT	person	3	Potiphera	波提‧非拉	0		bsb	Genesis 41:45 and 41:50 have no names-file row. Potipera is printed. | 			0	0	hebrew
 E71598	אֹן	OT	person	3	On	安城	0	On	bsb	Genesis 41:45 and 41:50 the bsb cell is empty. The esv cell is On. On is used. | 		BL908	0	0	hebrew
 E71600	מְנַשֶּׁה	OT	person	146	Manasseh	瑪拿西	0	Manasseh	bsb	Numbers 7:54 bsb is empty. The esv cell is Manasseh. Manasseh is printed. Numbers 34:14 bsb is empty. The esv cell is Manasseh. Manasseh is printed. Deuteronomy 3:14 bsb is empty. The esv cell is Manassite. The word is the name. Manasseh is printed. Joshua 22:33 bsb is empty. The esv cell is Manasseh. Manasseh is printed. Judges 18:30 bsb is Moses. Moses is printed. 1 Chronicles 5:18 and 5:23 bsb is Manasseh. Manasseh is printed. Verse 26 bsb is half-tribe half-tribe. It is not the name alone. Manasseh is printed. 1 Chronicles 6:62 bsb is empty. The esv cell is Manasseh Manasseh. It is not the name alone. Manasseh is printed. 1 Chronicles 7:29 bsb is empty. The esv cell is Manassites Manassites. It is not the name alone. Manasseh is printed. 2 Chronicles 15:9 bsb is Manasseh. Manasseh is printed. 2 Chronicles 30:1, 30:10, 30:11, and 30:18 bsb is Manasseh. Manasseh is printed. 2 Chronicles 31:1 bsb is Manasseh. Manasseh is printed. 2 Chronicles 32:33 bsb is Manasseh. Manasseh is printed. 2 Chronicles 33:1, 33:9, 33:10, 33:11, 33:13, 33:18, 33:20, 33:22, and 33:23 bsb is Manasseh. Manasseh is printed. 2 Chronicles 34:6 and 34:9 bsb is Manasseh. Manasseh is printed. Ezra 10:30, 10:33 bsb is Manasseh. Manasseh is printed. | 1 EN variant verse(s) -> overrides file; 2 TC variant verse(s)	BP1929;BP1930;BP1931;BP2108	BL1136	1	2	hebrew
 E71603	אֶפְרַיִם	OT	person	180	Ephraim	以法蓮	0	Ephraim	bsb	Numbers 7:48 bsb is empty. The esv cell is Ephraim. Ephraim is printed. Joshua 16:10 bsb is empty. The esv cell is Ephraim. Ephraim is printed. Judges 12:5 and 12:6 bsb is Ephraimites. It is not the name alone. Ephraim is printed. 1 Chronicles 9:3 bsb is empty. The esv cell is Ephraim Ephraim. It is not the name alone. Ephraim is printed. 1 Chronicles 12:30 bsb is empty. The esv cell is Ephraimites Ephraimites. It is not the name alone. Ephraim is printed. 1 Chronicles 27:10 and 27:14 bsb is empty. The esv cell is Ephraim. Verse 20 bsb is empty. The esv cell is Ephraimites, and it is ignored. Ephraim is printed. 2 Chronicles 13:4 bsb is Ephraim. Ephraim is printed. 2 Chronicles 15:8 and 15:9 bsb is Ephraim. Ephraim is printed. 2 Chronicles 17:2 bsb is Ephraim. Ephraim is printed. 2 Chronicles 19:4 bsb is Ephraim. Ephraim is printed. 2 Chronicles 25:7 bsb is empty. The esv cell is Ephraimites twice. It is not the name. Ephraim is printed. Verses 10 and 23 bsb is Ephraim. Ephraim is printed. 2 Chronicles 28:7 bsb is Ephraim. Ephraim is printed. Verse 12 bsb is empty. The esv cell is Ephraim. Ephraim is printed. 2 Chronicles 30:1, 30:10, and 30:18 bsb is Ephraim. Ephraim is printed. 2 Chronicles 31:1 bsb is Ephraim. Ephraim is printed. 2 Chronicles 34:6 and 34:9 bsb is Ephraim. Ephraim is printed. Nehemiah 8 bsb is Ephraim. Ephraim is printed. Nehemiah 12 bsb is Ephraim. Ephraim is printed. | 2 EN variant verse(s) -> overrides file	BP1206		2	0	hebrew
@@ -499,7 +499,7 @@ E72807	חֹבָב	OT	person	2	Hobab	何巴	0	Hobab	bsb		BP1537		0	0	hebrew
 E72811	תַּבְעֵרָה	OT	person	2	Taberah	他備拉	0	Taberah	bsb	Numbers 11:3 bsb is Taberah. Taberah is printed. | 		BL1127	0	0	hebrew
 E72827	אֶלְדָּד	OT	person	2	Eldad	伊利達	0	Eldad	bsb		BP1058		0	0	hebrew
 E72828	מֵידָד	OT	person	2	Medad	米達	0	Medad	bsb		BP1977		0	0	hebrew
-E72832	קִבְרֹות הַתַּאֲוָה	OT	person	5	Qibrothataawa	基博羅‧哈他瓦	0		bsb	Numbers 11:34 and 11:35 have no names-file row. The gloss is Kibroth Hattaavah. Qibrothataawa is printed. Numbers 33:16 and 33:17 have no names-file row. Qibrothataawa is printed. Deuteronomy 9:22 has no names-file row. Qibrothataawa is printed. | 		BL685	0	0	hebrew
+E72832	קִבְרֹות הַתַּאֲוָה	OT	person	5	Kibroth-hattaavah	基博羅‧哈他瓦	0		bsb	Numbers 11:34 and 11:35 have no names-file row. The gloss is Kibroth Hattaavah. Qibrothataawa is printed. Numbers 33:16 and 33:17 have no names-file row. Qibrothataawa is printed. Deuteronomy 9:22 has no names-file row. Qibrothataawa is printed. | 		BL685	0	0	hebrew
 E72833	חֲצֵרֹות	OT	person	6	Hazeroth	哈洗錄	0	Hazeroth	bsb	Numbers 11:35 bsb is Hazeroth. Hazeroth is printed. | 		BL544	0	0	hebrew
 E72840	שַׁמּוּעַ	OT	person	5	Shammua	沙母亞	0	Shammua	bsb	Nehemiah 11 bsb is Shammua. Shammua is printed. Nehemiah 12 bsb is Shammua. Shammua is printed. | 	BP2545		0	0	hebrew
 E72841	זַכּוּר	OT	person	10	Zaccur	撒刻	0	Zaccur	bsb	Ezra 8:14 The esv cell is doubled and is not the name. The english column is Zaccur. Zaccur is printed. Nehemiah 3 bsb is Zaccur. Zaccur is printed. Nehemiah 10 bsb is Zaccur. Zaccur is printed. Nehemiah 12 bsb is Zaccur. Zaccur is printed. Nehemiah 13 bsb is Zaccur. Zaccur is printed. | 1 TC variant verse(s)	BP2968		0	1	hebrew
@@ -538,7 +538,7 @@ E72910	הֹר	OT	person	12	Hor	何珥	0	Hor	bsb			BL842;BL843	0	0	hebrew
 E72911;E78961	עֲרָד	OT	person	5	Arad	亞拉得	0	Arad	bsb		BP281	BL81	0	0	hebrew
 E72912	אֲתָרִים	OT	person	1	Atharim	亞他林	0	Atharim	bsb			BL117	0	0	hebrew
 E72915	אֹבֹת	OT	person	4	Oboth	阿伯	0	Oboth	bsb	Numbers 21:10 bsb is Oboth. Oboth is printed. | 		BL906	0	0	hebrew
-E72916	עִיֵּי הָעֲבָרִים	OT	person	2	Iyeyhaabarim	以耶‧亞巴琳	0		bsb	Numbers 21:11 has no names-file row. The gloss is Iye Abarim. Iyeyhaabarim is printed. Numbers 33:44 has no names-file row. Iyeyhaabarim is printed. | 			0	0	hebrew
+E72916	עִיֵּי הָעֲבָרִים	OT	person	2	Iye-abarim	以耶‧亞巴琳	0		bsb	Numbers 21:11 has no names-file row. The gloss is Iye Abarim. Iyeyhaabarim is printed. Numbers 33:44 has no names-file row. Iyeyhaabarim is printed. | 			0	0	hebrew
 E72917	זֶרֶד	OT	person	4	Zered	撒烈	0	Zered	bsb	Numbers 21:12 bsb is Zered. Zered is printed. | 		BL1253	0	0	hebrew
 E72918	אַרְנֹון	OT	person	25	Arnon	亞嫩	0	Arnon	bsb	1 TC variant verse(s)		BL1225;BL92	0	1	hebrew
 E72919	וָהֵב	OT	person	1	Waheb	哇哈伯	0	Waheb	bsb				0	0	hebrew
@@ -567,12 +567,12 @@ E72951	בָּלָק	OT	person	43	Balak	巴勒	0	Balak	bsb	Numbers 22:37 and 22:3
 E72952	צִפֹּור	OT	person	7	Zippor	西撥	0	Zippor	bsb		BP3094		0	0	hebrew
 E72955;E78870	בִּלְעָם	OT	person	61	Balaam	巴蘭	0	Balaam	bsb	Numbers 23:27 bsb is empty. The esv cell is Balaam. Balaam is printed. Nehemiah 13:2 bsb is Balaam. The gloss is prophet. Balaam is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP593	BL248	1	1	hebrew
 E72956	פְּתֹור	OT	person	2	Petora	毗奪	0		bsb	Numbers 22:5 has no names-file row. The gloss is Pethor. Petora is printed. Deuteronomy 23:4 bsb is Pethor. Pethor is printed. | 1 EN variant verse(s) -> overrides file		BL939	1	0	hebrew
-E72966	קִרְיַת חֻצֹות	OT	person	1	Qiryathutsot	基列‧胡瑣	0		bsb	Numbers 22:39 has no names-file row. The gloss is Kiriath Huzoth. Qiryathutsot is printed. | 		BL700	0	0	hebrew
+E72966	קִרְיַת חֻצֹות	OT	person	1	Kiriath-huzoth	基列‧胡瑣	0		bsb	Numbers 22:39 has no names-file row. The gloss is Kiriath Huzoth. Qiryathutsot is printed. | 		BL700	0	0	hebrew
 E72967	בָּמֹות בַּעַל	OT	person	2	Bamotbaal	巴末‧巴力	0		bsb	Numbers 22:41 has no names-file row. The gloss is Bamoth Baal. Bamotbaal is printed. Joshua 13:17 has no names-file cell. Bamotbaal is printed. | 		BL158	0	0	hebrew
 E72980	פְּעֹור	OT	person	5	Peor	毗珥	0	Peor	bsb	Numbers 23:28 bsb is Peor. Peor is printed. | 		BL933	0	0	hebrew
 E72986	אֲגַג	OT	person	8	Agag	亞甲	0	Agag	bsb	1 Samuel 15:9 bsb is Agag Agag. It is not the name alone. Agag is printed. | 	BP109		0	0	hebrew
 E72997	שִׁטִּים	OT	person	5	Shittim	什亭	0	Shittim	bsb	Numbers 25:1 bsb is Shittim. Shittim is printed. | 		BL1086	0	0	hebrew
-E72999	בַּעַל פְּעֹור	OT	person	6	Baalpeor	巴力	0		bsb	Numbers 25:3 and 25:5 have no names-file row. The gloss is Baal Peor. Baalpeor is printed. Deuteronomy 4:3 has no names-file row. Baalpeor is printed. | 	BP573		0	0	hebrew
+E72999	בַּעַל פְּעֹור	OT	person	6	Baal-peor	巴力‧毗珥	0		bsb	Numbers 25:3 and 25:5 have no names-file row. The gloss is Baal Peor. Baalpeor is printed. Deuteronomy 4:3 has no names-file row. Baalpeor is printed. | 	BP573		0	0	hebrew
 E73004;E76021	זִמְרִי	OT	person	15	Zimri	心利	0	Zimri	bsb		BP3087;BP3088;BP3089		0	0	hebrew
 E73005	סָלוּא	OT	person	1	Salu	撒路	0	Salu	bsb		BP2465		0	0	hebrew
 E73007	כָּזְבִּי	OT	person	2	Cozbi	哥斯比	0	Cozbi	bsb		BP959		0	0	hebrew
@@ -614,9 +614,9 @@ E73113	קָדֵשׁ בַּרְנֵעַ	OT	place	10	Kadesh-barnea	加低斯‧巴
 E73119	עֲרֹועֵר	OT	person	15	Aroer	亞羅珥	0	Aroer	bsb	1 Chronicles 5:8 bsb is Aroer. Aroer is printed. | 		BL93;BL94;BL95	0	0	hebrew
 E73120	עַטְרֹות שֹׁופָן	OT	person	1	Atrotsopan	亞他錄‧朔反	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 32:35 has no names-file row. The gloss is Atroth Shophan. Atrotsopan is printed. | 			0	0	hebrew
 E73121	יָגְבֳּהָה	OT	person	2	Jogbehah	約比哈	0	Jogbehah	bsb	Judges 8:11 bsb is Jogbehah. Jogbehah is printed. | 		BL645	0	0	hebrew
-E73122	בֵּית נִמְרָה	OT	person	2	Beytnimra	伯‧寧拉	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 32:36 has no names-file row. The gloss is Beth Nimrah. Beytnimra is printed. Joshua 13:27 has no names-file cell. Beytnimra is printed. | 		BL225	0	0	hebrew
+E73122	בֵּית נִמְרָה	OT	person	2	Beth-nimrah	伯‧寧拉	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 32:36 has no names-file row. The gloss is Beth Nimrah. Beytnimra is printed. Joshua 13:27 has no names-file cell. Beytnimra is printed. | 		BL225	0	0	hebrew
 E73123	בֵּית הָרָן	OT	person	1	Beytharan	伯‧哈蘭	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 32:36 has no names-file row. The gloss is Beth Haran. Beytharan is printed. | 		BL212	0	0	hebrew
-E73124	בַּעַל מְעֹון	OT	person	3	Baalmeon	巴力‧免	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:8 has no names-file cell. The english column is Baalmeon. Baalmeon is printed. | 		BL144	0	0	hebrew
+E73124	בַּעַל מְעֹון	OT	person	3	Baal-meon	巴力‧免	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:8 has no names-file cell. The english column is Baalmeon. Baalmeon is printed. | 		BL144	0	0	hebrew
 E73125	שִׂבְמָה	OT	person	5	Sibmah	西比瑪	0	Sibmah	bsb	Joshua 13:19 bsb is Sibmah. Sibmah is printed. | 		BL1091	0	0	hebrew
 E73126	יָאִיר	OT	person	12	Jair	睚珥	0	Jair	bsb	Numbers 32:41 the second name bsb is empty. The esv cell is Havvoth-jair. Havvoth-jair is printed. Deuteronomy 3:14 bsb is empty. The esv cell is Havvoth-jair. Havvoth-jair is printed. Judges 10:4 bsb is empty. The esv cell is Havvoth-jair. It is not the name alone. Jair is printed. 1 Chronicles 2:23 bsb is empty. The esv cell is Havvoth-jair Havvoth-jair. It is not the name alone. The english column is Jair. Jair is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP708;BP709;BP710	BL535;BL619	1	1	hebrew
 E73128;E73130	נֹבַח	OT	person	3	Nobah	挪巴	0	Nobah	bsb			BL901	0	0	hebrew
@@ -637,18 +637,18 @@ E73143	תָּרַח	OT	person	2	Terah	他拉	0	Terah	bsb			BL1151	0	0	hebrew
 E73144	מִתְקָה	OT	person	2	Mithkah	密加	0	Mithkah	bsb Numbers 33:28 and 33:29 bsb is Mithkah. Mithkah is printed.			BL807	0	0	hebrew
 E73145	חַשְׁמֹנָה	OT	person	2	Hashmonah	哈摩拿	0	Hashmonah	bsb			BL531	0	0	hebrew
 E73146	מֹסֵרֹות	OT	person	2	Moseroth	摩西錄	0	Moseroth	provisional	An untrusted pairing suggested Moseroth (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 		BL824	0	0	hebrew
-E73147	בְּנֵי יַעֲקָן	OT	person	2	Beneyyaaqan	比尼‧亞干	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:31 and 33:32 have no names-file row. The gloss is Bene Jaakan. Beneyyaaqan is printed. | 		BL174	0	0	hebrew
+E73147	בְּנֵי יַעֲקָן	OT	person	2	Bene-jaakan	比尼‧亞干	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:31 and 33:32 have no names-file row. The gloss is Bene Jaakan. Beneyyaaqan is printed. | 		BL174	0	0	hebrew
 E73148	חֹר הַגִּדְגָּד	OT	person	2	Horhagidgad	曷‧哈及甲	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:32 and 33:33 have no names-file row. The gloss is Hor Haggidgad. Horhagidgad is printed. | 		BL579	0	0	hebrew
 E73149	יָטְבָתָה	OT	person	3	Jotbathah	約巴他	0	Jotbathah	bsb	Deuteronomy 10:7 bsb is Jotbathah. Jotbathah is printed. | 		BL656	0	0	hebrew
 E73150	עַבְרֹנָה	OT	person	2	Abronah	阿博拿	0	Abronah	provisional	An untrusted pairing suggested Abronah (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 		BL13	0	0	hebrew
-E73151	עֶצְיֹון גֶּבֶר	OT	person	7	Etsyongaber	以旬‧迦別	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:35 and 33:36 have no names-file row. The gloss is Ezion Geber. Etsyongaber is printed. Deuteronomy 2:8 has no names-file row. Etsyongaber is printed. 1 Kings 9:26 has no names-file cell. Etsyongaber is printed. 1 Kings 22:48 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. 2 Chronicles 8:17 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. 2 Chronicles 20:36 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. | 		BL423	0	0	hebrew
+E73151	עֶצְיֹון גֶּבֶר	OT	person	7	Ezion-geber	以旬‧迦別	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:35 and 33:36 have no names-file row. The gloss is Ezion Geber. Etsyongaber is printed. Deuteronomy 2:8 has no names-file row. Etsyongaber is printed. 1 Kings 9:26 has no names-file cell. Etsyongaber is printed. 1 Kings 22:48 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. 2 Chronicles 8:17 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. 2 Chronicles 20:36 has no names-file cell. The english column is Etsyongaber. Etsyongaber is printed. | 		BL423	0	0	hebrew
 E73152	צַלְמֹנָה	OT	person	2	Zalmonah	撒摩拿	0	Zalmonah	bsb			BL1238	0	0	hebrew
 E73153	פּוּנֹן	OT	person	2	Punon	普嫩	0	Punon	bsb			BL961	0	0	hebrew
 E73154	עִיִּים	OT	person	2	Iyim	以耶‧亞巴琳	0	Iyim	bsb	Joshua 15:29 bsb is Iim. Iim is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)		BL593;BL607	1	1	hebrew
-E73155	עַלְמֹון דִּבְלָתָיְמָה	OT	person	2	Almondiblatayema	亞門‧低比拉太音	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:46 and 33:47 have no names-file row. The gloss is Almon Diblathaim. Almondiblatayema is printed. | 		BL50	0	0	hebrew
-E73156	בֵּית הַיְשִׁמֹות	OT	person	4	Beythaysimot	伯‧耶施末	0		bsb	Joshua 12:3 has no names-file cell. Beythaysimot is printed. Joshua 13:20 has no names-file cell. Beythaysimot is printed. | 		BL215	0	0	hebrew
+E73155	עַלְמֹון דִּבְלָתָיְמָה	OT	person	2	Almon-diblathaim	亞門‧低比拉太音	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:46 and 33:47 have no names-file row. The gloss is Almon Diblathaim. Almondiblatayema is printed. | 		BL50	0	0	hebrew
+E73156	בֵּית הַיְשִׁמֹות	OT	person	4	Beth-jeshimoth	伯‧耶施末	0		bsb	Joshua 12:3 has no names-file cell. Beythaysimot is printed. Joshua 13:20 has no names-file cell. Beythaysimot is printed. | 		BL215	0	0	hebrew
 E73157	אָבֵל הַשִּׁטִּים	OT	person	1	Abel-shittim	亞伯‧什亭	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 33:49 has no names-file row. The gloss is Abel Shittim. Abelhasittim is printed. |  | fixed 2026-12-18: Abel-shittim/亞伯‧什亭 per word-level re-verification, user-confirmed (was Abel-ha-shittim place wrongly rendered Moab/摩押, exlbl BL815).		BL10	0	0	hebrew
-E73161	מַעֲלֵה עַקְרַבִּים	OT	person	3	Maaleaqrabim	亞克拉濱斜坡	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 34:4 has no names-file row. The gloss is Scorpion Pass. Maaleaqrabim is printed. Joshua 15:3 has no names-file cell. Maaleaqrabim is printed. | 			0	0	hebrew
+E73161	מַעֲלֵה עַקְרַבִּים	OT	person	3	Maaleh-akrabbim	亞克拉濱斜坡	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 34:4 has no names-file row. The gloss is Scorpion Pass. Maaleaqrabim is printed. Joshua 15:3 has no names-file cell. Maaleaqrabim is printed. | 			0	0	hebrew
 E73163	חֲצַר אַדָּר	OT	person	1	Hatsaradar	哈薩‧亞達	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 34:4 has no names-file row. The gloss is Hazar Addar. Hatsaradar is printed. | 		BL536	0	0	hebrew
 E73164	עַצְמֹון	OT	person	3	Azmon	押們	0	Azmon	bsb	An untrusted pairing suggested Azmon (1 of 3). Numbers 34:5 bsb is Azmon. Azmon is printed. Numbers 34:4 has no names-file row. Azmon is printed. Joshua 15:4 has no names-file cell. Azmon is printed. | 		BL130	0	0	hebrew
 E73166	צְדָד	OT	person	2	Zedad	西達達	0	Lebo-hamath	bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Numbers 34:8 has no names-file row. The gloss is Zedad. Tsedada is printed. | 		BL1246	0	0	hebrew
@@ -702,7 +702,7 @@ E73519	רָחָב	OT	person	5	Rahab	喇合	0	Rahab	bsb		BP2385		0	0	hebrew
 E73524	צָרְתָן	OT	person	3	Zarethan	撒拉但	0	Zarethan	bsb	Joshua 3:16 bsb is Zarethan. Zarethan is printed. 1 Kings 4:12 has no names-file cell. Zarethan is printed. | 		BL1243	0	0	hebrew
 E73528	עָכָן	OT	person	6	Achan	亞干	0	Achan	bsb		BP61		0	0	hebrew
 E73529	זַבְדִּי	OT	person	6	Zabdi	撒底	0	Zabdi	bsb	Nehemiah 11 bsb is Zabdi. Zabdi is printed. | 1 TC variant verse(s)	BP2955;BP2956		0	1	hebrew
-E73530	בֵּית אָוֶן	OT	person	7	Beytawen	伯‧亞文	0		bsb	Joshua 18:12 has no names-file cell. Beytawen is printed. 1 Samuel 13:5 has no names-file cell. Beytawen is printed. 1 Samuel 14:23 has no names-file cell. Beytawen is printed. | 		BL191	0	0	hebrew
+E73530	בֵּית אָוֶן	OT	person	7	Beth-aven	伯‧亞文	0		bsb	Joshua 18:12 has no names-file cell. Beytawen is printed. 1 Samuel 13:5 has no names-file cell. Beytawen is printed. 1 Samuel 14:23 has no names-file cell. Beytawen is printed. | 		BL191	0	0	hebrew
 E73532	שְׁבָרִים	OT	person	1	Shebarim	示巴琳	0	Shebarim	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL1068	0	0	hebrew
 E73535	עָכֹור	OT	person	5	Achor	亞割	0	Valley of Achor	provisional	An untrusted pairing suggested Baals (1 of 5). That spelling is not used. Confirm before the book that contains it is translated. Joshua 15:7 bsb is empty. The esv cell is Valley of Achor. It is not the name alone. Akor is printed. | 		BL1196	0	0	hebrew
 E73539	גִּבְעֹון	OT	person	37	Gibeon	基遍	0	Gibeon	bsb	2 Samuel 2:12 has no names-file cell. Gibeon is printed. 1 Kings 3:4 has no names-file cell. Gibeon is printed. Nehemiah 3 bsb is Gibeon. Gibeon is printed. Nehemiah 7 bsb is Gibeon. Gibeon is printed. | 		BL470	0	0	hebrew
@@ -718,7 +718,7 @@ E73555;E73795	יָפִיעַ	OT	person	5	Japhia	雅非亞	0	Japhia	bsb	Joshua 10
 E73556	לָכִישׁ	OT	person	24	Lachish	拉吉	0	Lachish	bsb	Joshua 10:31 has no Lachish cell. Lachish is printed. 2 Kings 18:14 has no names-file cell. The english column is Lachish. Lachish is printed. 2 Chronicles 11:9 bsb is Lachish. Lachish is printed. 2 Chronicles 25:27 has no names-file cell. The english column is Lachish. Lachish is printed. 2 Chronicles 32:9 bsb is Lachish. Lachish is printed. Nehemiah 11 bsb is Lachish. Lachish is printed. | 		BL711	0	0	hebrew
 E73557	דְּבִיר	OT	person	1	Debir	底璧	0		bsb	Joshua 10:3 bsb is Debir. Debir is printed. | 	BP995		0	0	hebrew
 E73558;E73908	עֶגְלֹון	OT	person	13	Eglon	伊磯倫	0	Eglon	bsb	Joshua 10:34 has no Eglon cell. Eglon is printed. Joshua 10:36 has no Eglon cell. Eglon is printed. | 	BP1037	BL361	0	0	hebrew
-E73560	בֵּית חֹורֹון	OT	person	14	Beythoron	伯‧和崙	0		bsb	Joshua 10:10 and 10:11 have no names-file cell. Beythoron is printed. Joshua 16:3 and 16:5 have no names-file cell. Beythoron is printed. 1 Samuel 13:18 has no names-file cell. Beythoron is printed. 1 Kings 9:17 has no names-file cell. Beythoron is printed. 1 Chronicles 6:68 has no names-file cell. The english column is Beythoron. Beythoron is printed. 1 Chronicles 7:24 has no names-file cell. The english column is Beythoron. Beythoron is printed. 2 Chronicles 8:5 has no names-file cell. The english column is Beythoron. Beythoron is printed. 2 Chronicles 25:13 has no names-file cell. The english column is Beythoron. Beythoron is printed. | 		BL1188;BL214;BL733;BL734	0	0	hebrew
+E73560	בֵּית חֹורֹון	OT	person	14	Beth-horon	伯‧和崙	0		bsb	Joshua 10:10 and 10:11 have no names-file cell. Beythoron is printed. Joshua 16:3 and 16:5 have no names-file cell. Beythoron is printed. 1 Samuel 13:18 has no names-file cell. Beythoron is printed. 1 Kings 9:17 has no names-file cell. Beythoron is printed. 1 Chronicles 6:68 has no names-file cell. The english column is Beythoron. Beythoron is printed. 1 Chronicles 7:24 has no names-file cell. The english column is Beythoron. Beythoron is printed. 2 Chronicles 8:5 has no names-file cell. The english column is Beythoron. Beythoron is printed. 2 Chronicles 25:13 has no names-file cell. The english column is Beythoron. Beythoron is printed. | 		BL1188;BL214;BL733;BL734	0	0	hebrew
 E73561	עֲזֵקָה	OT	person	7	Azekah	亞西加	0	Azekah	bsb	Joshua 10:10 bsb is Azekah. Azekah is printed. 2 Chronicles 11:9 bsb is Azekah. Azekah is printed. Nehemiah 11 bsb is Azekah. Azekah is printed. | 		BL128	0	0	hebrew
 E73562	מַקֵּדָה	OT	person	9	Makkedah	瑪基大	0	Makkedah	bsb	Joshua 10:10 bsb is Makkedah. Makkedah is printed. Joshua 15:41 bsb is Makkedah. Makkedah is printed. | 		BL760	0	0	hebrew
 E73563	אַיָּלֹון	OT	person	10	Aijalon	亞雅崙	0	Aijalon	bsb	Joshua 10:12 bsb is Aijalon. Aijalon is printed. 1 Samuel 14:31 has no names-file cell. Aijalon is printed. 2 Chronicles 11:10 bsb is Aijalon. Aijalon is printed. 2 Chronicles 28:18 bsb is Aijalon. Aijalon is printed. | 		BL1197;BL40	0	0	hebrew
@@ -731,7 +731,7 @@ E73571	מָדֹון	OT	person	2	Madon	瑪頓	0	Madon	bsb			BL752	0	0	hebrew
 E73573	אַכְשָׁף	OT	person	3	Achshaph	押煞	0	Achshaph	bsb	Joshua 11:1 bsb is Achshaph. Achshaph is printed. | 		BL17	0	0	hebrew
 E73575	דֹּור	OT	person	5	Dor	多珥	0	Naphoth-dor Naphoth-dor	bsb	Joshua 11:2 bsb is empty. The esv cell is Naphoth-dor. It is not the name alone. Dor is printed. Joshua 12:23 bsb is empty. The esv cell is Naphath-dor. It is not the name alone. Dor is printed. | 		BL341	0	0	hebrew
 E73576	מֵרֹום	OT	person	2	Merom	米倫	0	Merom	bsb			BL785	0	0	hebrew
-E73577	מִשְׂרְפֹות מַיִם	OT	person	2	Misrepotmayim	米斯利弗‧瑪音	0		bsb	Joshua 11:8 has no names-file cell. Misrepotmayim is printed. Joshua 13:6 has no names-file cell. Misrepotmayim is printed. | 		BL806	0	0	hebrew
+E73577	מִשְׂרְפֹות מַיִם	OT	person	2	Misrephoth-maim	米斯利弗‧瑪音	0		bsb	Joshua 11:8 has no names-file cell. Misrepotmayim is printed. Joshua 13:6 has no names-file cell. Misrepotmayim is printed. | 		BL806	0	0	hebrew
 E73578;E73619	מִצְפֶּה	OT	person	5	Mizpeh	米斯巴	0	Mizpeh	bsb	Joshua 11:8 bsb is Mizpeh. Mizpeh is printed. 1 Samuel 22:3 bsb is Mizpeh. Mizpeh is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)		BL1213;BL812;BL813;BL814;BL979	1	1	hebrew
 E73579	בַּעַל גָּד	OT	person	3	Baal-gad	巴力‧迦得	0	Seir	bsb	Joshua 11:17 has no names-file cell. Baalgod is printed. Joshua 13:5 has no names-file cell. Baalgod is printed. | 		BL140	0	0	hebrew
 E73581	עֲנָב	OT	person	2	Anab	亞拿伯	0	Anab	bsb			BL60	0	0	hebrew
@@ -755,7 +755,7 @@ E73611	גְּשׁוּר	OT	person	9	Geshur	基述	0	Geshur	bsb	2 Samuel 14:23 ha
 E73612	מַעֲכָת	OT	person	1	Maacath	瑪迦	0	Maacath	bsb		BP1840		0	0	hebrew
 E73613	בֵּית בַּעַל מְעֹון	OT	person	1	Beytbaalmeon	伯‧巴力‧勉	0		bsb	Joshua 13:17 has no names-file cell. Beytbaalmeon is printed. | 		BL193	0	0	hebrew
 E73614	מֵיפַעַת	OT	person	4	Mephaath	米法押	0	Mephaath	bsb	Joshua 13:18 bsb is Mephaath. Mephaath is printed. | 		BL780	0	0	hebrew
-E73615	צֶרֶת הַשַּׁחַר	OT	person	1	Tserethasahar	細列‧哈沙轄	0		bsb	Joshua 13:19 has no names-file cell. Tserethasahar is printed. | 			0	0	hebrew
+E73615	צֶרֶת הַשַּׁחַר	OT	person	1	Zereth-shahar	細列‧哈沙轄	0		bsb	Joshua 13:19 has no names-file cell. Tserethasahar is printed. | 			0	0	hebrew
 E73617	רַבָּה	OT	person	10	Rabbah	拉巴	0	Rabbah	bsb	Deuteronomy 3:11 bsb is Rabbah. The morphology gloss is much. Rabbah is printed. Joshua 15:60 bsb is Rabbah. Rabbah is printed. 2 Samuel 12:26 bsb is Rabbah. The morphology gloss is much. Rabbah is printed. 2 Samuel 12:29 has no names-file cell. Rabbah is printed. | 		BL966	0	0	hebrew
 E73620	בְּטֹנִים	OT	person	1	Betonim	比多寧	0		bsb	Joshua 13:26 bsb is Betonim. Betonim is printed. | 		BL243	0	0	hebrew
 E73621	לִדְבִר	OT	person	1	Debir	底璧	0		bsb	Joshua 13:26 bsb is Debir. Debir is printed. | 		BL327	0	0	hebrew
@@ -763,12 +763,12 @@ E73622	בֵּית הָרָם	OT	person	1	Beythorom	伯‧亞蘭	0		bsb	Joshua 13
 E73623	צָפֹון	OT	person	2	Zaphon	撒分	0		bsb	Joshua 13:27 bsb is Zaphon. Zaphon is printed. Judges 12:1 has no names-file cell. Zaphon is printed. | 1 TC variant verse(s)		BL1241	0	1	hebrew
 E73626;E78939	אַדָּר	OT	person	2	Adar	亞大	0	Addar	bsb	Joshua 15:3 has no names-file cell. Adara is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP80		1	1	hebrew
 E73627	קַרְקַע	OT	person	1	Qarqaa	甲加	0		bsb	Joshua 15:3 has no names-file cell. Qarqaa is printed. | 			0	0	hebrew
-E73628	בֵּית חָגְלָה	OT	person	3	Beythogla	伯‧曷拉	0		bsb	Joshua 15:6 has no names-file cell. Beythogla is printed. | 		BL213	0	0	hebrew
-E73629	בֵּית הָעֲרָבָה	OT	person	3	Beythaaraba	伯‧亞拉巴	0		bsb	Joshua 15:6 has no names-file cell. Beythaaraba is printed. Joshua 15:61 has no names-file cell. Beythaaraba is printed. | 		BL188	0	0	hebrew
+E73628	בֵּית חָגְלָה	OT	person	3	Beth-hoglah	伯‧曷拉	0		bsb	Joshua 15:6 has no names-file cell. Beythogla is printed. | 		BL213	0	0	hebrew
+E73629	בֵּית הָעֲרָבָה	OT	person	3	Beth-arabah	伯‧亞拉巴	0		bsb	Joshua 15:6 has no names-file cell. Beythaaraba is printed. Joshua 15:61 has no names-file cell. Beythaaraba is printed. | 		BL188	0	0	hebrew
 E73630	בֹּהַן	OT	person	2	Bohan	波罕	0		bsb	Joshua 15:6 bsb is Bohan. Bohan is printed. | 	BP521		0	0	hebrew
 E73631	מַעֲלֵה אֲדֻמִּים	OT	person	2	Maaleadumim	亞都冥斜坡	0		bsb	Joshua 15:7 has no names-file cell. Maaleadumim is printed. | 			0	0	hebrew
 E73632	עֵין שֶׁמֶשׁ	OT	person	2	Eynsemes	隱‧示麥	0		bsb	Joshua 15:7 has no names-file cell. Eynsemes is printed. | 		BL396	0	0	hebrew
-E73633	עֵין רֹגֵל	OT	person	4	Eynrogel	隱‧羅結	0		bsb	Joshua 15:7 has no names-file cell. Eynrogel is printed. 2 Samuel 17:17 has no names-file cell. Eynrogel is printed. 1 Kings 1:9 has no names-file cell. Eynrogel is printed. | 		BL395	0	0	hebrew
+E73633	עֵין רֹגֵל	OT	person	4	En-rogel	隱‧羅結	0		bsb	Joshua 15:7 has no names-file cell. Eynrogel is printed. 2 Samuel 17:17 has no names-file cell. Eynrogel is printed. 1 Kings 1:9 has no names-file cell. Eynrogel is printed. | 		BL395	0	0	hebrew
 E73634	בֶּן הִנֹּם	OT	person	9	Ben-hinnom	欣嫩子	0	Valley	bsb	Joshua 15:8 has no names-file cell. Benhinom is printed. 2 Chronicles 28:3 has no names-file cell. The english column is Benhinom. Benhinom is printed. 2 Chronicles 33:6 has no names-file cell. The english column is Benhinom. Benhinom is printed. | 1 EN variant verse(s) -> overrides file		BL1196	1	0	hebrew
 E73635	הִנֹּם	OT	person	4	Hinnom	欣嫩谷	0	Hinnom	bsb	Joshua 15:8 bsb is Hinnom. Hinnom is printed. 2 Kings 23:10 bsb is empty. The esv cell is Hinnom. Hinnom is printed. Nehemiah 11 bsb is Hinnom. Hinnom is printed. | 1 TC variant verse(s)		BL1207;BL1226	0	1	hebrew
 E73638	נֶפְתֹּוחַ	OT	person	2	Nephtoah	尼弗多亞	0		bsb	Joshua 15:9 bsb is Nephtoah. Nephtoah is printed. | 		BL888	0	0	hebrew
@@ -778,7 +778,7 @@ E73642	כְּסָלֹון	OT	person	1	Chesalon	基撒崙	0		bsb	Joshua 15:10 bsb
 E73643	בֵּית שֶׁמֶשׁ	OT	person	20	Beth-shemesh	伯‧示麥	0		bsb	Joshua 15:10 has no names-file cell. Beytsemes is printed. 1 Samuel 6:9, 6:12, 6:13, 6:15, 6:19, and 6:20 have no names-file cell. Beytsemes is printed. 1 Kings 4:9 has no names-file cell. Beytsemes is printed. 2 Kings 14:11 and 14:13 have no names-file cell. The english column is Beytsemes. Beytsemes is printed. 1 Chronicles 6:59 has no names-file cell. The english column is Beytsemes. Beytsemes is printed. 2 Chronicles 25:21 and 25:23 have no names-file cell. The english column is Beytsemes. Beytsemes is printed. 2 Chronicles 28:18 has no names-file cell. The english column is Beytsemes. Beytsemes is printed. | 		BL234;BL235;BL236;BL557	0	0	hebrew
 E73644	שִׁכְּרֹון	OT	person	1	Sikerona	施基崙	0		bsb	Joshua 15:11 has no names-file cell. Sikerona is printed. | 			0	0	hebrew
 E73645	יַבְנְאֵל	OT	person	2	Jabneel	雅比聶	0		bsb	Joshua 15:11 bsb is Jabneel. Jabneel is printed. | 		BL613;BL614	0	0	hebrew
-E73646	קִרְיַת סֵפֶר	OT	person	4	Qiryatseper	基列‧西弗	0		bsb	Joshua 15:15 has no names-file cell. Qiryatseper is printed. Joshua 15:16 has no names-file cell. Qiryatseper is printed. | 		BL703	0	0	hebrew
+E73646	קִרְיַת סֵפֶר	OT	person	4	Kiriath-sepher	基列‧西弗	0		bsb	Joshua 15:15 has no names-file cell. Qiryatseper is printed. Joshua 15:16 has no names-file cell. Qiryatseper is printed. | 		BL703	0	0	hebrew
 E73647	עַכְסָה	OT	person	5	Acsah	押撒	0	Achsah	bsb	Joshua 15:16 bsb is Acsah. Acsah is printed. Joshua 15:17 bsb is Acsah. Acsah is printed. | 	BP67;BP68		0	0	hebrew
 E73648	עָתְנִיאֵל	OT	person	7	Othniel	俄陀聶	0	Othniel	bsb		BP2259		0	0	hebrew
 E73652	קַבְצְאֵל	OT	person	3	Kabzeel	甲薛	0	Kabzeel	bsb			BL660	0	0	hebrew
@@ -798,8 +798,8 @@ E73665	שְׁמַע	OT	person	1	Shema	示瑪	0	Shema	bsb			BL1071	0	0	hebrew
 E73666	מֹולָדָה	OT	person	4	Moladah	摩拉大	0	Moladah	bsb	Joshua 15:26 bsb is Moladah. Moladah is printed. Nehemiah 11 bsb is Moladah. Moladah is printed. | 		BL816	0	0	hebrew
 E73667	חֲצַר גַּדָּה	OT	person	1	Hatsargada	哈薩‧迦大	0		bsb	Joshua 15:27 has no names-file cell. Hatsargada is printed. | 		BL538	0	0	hebrew
 E73668	חֶשְׁמֹון	OT	person	1	Heshmon	黑實門	0		bsb	Joshua 15:27 bsb is Heshmon. Heshmon is printed. | 		BL566	0	0	hebrew
-E73669	בֵּית פֶּלֶט	OT	person	2	Beytpalet	伯‧帕列	0		bsb	Joshua 15:27 has no names-file cell. Beytpalet is printed. Nehemiah 11:26 has no cell. The english column stays Beytpalet. Beytpalet is printed. | 			0	0	hebrew
-E73670	חֲצַר שׁוּעָל	OT	person	4	Hatsarsual	哈薩‧書亞	0		bsb	Joshua 15:28 has no names-file cell. Hatsarsual is printed. 1 Chronicles 4:28 has no names-file cell. The english column is Hatsarsual. Hatsarsual is printed. Nehemiah 11:27 has no cell. The english column stays Hatsarsual. Hatsarsual is printed. | 		BL539	0	0	hebrew
+E73669	בֵּית פֶּלֶט	OT	person	2	Beth-pelet	伯‧帕列	0		bsb	Joshua 15:27 has no names-file cell. Beytpalet is printed. Nehemiah 11:26 has no cell. The english column stays Beytpalet. Beytpalet is printed. | 			0	0	hebrew
+E73670	חֲצַר שׁוּעָל	OT	person	4	Hazar-shual	哈薩‧書亞	0		bsb	Joshua 15:28 has no names-file cell. Hatsarsual is printed. 1 Chronicles 4:28 has no names-file cell. The english column is Hatsarsual. Hatsarsual is printed. Nehemiah 11:27 has no cell. The english column stays Hatsarsual. Hatsarsual is printed. | 		BL539	0	0	hebrew
 E73671	בִּזְיֹותְיָה	OT	person	1	Biziothiah	比斯約他	0		bsb	Joshua 15:28 bsb is Biziothiah. Biziothiah is printed. | 		BL251	0	0	hebrew
 E73672	עֶצֶם	OT	person	3	Ezem	以森	0	Ezem	bsb	Joshua 15:29 bsb is Ezem. Ezem is printed. | 		BL422	0	0	hebrew
 E73673	אֶלְתֹּולַד	OT	person	2	Eltolad	伊勒多臘	0	Eltolad	bsb			BL380	0	0	hebrew
@@ -809,12 +809,12 @@ E73676;E78714	מַדְמַנָּה	OT	person	2	Madmannah	麥瑪拿	0	Madmannah	b
 E73677	סַנְסַנָּה	OT	person	1	Sansannah	三撒拿	0	Sansannah	bsb			BL1026	0	0	hebrew
 E73678	לְבָאֹות	OT	person	1	Lebaoth	利巴勿	0		bsb	Joshua 15:32 bsb is Lebaoth. Lebaoth is printed. | 		BL721	0	0	hebrew
 E73679	שִׁלְחִים	OT	person	1	Shilhim	實忻	0		bsb	Joshua 15:32 bsb is Shilhim. Shilhim is printed. | 		BL1079	0	0	hebrew
-E73680	עֵין רִמֹּון	OT	person	3	Ayinwerimon	音‧臨門	0		bsb	Joshua 15:32 has no names-file cell. Ayinwerimon is printed. 1 Chronicles 4:32 has no names-file cell. The english column is Ayinwerimon. Ayinwerimon is printed. | 		BL394	0	0	hebrew
+E73680	עֵין רִמֹּון	OT	person	3	En-rimmon	音‧臨門	0		bsb	Joshua 15:32 has no names-file cell. Ayinwerimon is printed. 1 Chronicles 4:32 has no names-file cell. The english column is Ayinwerimon. Ayinwerimon is printed. | 		BL394	0	0	hebrew
 E73681	אֶשְׁתָּאֹל	OT	person	7	Eshtaol	以實陶	0	Eshtaol	bsb	Joshua 15:33 bsb is Eshtaol. Eshtaol is printed. | 		BL411	0	0	hebrew
 E73682	צָרְעָה	OT	person	10	Zorah	瑣拉	0	Zorah	bsb	Joshua 15:33 bsb is Zorah. Zorah is printed. 2 Chronicles 11:10 bsb is Zorah. Zorah is printed. Nehemiah 11 bsb is Zorah. Zorah is printed. | 		BL1275	0	0	hebrew
 E73683	אַשְׁנָה	OT	person	2	Ashnah	亞實拿	0	Ashnah	bsb			BL105	0	0	hebrew
 E73684;E78794	זָנֹוחַ	OT	person	5	Zanoah	撒挪亞	0	Zanoah	bsb	Joshua 15:34 bsb is Zanoah. Zanoah is printed. Joshua 15:56 bsb is Zanoah. Zanoah is printed. Nehemiah 3 bsb is Zanoah. Zanoah is printed. Nehemiah 11:30 the spelling is holem without vav. Zanoah is printed. | 		BL1239;BL1240	0	0	hebrew
-E73685	עֵין גַּנִּים	OT	person	3	Eynganim	隱‧干寧	0		bsb	Joshua 15:34 has no names-file cell. Eynganim is printed. | 		BL387;BL388	0	0	hebrew
+E73685	עֵין גַּנִּים	OT	person	3	En-gannim	隱‧干寧	0		bsb	Joshua 15:34 has no names-file cell. Eynganim is printed. | 		BL387;BL388	0	0	hebrew
 E73686	עֵינָם	OT	person	1	Enam	以楠	0		bsb	Joshua 15:34 bsb is Enam. Enam is printed. | 		BL384	0	0	hebrew
 E73687	שֹׂוכֹה	OT	person	8	Socoh	梭哥	0	Socoh	bsb	Joshua 15:35 bsb is Socoh. Socoh is printed. Joshua 15:48 bsb is Socoh. Socoh is printed. 1 Chronicles 4:18 bsb is Soco. The english column is Socoh. Soco is printed. 2 Chronicles 11:7 bsb is Soco. The english column is Socoh. Soco is printed. 2 Chronicles 28:18 bsb is Soco. The english column is Socoh. Soco is printed. | 1 EN variant verse(s) -> overrides file		BL1105;BL1106	1	0	hebrew
 E73688	שַׁעֲרַיִם	OT	person	3	Shaaraim	沙拉音	0	Shaaraim	bsb	Joshua 15:36 bsb is Shaaraim. Shaaraim is printed. 1 Chronicles 4:31 bsb is Shaaraim. Shaaraim is printed. | 		BL1055	0	0	hebrew
@@ -831,7 +831,7 @@ E73698	כַּבֹּון	OT	person	1	Cabbon	迦本	0	Cabbon	bsb			BL263	0	0	hebre
 E73699	לַחְמָס	OT	person	1	Lahmas	拉幔	0	Lahmam	bsb	ESV majority is Lahmam. BSB spelling is used. | 		BL712	0	0	hebrew
 E73700	כִּתְלִישׁ	OT	person	1	Chitlish	基提利	0	Chitlish	bsb			BL298	0	0	hebrew
 E73701	גְּדֵרֹות	OT	person	2	Gederoth	基低羅	0		bsb	Joshua 15:41 bsb is Gederoth. Gederoth is printed. 2 Chronicles 28:18 bsb is Gederoth. Gederoth is printed. | 		BL453	0	0	hebrew
-E73702	בֵּית דָּגֹון	OT	person	2	Beytdagon	伯‧大袞	0		bsb	Joshua 15:41 has no names-file cell. Beytdagon is printed. | 		BL197;BL198	0	0	hebrew
+E73702	בֵּית דָּגֹון	OT	person	2	Beth-dagon	伯‧大袞	0		bsb	Joshua 15:41 has no names-file cell. Beytdagon is printed. | 		BL197;BL198	0	0	hebrew
 E73704	עֶתֶר	OT	person	2	Ether	以帖	0	Ether	bsb			BL418	0	0	hebrew
 E73705	עָשָׁן	OT	person	4	Ashan	亞珊	0	Ashan	bsb	Joshua 15:42 bsb is Ashan. Ashan is printed. | 		BL100	0	0	hebrew
 E73706;E74040	יִפְתָּח	OT	person	30	Jephthah	耶弗他	0	Jephthah	bsb	Joshua 15:43 bsb is Iphtah. Iphtah is printed. Judges 11:6 bsb is empty. The esv cell is Jephthah. Jephthah is printed. At the other Judges 11 verses the bsb cell is Jephthah. Jephthah is printed. Judges 12:1, 12:2, 12:4, and 12:7 bsb is Jephthah. Jephthah is printed. 1 Samuel 12:11 bsb is Jephthah. Jephthah is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP839	BL598	1	1	hebrew
@@ -842,7 +842,7 @@ E73710;E78699	מָרֵשָׁה	OT	person	8	Mareshah	瑪利沙	0	Mareshah	bsb	Jos
 E73711;E79121	שָׁמִיר	OT	person	4	Shamir	沙密	0	Shamir	bsb	Joshua 15:48 bsb is Shamir. Shamir is printed. | 		BL1060;BL1061	0	0	hebrew
 E73712	יַתִּר	OT	person	4	Jattir	雅提珥	0	Jattir	bsb	Joshua 15:48 bsb is Jattir. Jattir is printed. | 		BL626	0	0	hebrew
 E73713	דַּנָּה	OT	person	1	Dannah	大拿	0		bsb	Joshua 15:49 bsb is Dannah. Dannah is printed. | 		BL324	0	0	hebrew
-E73714	קִרְיַת סַנָּה	OT	person	1	Qiryatsana	基列‧薩拿	0		bsb	Joshua 15:49 has no names-file cell. Qiryatsana is printed. | 		BL702	0	0	hebrew
+E73714	קִרְיַת סַנָּה	OT	person	1	Kiriath-sannah	基列‧薩拿	0		bsb	Joshua 15:49 has no names-file cell. Qiryatsana is printed. | 		BL702	0	0	hebrew
 E73715	אֶשְׁתְּמֹעַ	OT	person	6	Eshtemoa	以實提莫	0	Eshtemoa	bsb	Joshua 15:50 bsb is Eshtemoh. Eshtemoh is printed. Joshua 21:14 bsb is Eshtemoa. Eshtemoa is printed. 1 Samuel 30:28 bsb is Eshtemoa. Eshtemoa is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP1219	BL412;BL413	1	1	hebrew
 E73716	עָנִים	OT	person	1	Anim	亞念	0	Anim	bsb			BL67	0	0	hebrew
 E73717	חֹלֹן	OT	person	3	Holon	何崙	0	Holon	bsb	Joshua 15:51 bsb is Holon. Holon is printed. | 1 TC variant verse(s)		BL572;BL573	0	1	hebrew
@@ -861,17 +861,17 @@ E73729;E76453	יִזְרְעֶאל	OT	person	36	Jezreel	耶斯列	0	Jezreel	bsb	
 E73730	יָקְדְעָם	OT	person	1	Jokdeam	約甸	0	Jokdeam	bsb			BL646	0	0	hebrew
 E71797;E73732	גִּבְעָה	OT	person	45	Gibeah	基比亞	0	Gibeah	bsb	Judges 20:4 and 20:31 have no names-file cell. Gibeah is printed. Judges 20:13 names-file row is blank. Gibeah is printed. 1 Samuel 10:10 and 10:26 have no names-file cell. Gibeah is printed. 1 Samuel 23:19 has no names-file cell. Gibeah is printed. 1 Samuel 26:1 has no names-file cell. Gibeah is printed. 2 Samuel 21:6 bsb is Gibeah. The morphology is a common noun. Gibeah is printed. 2 Samuel 23:29 bsb is Gibeah. The morphology is a common noun. Gibeah is printed. 2 Chronicles 13:2 bsb is Gibeah. Gibeah is printed. | 		BL466;BL467	0	0	hebrew
 E73733	חַלְחוּל	OT	person	1	Halhul	哈忽	0		bsb	Joshua 15:58 bsb is Halhul. Halhul is printed. | 		BL509	0	0	hebrew
-E73734	בֵּית צוּר	OT	person	4	Beyttsur	伯‧夙	0		bsb	Joshua 15:58 has no names-file cell. Beyttsur is printed. 1 Chronicles 2:45 has no names-file cell. The english column is Beyttsur. Beyttsur is printed. 2 Chronicles 11:7 has no names-file cell. The english column is Beyttsur. The gloss is Beth Zur. Beyttsur is printed. Nehemiah 3:16 has no names-file cell. The english column is Beyttsur. Beyttsur is printed. | 		BL242	0	0	hebrew
+E73734	בֵּית צוּר	OT	person	4	Beth-zur	伯‧夙	0		bsb	Joshua 15:58 has no names-file cell. Beyttsur is printed. 1 Chronicles 2:45 has no names-file cell. The english column is Beyttsur. Beyttsur is printed. 2 Chronicles 11:7 has no names-file cell. The english column is Beyttsur. The gloss is Beth Zur. Beyttsur is printed. Nehemiah 3:16 has no names-file cell. The english column is Beyttsur. Beyttsur is printed. | 		BL242	0	0	hebrew
 E73735	גְּדֹר	OT	person	4	Gedor	基多	0	Gedor	bsb	Joshua 15:58 bsb is Gedor. Gedor is printed. | 1 TC variant verse(s)	BP1292	BL455;BL456	0	1	hebrew
 E73736	מַעֲרָת	OT	person	1	Maarath	瑪臘	0		bsb	Joshua 15:59 bsb is Maarath. Maarath is printed. | 		BL745	0	0	hebrew
 E73737	בֵּית עֲנֹות	OT	person	1	Beytanot	伯‧亞諾	0		bsb	Joshua 15:59 has no names-file cell. Beytanot is printed. | 		BL185	0	0	hebrew
 E73738	אֶלְתְּקֹן	OT	person	1	Eltekon	伊勒提君	0		bsb	Joshua 15:59 bsb is Eltekon. Eltekon is printed. | 		BL379	0	0	hebrew
-E73739	קִרְיַת בַּעַל	OT	person	2	Qiryatbaal	基列‧巴力	0		bsb	Joshua 15:60 has no names-file cell. Qiryatbaal is printed. | 		BL699	0	0	hebrew
+E73739	קִרְיַת בַּעַל	OT	person	2	Kiriath-baal	基列‧巴力	0		bsb	Joshua 15:60 has no names-file cell. Qiryatbaal is printed. | 		BL699	0	0	hebrew
 E73740	מִדִּין	OT	person	1	Middin	密丁	0		bsb	Joshua 15:61 bsb is Middin. Middin is printed. | 		BL795	0	0	hebrew
 E73741	סְכָכָה	OT	person	1	Secacah	西迦迦	0		bsb	Joshua 15:61 bsb is Secacah. Secacah is printed. | 		BL1039	0	0	hebrew
 E73742	נִבְשָׁן	OT	person	1	Nibshan	匿珊	0		bsb	Joshua 15:62 bsb is Nibshan. Nibshan is printed. | 		BL893	0	0	hebrew
 E73743	עִיר הַמֶּלַח	OT	person	1	Irhamelah	鹽城	0		bsb	Joshua 15:62 has no names-file cell. Irhamelah is printed. | 			0	0	hebrew
-E73744	עֵין גֶּדִי	OT	person	6	Eyngedi	隱‧基底	0		bsb	Joshua 15:62 has no names-file cell. Eyngedi is printed. 1 Samuel 23:29 has no names-file row. Eyngedi is printed. 1 Samuel 24:1 has no names-file cell. Eyngedi is printed. | 		BL389	0	0	hebrew
+E73744	עֵין גֶּדִי	OT	person	6	En-gedi	隱‧基底	0		bsb	Joshua 15:62 has no names-file cell. Eyngedi is printed. 1 Samuel 23:29 has no names-file row. Eyngedi is printed. 1 Samuel 24:1 has no names-file cell. Eyngedi is printed. | 		BL389	0	0	hebrew
 E73748	עַטְרֹות אַדָּר	OT	person	2	Atrotadar	亞他綠‧亞達	0		bsb	Joshua 16:5 has no names-file cell. Atrotadar is printed. | 		BL115	0	0	hebrew
 E73749	מִכְמְתָת	OT	person	2	Michmethath	密米他	0		bsb	Joshua 16:6 bsb is Michmethath. Michmethath is printed. | 		BL794	0	0	hebrew
 E73750	תַּאֲנַת שִׁלֹה	OT	person	1	Taanatsilo	他納‧示羅	0		bsb	Joshua 16:6 has no names-file cell. Taanatsilo is printed. | 		BL1125	0	0	hebrew
@@ -962,7 +962,7 @@ E73842	עֵין חָצֹור	OT	person	1	Eynhatsor	隱‧夏瑣	0		bsb	Joshua 19
 E73843	יִרְאֹון	OT	person	1	Iron	以利穩	0		bsb	Joshua 19:38 bsb is Iron. Iron is printed. | 		BL1233	0	0	hebrew
 E73844	מִגְדַּל אֵל	OT	person	1	Migdalel	密大‧伊勒	0		bsb	Joshua 19:38 has no names-file cell. Migdalel is printed. | 		BL797	0	0	hebrew
 E73845	חֳרֵם	OT	person	1	Horem	和璉	0		bsb	Joshua 19:38 bsb is Horem. Horem is printed. | 		BL577	0	0	hebrew
-E73846	בֵּית עֲנָת	OT	person	3	Beytanat	伯‧亞納	0		bsb	Joshua 19:38 has no names-file cell. Beytanat is printed. | 		BL184	0	0	hebrew
+E73846	בֵּית עֲנָת	OT	person	3	Beth-anath	伯‧亞納	0		bsb	Joshua 19:38 has no names-file cell. Beytanat is printed. | 		BL184	0	0	hebrew
 E73847	עִיר שֶׁמֶשׁ	OT	person	1	Irsames	伊珥‧示麥	0		bsb	Joshua 19:41 has no names-file cell. Irsames is printed. | 		BL600	0	0	hebrew
 E73848	שַׁעֲלַבִּין	OT	person	1	Shaalabbin	沙拉賓	0	Shaalabbin	bsb			BL1052	0	0	hebrew
 E73849	יִתְלָה	OT	person	1	Ithlah	伊提拉	0	Ithlah	bsb			BL602	0	0	hebrew
@@ -971,7 +971,7 @@ E73852	גִּבְּתֹון	OT	person	6	Gibbethon	基比頓	0	Gibbethon	bsb			BL
 E73853	בַּעֲלַת	OT	person	3	Baalath	巴拉	0	Baalath	bsb			BL136;BL137	0	0	hebrew
 E73854;E77746	יְהוּד	OT	person	8	Judah	猶大	0	Judah	bsb	Joshua 19:45 bsb is Jehud. Jehud is printed. Ezra 5:1 and 5:8 bsb is Judah. The gloss is Judaea. The english column stays Jehud. Judah is printed. Ezra 7:14 bsb is Judah. The gloss is Judaea. The english column stays Jehud. Judah is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)		BL632;BL657	1	1	hebrew
 E73855	בְּנֵי בְרַק	OT	person	1	Beneyberaq	比尼‧比拉	0		bsb	Joshua 19:45 has no names-file cell. Beneyberaq is printed. | 		BL173	0	0	hebrew
-E73856	גַּת רִמֹּון	OT	person	4	Gatrimon	迦特‧臨門	0		bsb	Joshua 19:45 has no names-file cell. Gatrimon is printed. 1 Chronicles 6:69 has no names-file cell. The english column is Gatrimon. Gatrimon is printed. | 		BL444;BL445	0	0	hebrew
+E73856	גַּת רִמֹּון	OT	person	4	Gath-rimmon	迦特‧臨門	0		bsb	Joshua 19:45 has no names-file cell. Gatrimon is printed. 1 Chronicles 6:69 has no names-file cell. The english column is Gatrimon. Gatrimon is printed. | 		BL444;BL445	0	0	hebrew
 E73857	יַרְקֹון	OT	person	1	Yarqon	美‧耶昆	0		bsb	Joshua 19:46 bsb is empty. The esv cell is Me-jarkon. It is not the name alone. Yarqon is printed. | 		BL778	0	0	hebrew
 E73858	רַקֹּון	OT	person	1	Rakkon	拉昆	0		bsb	Joshua 19:46 bsb is Rakkon. Rakkon is printed. | 		BL971	0	0	hebrew
 E73859	יָפֹו	OT	person	4	Joppa	約帕	0	Israel	bsb	Joshua 19:46 bsb is Joppa. Joppa is printed. Ezra 3:7 the aleph spelling is this row. bsb is Joppa. Joppa is printed. | 		BL652	0	0	hebrew
@@ -1006,13 +1006,13 @@ E73898	בֹּכִים	OT	person	2	Bochim	波金	0	Bochim	bsb			BL252	0	0	hebrew
 E73900	תִּמְנַת חֶרֶס	OT	person	1	Timnatheres	亭拿‧希烈	0		bsb	Judges 2:9 has no names-file cell. Timnatheres is printed. | 		BL1166	0	0	hebrew
 E73901;E74772	עַשְׁתֹּרֶת	OT	person	9	Ashtoreths	亞斯她錄	0	Ashtoreth	bsb	Judges 2:13 bsb is Ashtoreths. Ashtoreths is printed. Judges 10:6 bsb is Ashtoreths. Ashtoreths is printed. 1 Samuel 7:3 bsb is Ashtoreths. Ashtoreths is printed. 1 Samuel 12:10 bsb is Ashtoreths. Ashtoreths is printed. 1 Samuel 31:10 bsb is Ashtoreths. Ashtoreths is printed. 2 Kings 23:13 bsb is Ashtoreth. The gloss is Astarte. Ashtoreth is printed. | 1 EN variant verse(s) -> overrides file	BP341	BL106	1	0	hebrew
 E73905	בַּעַל חֶרְמֹון	OT	person	2	Baalhermon	巴力‧黑們	0		bsb	Judges 3:3 has no names-file cell. Baalhermon is printed. 1 Chronicles 5:23 has no names-file cell. The english column is Baalhermon. Baalhermon is printed. | 		BL143;BL829	0	0	hebrew
-E73906	כּוּשַׁן רִשְׁעָתָיִם	OT	person	4	Kusanrisatayim	古珊‧利薩田	0		bsb	Judges 3:8 and 3:10 have no names-file cell. Kusanrisatayim is printed. | 			0	0	hebrew
+E73906	כּוּשַׁן רִשְׁעָתָיִם	OT	person	4	Cushan-rishathaim	古珊‧利薩田	0		bsb	Judges 3:8 and 3:10 have no names-file cell. Kusanrisatayim is printed. | 			0	0	hebrew
 E73909	אֵהוּד	OT	person	9	Ehud	以笏	0	Ehud	bsb		BP1039;BP1040		0	0	hebrew
 E73921	שְׂעִירָה	OT	person	1	Seirata	西伊拉	0		bsb	Judges 3:26 has no names-file cell. Seirata is printed. | 			0	0	hebrew
 E73922	שַׁמְגַּר	OT	person	2	Shamgar	珊迦	0	Shamgar	bsb		BP2534		0	0	hebrew
 E73923	עֲנָת	OT	person	2	Anath	亞拿	0	Anath	bsb		BP261		0	0	hebrew
 E73925	סִיסְרָא	OT	person	21	Sisera	西西拉	0	Sisera	bsb	Judges 4:13 bsb is empty. The esv cell is Sisera. Sisera is printed. Nehemiah 7 bsb is Sisera. Sisera is printed. | 	BP2757		0	0	hebrew
-E73926	חֲרֹשֶׁת הַגֹּויִם	OT	person	3	Harosethagoyim	夏羅設‧哈歌印	0		bsb	Judges 4:2, 4:13, and 4:16 have no names-file cell. Harosethagoyim is printed. | 			0	0	hebrew
+E73926	חֲרֹשֶׁת הַגֹּויִם	OT	person	3	Harosheth-hagoyim	夏羅設‧哈歌印	0		bsb	Judges 4:2, 4:13, and 4:16 have no names-file cell. Harosethagoyim is printed. | 			0	0	hebrew
 E73928	לַפִּידֹות	OT	person	1	Lappidoth	拉比多	0	Lappidoth	bsb		BP1810		0	0	hebrew
 E73930	בָּרָק	OT	person	13	Barak	巴拉	0	Barak	bsb	Judges 4:10 bsb is empty. The esv cell is Barak. Barak is printed. Judges 4:15 bsb is empty. The esv cell is Barak. Barak is printed. | 	BP401		0	0	hebrew
 E73931	אֲבִינֹעַם	OT	person	4	Abinoam	亞比挪菴	0	Abinoam	bsb	Judges 4:6 bsb is Abinoam. Abinoam is printed. | 	BP46		0	0	hebrew
@@ -1028,7 +1028,7 @@ E73998	בֵּית הַשִּׁטָּה	OT	person	1	Beythasitta	伯‧哈示他	0
 E73999	צְרֵרָה	OT	person	1	Tsererata	西利拉	0		bsb	Judges 7:22 has no names-file cell. Tsererata is printed. | 			0	0	hebrew
 E74000	אָבֵל מְחֹולָה	OT	person	3	Abelmehola	亞伯‧米何拉	0		bsb	Judges 7:22 has no names-file cell. Abelmehola is printed. 1 Kings 4:12 has no names-file cell. Abelmehola is printed. 1 Kings 19:16 has no names-file cell. The english column is Abelmehola. Abelmehola is printed. | 		BL8	0	0	hebrew
 E74001	טַבָּת	OT	person	1	Tabbath	他巴	0		bsb	Judges 7:22 bsb is Tabbath. Tabbath is printed. | 		BL1126	0	0	hebrew
-E74002	בֵּית בָּרָה	OT	person	2	Beytbara	伯‧巴拉	0		bsb	Judges 7:24 has no names-file cell. Beytbara is printed. | 		BL194	0	0	hebrew
+E74002	בֵּית בָּרָה	OT	person	2	Beth-barah	伯‧巴拉	0		bsb	Judges 7:24 has no names-file cell. Beytbara is printed. | 		BL194	0	0	hebrew
 E74003	עֹרֵב	OT	person	7	Oreb	俄立	0	Oreb	bsb		BP2255		0	0	hebrew
 E74004	זְאֵב	OT	person	6	Zeeb	西伊伯	0	Zeeb	bsb		BP3033		0	0	hebrew
 E74006	זֶבַח	OT	person	12	Zebah	西巴	0	Zebah	bsb		BP2997		0	0	hebrew
@@ -1066,7 +1066,7 @@ E74088	דָּגֹון	OT	person	13	Dagon	大袞	0	Dagon	bsb		BP969		0	0	hebrew
 E74091	מִיכָיְהוּ	OT	person	21	Micaiah	米該雅	0	Micaiah	bsb	Judges 17:1 and 17:4 bsb is Micah. Micah is printed. 2 Chronicles 18:7, 18:12, 18:13, 18:23, 18:24, 18:25, and 18:27 bsb is Micaiah. Verse 8 bsb is empty. The english column is Micaiah. The gloss is prophet. Micaiah is printed. | 1 EN variant verse(s) -> overrides file; 2 TC variant verse(s)	BP2050;BP2054;BP2071		1	2	hebrew
 E74093	מִיכָה	OT	person	33	Micah	米迦	0	Micah	bsb	2 Chronicles 18:14 bsb is Micaiah. The english column is Micah. Micaiah is printed. 2 Chronicles 34:20 bsb is Micah. Micah is printed. Nehemiah 11:17 the bsb cell is empty. The english column is Micah. Micah is printed. | 1 EN variant verse(s) -> overrides file; 2 TC variant verse(s)	BP2049;BP2050;BP2051;BP2052;BP2054		1	2	hebrew
 E74096;E74339	לַיִשׁ	OT	person	6	Laish	拉億	0	Laish	bsb	Judges 18:14, 18:27, and 18:29 bsb is Laish. Laish is printed. Judges 18:7 has no names-file row. Layesa is printed. 1 Samuel 25:44 bsb is Laish. Laish is printed. | 1 EN variant verse(s) -> overrides file		BL713	1	0	hebrew
-E74101	בֵּית רְחֹוב	OT	person	2	Beytrehob	伯‧利合	0		bsb	Judges 18:28 has no names-file cell. Beytrehob is printed. 2 Samuel 10:6 has no names-file cell. Beytrehob is printed. | 		BL230	0	0	hebrew
+E74101	בֵּית רְחֹוב	OT	person	2	Beth-rehob	伯‧利合	0		bsb	Judges 18:28 has no names-file cell. Beytrehob is printed. 2 Samuel 10:6 has no names-file cell. Beytrehob is printed. | 		BL230	0	0	hebrew
 E74102	יְהֹונָתָן	OT	person	82	Jonathan	約拿單	0	Jonathan	bsb	1 Samuel 19:2 bsb is empty. The esv cell is Jonathan. Jonathan is printed. 1 Samuel 20:5 bsb is empty. The esv cell is Jonathan. Jonathan is printed. 1 Samuel 20:11 bsb is empty. The esv cell is Jonathan. Jonathan is printed. 1 Samuel 20:13 bsb is empty. The esv cell is Jonathan. Jonathan is printed. 1 Samuel 20:42 bsb is empty. The esv cell is Jonathan. Jonathan is printed. 1 Chronicles 8:33 and 8:34 bsb is Jonathan. The gloss is Jehonathan. Jonathan is printed. 1 Chronicles 9:39 and 9:40 bsb is Jonathan. The gloss is Jehonathan. Jonathan is printed. 1 Chronicles 20:7 bsb is Jonathan. The gloss is Jehonathan. Jonathan is printed. 1 Chronicles 27:25 and 27:32 bsb is Jonathan. The gloss is Jehonathan. Jonathan is printed. 2 Chronicles 17:8 bsb is Jehonathan. The english column is Jonathan. Jehonathan is printed. Nehemiah 12:18 bsb is Jonathan. The gloss is Jehonathan. Jonathan is printed. | 1 EN variant verse(s) -> overrides file	BP1691;BP1692;BP1693;BP1700;BP800;BP801;BP802		1	0	hebrew
 E74106	יְבוּס	OT	person	4	Jebus	耶布斯	0	Jebus	bsb	Judges 19:10 and 19:11 bsb is Jebus. Jebus is printed. | 		BL629	0	0	hebrew
 E74114	בַּעַל תָּמָר	OT	person	1	Baaltamar	巴力‧他瑪	0		bsb	Judges 20:33 has no names-file cell. Baaltamar is printed. | 		BL148	0	0	hebrew
@@ -1188,19 +1188,19 @@ E74418	יִבְחָר	OT	person	3	Ibhar	益轄	0	Ibhar	bsb		BP1584		0	0	hebrew
 E74419	אֱלִישׁוּעַ	OT	person	2	Elishua	以利書亞	0	Elishua	bsb		BP1163		0	0	hebrew
 E74420	אֶלְיָדָע	OT	person	4	Eliada	以利雅大	0	Eliada	bsb	1 Kings 11:23 bsb is Eliada. The english column is Elyada. Eliada is printed. 1 Chronicles 3:8 bsb is Eliada. The english column is Elyada. Eliada is printed. 2 Chronicles 17:17 bsb is Eliada. The english column is Elyada. Eliada is printed. | 1 TC variant verse(s)	BP1078;BP1079;BP1080		0	1	hebrew
 E74421	אֱלִיפֶלֶט	OT	person	8	Eliphelet	以利法列	0	Eliphelet	bsb	Ezra 8:13 bsb is Eliphelet. Eliphelet is printed. Ezra 10:33 bsb is Eliphelet. Eliphelet is printed. | 	BP1143;BP1147;BP1148;BP1149;BP1150;BP1151		0	0	hebrew
-E74422	בַּעַל פְּרָצִים	OT	person	4	Baalperatsim	巴力‧毗拉心	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 5:20 has no names-file cell. Baalperatsim is printed. 1 Chronicles 14:11 has no names-file cell. Baalperatsim is printed. | 		BL146	0	0	hebrew
+E74422	בַּעַל פְּרָצִים	OT	person	4	Baal-perazim	巴力‧毗拉心	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 5:20 has no names-file cell. Baalperatsim is printed. 1 Chronicles 14:11 has no names-file cell. Baalperatsim is printed. | 		BL146	0	0	hebrew
 E74426	בַּעֲלֵי יְהוּדָה	OT	person	1	Baaleyyehuda	巴拉‧猶大	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
 E74427	עֻזָּה	OT	person	5	Uzzah	烏撒	0	Uzzah	bsb	An untrusted pairing suggested Uzzah (3 of 5). That spelling is not used. Confirm before the book that contains it is translated. 1 Chronicles 6:29 bsb is Uzzah. The english column is Uza. Uzzah is printed. | 	BP2916		0	0	hebrew
 E74428	אַחְיֹו	OT	person	6	Ahio	亞希約	0	Ahio	bsb		BP154;BP155;BP156		0	0	hebrew
 E74432	נָכֹון	OT	person	1	Nacon	拿艮	0	Nacon	bsb				0	0	hebrew
 E74434	פֶּרֶץ עֻזָּה	OT	person	2	Peretsuza	毗列斯‧烏撒	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 6:8 has no names-file cell. Peretsuza is printed. | 		BL934;BL935	0	0	hebrew
-E74435	עֹבֵד אֱדֹום	OT	person	20	Obededom	俄別‧以東	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 6:10, 6:11, and 6:12 have no names-file cell. Obededom is printed. 1 Chronicles 13:13 and 13:14 have no names-file cell. The english column is Obededom. Obededom is printed. 1 Chronicles 15:18, 15:21, 15:24, and 15:25 have no names-file cell. Obededom is printed. 1 Chronicles 16:5 and 16:38 have no names-file cell. Obededom is printed. 1 Chronicles 26:4, 26:8, and 26:15 have no names-file cell. The english column is Obededom. Obededom is printed. 2 Chronicles 25:24 has no names-file cell. The english column is Obededom. Obededom is printed. | 			0	0	hebrew
+E74435	עֹבֵד אֱדֹום	OT	person	20	Obed-edom	俄別‧以東	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 6:10, 6:11, and 6:12 have no names-file cell. Obededom is printed. 1 Chronicles 13:13 and 13:14 have no names-file cell. The english column is Obededom. Obededom is printed. 1 Chronicles 15:18, 15:21, 15:24, and 15:25 have no names-file cell. Obededom is printed. 1 Chronicles 16:5 and 16:38 have no names-file cell. Obededom is printed. 1 Chronicles 26:4, 26:8, and 26:15 have no names-file cell. The english column is Obededom. Obededom is printed. 2 Chronicles 25:24 has no names-file cell. The english column is Obededom. Obededom is printed. | 			0	0	hebrew
 E74446	הֲדַדְעֶזֶר	OT	person	21	Hadadezer	哈大底謝	0	Hadadezer	bsb		BP1340		0	0	hebrew
 E74449	בֶּטַח	OT	person	1	Betah	比他	0	Betah	bsb			BL182	0	0	hebrew
 E74450	בֵּרֹתַי	OT	person	1	Berothai	比羅他	0	Berothai	bsb			BL180	0	0	hebrew
 E74451	תֹּעוּ	OT	person	5	Toi	陀以	0	Toi	bsb	An untrusted pairing suggested Toi (3 of 5). That spelling is not used. Confirm before the book that contains it is translated. 2 Samuel 8:9 and 8:10 bsb is Toi. Toi is printed. 1 Chronicles 18:9 bsb is Tou. The english column is Toi. Tou is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP2877		1	1	hebrew
 E74452	יֹורָם	OT	person	20	Joram	約蘭	0	Joram	bsb	2 Kings 8:21, 8:23, and 8:24 bsb is empty. The esv cell is Joram. Joram is printed. 2 Chronicles 22:5 and 22:7 bsb is Joram. Joram is printed. | 	BP1705;BP803;BP804		0	0	hebrew
-E74453	גֵּיא מֶלַח	OT	person	2	Geymelah	鹽谷	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 8:13 has no names-file cell. Geymelah is printed. | 			0	0	hebrew
+E74453	גֵּיא מֶלַח	OT	person	2	Valley of Salt	鹽谷	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 8:13 has no names-file cell. Geymelah is printed. | 			0	0	hebrew
 E74454	יְהֹושָׁפָט	OT	person	84	Jehoshaphat	約沙法	0	Jehoshaphat	bsb	1 Kings 22:44 has no names-file row. 1 Kings 22:48 has no names-file cell. The english column is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 17:1, 17:3, 17:10, 17:11, and 17:12 bsb is Jehoshaphat. Jehoshaphat is printed. Verse 5 bsb is empty. The esv cell is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 18:1, 18:3, 18:4, 18:6, 18:7, 18:9, 18:17, 18:28, 18:29, and 18:31 bsb is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 19:1, 19:2, 19:4, and 19:8 bsb is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 20:1, 20:2, 20:3, 20:5, 20:15, 20:18, 20:20, 20:25, 20:27, 20:30, 20:31, 20:34, 20:35, and 20:37 bsb is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 21:1, 21:2, and 21:12 bsb is Jehoshaphat. Jehoshaphat is printed. 2 Chronicles 22:9 bsb is Jehoshaphat. Jehoshaphat is printed. | 1 TC variant verse(s)	BP806;BP807;BP808;BP809		0	1	hebrew
 E74455	אֲחִילוּד	OT	person	5	Ahilud	亞希律	0	Ahilud	bsb	An untrusted pairing suggested Ahilud (4 of 5). That spelling is not used. Confirm before the book that contains it is translated. 1 Chronicles 18:15 bsb is Ahilud. Ahilud is printed. | 	BP142		0	0	hebrew
 E74456	צָדֹוק	OT	person	53	Zadok	撒督	0	Zadok	bsb	2 Chronicles 27:1 bsb is Zadok. Zadok is printed. 2 Chronicles 31:10 bsb is Zadok. Zadok is printed. Ezra 7:2 bsb is Zadok. Zadok is printed. Nehemiah 3 bsb is Zadok. Zadok is printed. Nehemiah 10 bsb is Zadok. Zadok is printed. Nehemiah 11 bsb is Zadok. Zadok is printed. Nehemiah 13 bsb is Zadok. Zadok is printed. | 	BP2973		0	0	hebrew
@@ -1208,7 +1208,7 @@ E74457	שְׂרָיָה	OT	person	19	Seraiah	西萊雅	0	Seraiah	bsb	Ezra 7:1 bs
 E74458	בְּנָיָהוּ	OT	person	31	Benaiah	比拿雅	0	Benaiah	bsb	2 Chronicles 31:13 bsb is Benaiah. Benaiah is printed. | 1 TC variant verse(s)	BP439;BP440;BP442;BP443;BP445;BP450		0	1	hebrew
 E74459	יְהֹויָדָע	OT	person	51	Jehoiada	耶何耶大	0	Jehoiada	bsb	2 Chronicles 22:11 bsb is Jehoiada. Jehoiada is printed. 2 Chronicles 23:1, 23:8, 23:9, 23:11, 23:14, 23:16, and 23:18 bsb is Jehoiada. Jehoiada is printed. 2 Chronicles 24:2, 24:3, 24:6, 24:12, 24:14, 24:15, 24:17, 24:22, and 24:25 bsb is Jehoiada. Jehoiada is printed. | 	BP792;BP793;BP794;BP796		0	0	hebrew
 E74461	צִיבָא	OT	person	16	Ziba	洗巴	0	Ziba	bsb	2 Samuel 16:1 bsb is empty. The esv cell is Ziba Ziba. It is not the name alone. Ziba is printed. | 	BP3060		0	0	hebrew
-E74462	לֹא דְבָר	OT	person	4	Lodebar	羅‧底巴	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 9:4 and 9:5 have no names-file cell. Lodebar is printed. 2 Samuel 17:27 has no names-file cell. Lodebar is printed. | 		BL732	0	0	hebrew
+E74462	לֹא דְבָר	OT	person	4	Lo-debar	羅‧底巴	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 2 Samuel 9:4 and 9:5 have no names-file cell. Lodebar is printed. 2 Samuel 17:27 has no names-file cell. Lodebar is printed. | 		BL732	0	0	hebrew
 E74463	מִיכָא	OT	person	4	Mica	米迦	0	Mica	bsb	An untrusted pairing suggested Mica (3 of 4). That spelling is not used. Confirm before the book that contains it is translated. 2 Samuel 9:12 bsb is Mica. Mica is printed. Nehemiah 10 bsb is Mica. The english column stays Mika. Mica is printed. Nehemiah 11 bsb is Mica. The english column stays Mika. Mica is printed. | 	BP2050;BP2055;BP2056		0	0	hebrew
 E74464	חָנוּן	OT	person	11	Hanun	哈嫩	0	Hanun	bsb	Nehemiah 3 bsb is Hanun. Hanun is printed. | 	BP1404;BP1405;BP1406		0	0	hebrew
 E74468	אַבְשַׁי	OT	person	6	Abishai	亞比篩	0	Abishai	bsb	An untrusted pairing suggested Abishai (4 of 6). That spelling is not used. Confirm before the book that contains it is translated. 2 Samuel 10:10 bsb is Abishai. Abishai is printed. 1 Chronicles 2:16 bsb is Abishai. The english column is Absay. Abishai is printed. 1 Chronicles 18:12 bsb is Abishai. The english column is Absay. Abishai is printed. 1 Chronicles 19:11 bsb is Abishai. Abishai is printed. | 	BP50		0	0	hebrew
@@ -1330,11 +1330,11 @@ E74805	אֲבִיָּם	OT	person	5	Abijam	亞比央	0	Abijam	bsb		BP38		0	0	heb
 E74806	אֲבִישָׁלֹום	OT	person	2	Abishalom	押沙龍	0	Abishalom	bsb		BP59		0	0	hebrew
 E74807	אָסָא	OT	person	58	Asa	亞撒	0	Asa	bsb	1 Kings 15:14 bsb is empty. The esv cell is Asa. Asa is printed. 1 Kings 22:43 bsb is empty. The esv cell is Asa. Asa is printed. 1 Kings 22:46 has no names-file cell. The english column is Asa. Asa is printed. 2 Chronicles 14:1 is names-file 13:23. bsb is Asa. Asa is printed. Verses 2, 8, 10, 11, 12, and 13 are names-file 14:1, 14:7, 14:9, 14:10, 14:11, and 14:12. bsb is Asa. Asa is printed. 2 Chronicles 15:2, 15:8, 15:10, 15:16, and 15:19 bsb is Asa. Asa is printed. Verse 17 bsb is empty. The esv cell is Asa. Asa is printed. 2 Chronicles 16:1, 16:2, 16:4, 16:6, 16:7, 16:10, 16:11, 16:12, and 16:13 bsb is Asa. Asa is printed. 2 Chronicles 17:2 bsb is Asa. Asa is printed. 2 Chronicles 20:32 bsb is Asa. Asa is printed. 2 Chronicles 21:12 bsb is Asa. Asa is printed. | 	BP318;BP319		0	0	hebrew
 E74809	בַּעְשָׁא	OT	person	28	Baasha	巴沙	0	Baasha	bsb	2 Chronicles 16:1, 16:3, 16:5, and 16:6 bsb is Baasha. Baasha is printed. | 	BP589		0	0	hebrew
-E74810	בֶּן הֲדַד	OT	person	25	Benhadad	便‧哈達	0		bsb	1 Kings 15:18 and 15:20 have no names-file cell. The english column is Benhadad. Benhadad is printed. 1 Kings 20:1, 20:2, 20:10, 20:17, 20:20, 20:26, and 20:32 have no names-file cell. 1 Kings 20:5, 20:9, 20:16, 20:30, and 20:33 have no names-file row. The english column is Benhadad. Benhadad is printed. 2 Kings 6:24 has no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Kings 8:7 and 8:9 have no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Kings 13:3, 13:24, and 13:25 have no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Chronicles 16:2 and 16:4 have no names-file cell. The english column is Benhadad. Benhadad is printed. | 	BP452;BP453;BP454		0	0	hebrew
+E74810	בֶּן הֲדַד	OT	person	25	Ben-hadad	便‧哈達	0		bsb	1 Kings 15:18 and 15:20 have no names-file cell. The english column is Benhadad. Benhadad is printed. 1 Kings 20:1, 20:2, 20:10, 20:17, 20:20, 20:26, and 20:32 have no names-file cell. 1 Kings 20:5, 20:9, 20:16, 20:30, and 20:33 have no names-file row. The english column is Benhadad. Benhadad is printed. 2 Kings 6:24 has no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Kings 8:7 and 8:9 have no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Kings 13:3, 13:24, and 13:25 have no names-file cell. The english column is Benhadad. Benhadad is printed. 2 Chronicles 16:2 and 16:4 have no names-file cell. The english column is Benhadad. Benhadad is printed. | 	BP452;BP453;BP454		0	0	hebrew
 E74811	טַבְרִמֹּן	OT	person	1	Tabrimmon	他伯利門	0		bsb	1 Kings 15:18 bsb is Tabrimmon. The english column is Tabrimon. Tabrimmon is printed. | 			0	0	hebrew
 E74812	חֶזְיֹון	OT	person	1	Hezion	希旬	0		bsb	1 Kings 15:18 bsb is Hezion. The english column is Hezyon. Hezion is printed. | 	BP1515		0	0	hebrew
 E74813	עִיֹּון	OT	person	3	Ijon	以雲	0		bsb	1 Kings 15:20 bsb is Ijon. The english column is Iyon. Ijon is printed. 2 Kings 15:29 bsb is Ijon. Ijon is printed. 2 Chronicles 16:4 bsb is Ijon. The english column is Iyon. Ijon is printed. | 		BL594	0	0	hebrew
-E74814	אָבֵל בֵּית מַעֲכָה	OT	person	2	Abelbeytmaaka	亞伯‧伯‧瑪迦	0		bsb	1 Kings 15:20 has no names-file cell. The english column is Abelbeytmaaka. Abelbeytmaaka is printed. 2 Kings 15:29 has no names-file cell. The english column is Abelbeytmaaka. Abelbeytmaaka is printed. | 			0	0	hebrew
+E74814	אָבֵל בֵּית מַעֲכָה	OT	person	2	Abel-beth-maacah	亞伯‧伯‧瑪迦	0		bsb	1 Kings 15:20 has no names-file cell. The english column is Abelbeytmaaka. Abelbeytmaaka is printed. 2 Kings 15:29 has no names-file cell. The english column is Abelbeytmaaka. Abelbeytmaaka is printed. | 			0	0	hebrew
 E74815	יֵהוּא	OT	person	58	Jehu	耶戶	0	Jehu	bsb	2 Kings 10:29 bsb is empty. The esv cell is Jehu. Jehu is printed. 2 Chronicles 19:2 bsb is Jehu. Jehu is printed. 2 Chronicles 20:34 bsb is Jehu. Jehu is printed. 2 Chronicles 22:7, 22:8, and 22:9 bsb is Jehu. Jehu is printed. 2 Chronicles 25:17 bsb is Jehu. Jehu is printed. | 	BP816;BP817;BP818;BP819;BP820		0	0	hebrew
 E74816	חֲנָנִי	OT	person	11	Hanani	哈拿尼	0	Hanani	bsb	2 Chronicles 16:7 bsb is Hanani. Hanani is printed. 2 Chronicles 19:2 bsb is Hanani. Hanani is printed. 2 Chronicles 20:34 bsb is Hanani. Hanani is printed. Ezra 10:20 bsb is Hanani. Hanani is printed. Nehemiah 1:2 bsb is Hanani. Hanani is printed. Nehemiah 7 bsb is Hanani. Hanani is printed. Nehemiah 12 bsb is Hanani. Hanani is printed. | 	BP1379;BP1380;BP1381;BP1382;BP1383		0	0	hebrew
 E74817	אַרְצָא	OT	person	1	Arza	亞雜	0	Arza	bsb		BP317		0	0	hebrew
@@ -1367,7 +1367,7 @@ E74875	יְהֹורָם	OT	person	29	Jehoram	約蘭	0	Jehoram	split	BSB also use
 E74876	אֲחַזְיָה	OT	person	7	Ahaziah	亞哈謝	0	Ahaziah	bsb	2 Kings 1:2 bsb is Ahaziah. The english column is Ahazya. Ahaziah is printed. 2 Chronicles 20:35 bsb is Ahaziah. The english column is Ahazya. Ahaziah is printed. | 	BP120;BP121		0	0	hebrew
 E74878	אֵלִיָּה	OT	person	8	Elijah	以利亞	0	Elijah	bsb	2 Kings 1:3, 1:4, 1:8, and 1:12 bsb is Elijah. The english column is Eliya. Elijah is printed. Ezra 10:21, 10:26 bsb is Elijah. The english column stays Eliya. Elijah is printed. | 1 TC variant verse(s)	BP1081;BP1082;BP1131;BP1132		0	1	hebrew
 E74884	מֵישַׁע	OT	person	1	Mesha	米沙	0	Mesha	bsb	2 Kings 3:4 bsb is Mesha. Mesha is printed. | 	BP2011		0	0	hebrew
-E74888	קִיר חֲרָשֶׂת	OT	person	2	Qirharaset	吉珥‧哈列設	0		bsb	2 Kings 3:25 has no names-file row. The english column is Qirharaset. Qirharaset is printed. | 		BL694	0	0	hebrew
+E74888	קִיר חֲרָשֶׂת	OT	person	2	Kir-hareseth	吉珥‧哈列設	0		bsb	2 Kings 3:25 has no names-file row. The english column is Qirharaset. Qirharaset is printed. | 		BL694	0	0	hebrew
 E74892	גֵּיחֲזִי	OT	person	12	Gehazi	基哈西	0	Gehazi	bsb		BP1293		0	0	hebrew
 E74899	בַּעַל שָׁלִשָׁה	OT	person	1	Baalsalisa	巴力‧沙利沙	0		bsb	2 Kings 4:42 has no names-file row. The english column is Baalsalisa. Baalsalisa is printed. | 			0	0	hebrew
 E74902	אֲמָנָה	OT	person	2	Abana	亞瑪拿	0	Abana Abana	bsb	2 Kings 5:12 bsb is empty. The esv cell is Abana Abana, not the name alone. The english column is Amana. Amana is printed. | 1 EN variant verse(s) -> overrides file		BL55	1	0	hebrew
@@ -1616,7 +1616,7 @@ E78759	חֶלְאָה	OT	person	2	Helah	希拉	0	Helah	bsb		BP1478		0	0	hebrew
 E78761	אֲחֻזָּם	OT	person	1	Ahuzzam	亞戶撒	0		bsb	1 Chronicles 4:6 bsb is Ahuzzam. The english column is Ahuzam. Ahuzzam is printed. | 	BP175		0	0	hebrew
 E78764	צֶרֶת	OT	person	1	Zereth	洗列	0	Zereth	bsb		BP3050		0	0	hebrew
 E78765	אֶתְנָן	OT	person	1	Etnan	伊提南	0		bsb	1 Chronicles 4:7 has a blank cell. The english column is Etnan. Etnan is printed. | 	BP1226		0	0	hebrew
-E78283	קֹוץ	OT	person	6	Qots	哥斯	0		bsb	1 Chronicles 4:8 bsb is Koz. The english column is Qots. Koz is printed. Ezra 2:61 bsb is empty. The english column is Qots. Qots is printed. Nehemiah 3:4 and 3:21 the bsb cell is empty. The english column is Qots. Qots is printed. Nehemiah 7:63 the bsb cell is empty. The english column is Qots. Qots is printed. | 1 EN variant verse(s) -> overrides file	BP958		1	0	hebrew
+E78283	קֹוץ	OT	person	6	Koz	哥斯	0		bsb	1 Chronicles 4:8 bsb is Koz. The english column is Qots. Koz is printed. Ezra 2:61 bsb is empty. The english column is Qots. Qots is printed. Nehemiah 3:4 and 3:21 the bsb cell is empty. The english column is Qots. Qots is printed. Nehemiah 7:63 the bsb cell is empty. The english column is Qots. Qots is printed. | 1 EN variant verse(s) -> overrides file	BP958		1	0	hebrew
 E78766	עָנוּב	OT	person	1	Anub	亞諾	0		bsb	1 Chronicles 4:8 bsb is Anub. Anub is printed. | 	BP272		0	0	hebrew
 E78767	הַצֹּבֵבָה	OT	person	1	Hatsobeba	瑣比巴	0		bsb	1 Chronicles 4:8 has no names-file cell. The english column is Hatsobeba. Hatsobeba is printed. | 	BP3100		0	0	hebrew
 E78768	אֲחַרְחֵל	OT	person	1	Aharhel	亞哈黑	0		bsb	1 Chronicles 4:8 bsb is Aharhel. Aharhel is printed. | 	BP115		0	0	hebrew
@@ -1655,7 +1655,7 @@ E78802	זֹוחֵת	OT	person	1	Zoheth	梭黑	0		bsb	1 Chronicles 4:20 bsb is Zo
 E78803	בֶּן זֹוחֵת	OT	person	1	Benzohet	便‧梭黑	0		bsb	1 Chronicles 4:20 has no names-file cell. The english column is Benzohet. Benzohet is printed. | 	BP464		0	0	hebrew
 E78804	לֵכָה	OT	person	1	Lecah	利迦	0	Lecah	bsb		BP2405		0	0	hebrew
 E78805	לַעְדָּה	OT	person	1	Laadah	拉大	0	Laadah	bsb		BP1801		0	0	hebrew
-E78806	אַשְׁבֵּעַ	OT	person	1	Asbea	伯亚实比	0	Beth-ashbea Beth-ashbea	bsb	1 Chronicles 4:21 bsb is empty. The esv cell is Beth-ashbea Beth-ashbea. It is not the name alone. The english column is Asbea. Asbea is printed. | 		BL190	0	0	hebrew
+E78806	אַשְׁבֵּעַ	OT	person	1	Ashbea	伯亞實比	0	Beth-ashbea Beth-ashbea	bsb	1 Chronicles 4:21 bsb is empty. The esv cell is Beth-ashbea Beth-ashbea. It is not the name alone. The english column is Asbea. Asbea is printed. | 		BL190	0	0	hebrew
 E78807	יֹוקִים	OT	person	1	Jokim	約敬	0		bsb	1 Chronicles 4:22 bsb is Jokim. The english column is Yoqim. Jokim is printed. | 	BP1684		0	0	hebrew
 E78808	כֹּזֵבָא	OT	person	1	Cozeba	哥西巴	0		bsb	1 Chronicles 4:22 bsb is Cozeba. The english column is Kozeba. Cozeba is printed. | 		BL309	0	0	hebrew
 E78809	שָׂרָף	OT	person	1	Saraph	薩拉	0		bsb	1 Chronicles 4:22 bsb is Saraph. The english column is Sarap. Saraph is printed. | 	BP2474		0	0	hebrew
@@ -1686,7 +1686,7 @@ E78832	שִׁמְרִי	OT	person	4	Shimri	申利	0	Shimri	bsb	1 Chronicles 4:37
 E78257	מְעוּנִים	OT	person	4	Meunim	米烏寧	0		bsb	1 Chronicles 4:41 has no names-file cell. The english column is Meunim. Meunim is printed. 2 Chronicles 26:7 has no names-file cell. The english column is Meunim. Meunim is printed. Ezra 2:50 has no names-file cell. The english column is Meunim. Meunim is printed. Nehemiah 7:52 has no names-file cell. The english column is Meunim. Meunim is printed. | 	BP1985		0	0	hebrew
 E76402	גֹּוג	OT	person	12	Gog	歌革	0	Gog	bsb	An untrusted pairing suggested Gog (3 of 12). That spelling is not used. Confirm before the book that contains it is translated. 1 Chronicles 5:4 bsb is Gog. Gog is printed. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)	BP1325;BP1326	BL1205	1	1	hebrew
 E78834	בְּאֵרָה	OT	person	1	Beerah	備拉	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:6 bsb is Beerah. The english column is Beera. Beerah is printed. | 	BP431		0	0	hebrew
-E78835	תִּלְּגַת פִּלְנְאֶסֶר	OT	person	3	Tilegatpilneeser	提革拉‧毗列色	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:6 and 5:26 have no names-file cell. The english column is Tilegatpilneeser. Tilegatpilneeser is printed. 2 Chronicles 28:20 has no names-file cell. The english column is Tilegatpilneeser. Tilegatpilneeser is printed. | 			0	0	hebrew
+E78835	תִּלְּגַת פִּלְנְאֶסֶר	OT	person	3	Tiglath-pileser	提革拉‧毗列色	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:6 and 5:26 have no names-file cell. The english column is Tilegatpilneeser. Tilegatpilneeser is printed. 2 Chronicles 28:20 has no names-file cell. The english column is Tilegatpilneeser. Tilegatpilneeser is printed. | 			0	0	hebrew
 E78456	יְעִיאֵל	OT	person	13	Jeiel	耶利	0	Jeiel	bsb	An untrusted pairing suggested Jeiel (6 of 13). That spelling is not used. Confirm before the book that contains it is translated. 1 Chronicles 5:7 bsb is Jeiel. The english column is Yeiel. Jeiel is printed. 1 Chronicles 9:35 has a blank names-file cell. The english column is Yeiel. Yeiel is printed. 1 Chronicles 11:44 has a blank names-file cell. The english column is Yeiel. Yeiel is printed. 1 Chronicles 16:5 bsb is Jeiel. The english column is Yeiel. Jeiel is printed. 2 Chronicles 20:14 bsb is Jeiel. The english column is Yeiel. Jeiel is printed. 2 Chronicles 26:11 bsb is Jeiel. The english column is Yeiel. Jeiel is printed. 2 Chronicles 29:13 has no names-file cell. The english column is Yeiel. Yeiel is printed. 2 Chronicles 35:9 bsb is Jeiel. The english column is Yeiel. Jeiel is printed. Ezra 8:13 bsb is Jeiel. The english column stays Yeiel. Jeiel is printed. Ezra 10:43 bsb is Jeiel. The english column stays Yeiel. Jeiel is printed. | 1 EN variant verse(s) -> overrides file	BP826;BP827;BP828;BP829;BP831;BP832;BP833		1	0	hebrew
 E78836	עָזָז	OT	person	1	Azaz	亞撒	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. 1 Chronicles 5:8 bsb is Azaz. Azaz is printed. | 	BP546		0	0	hebrew
 E76925;E79030	הַגְרִי	OT	person	6	Hagri	夏甲人	0	Hagri	bsb	1 TC variant verse(s)	BP1350		0	1	hebrew
@@ -2086,7 +2086,7 @@ E78207	מִסְפָּר	OT	person	1	Mispar	米斯拔	0	Mispar	bsb				0	0	hebrew
 E78208	בִּגְוַי	OT	person	6	Bigvai	比革瓦伊	0	Bigvai	bsb	Ezra 8:14 bsb is Bigvai. Bigvai is printed. Nehemiah 7 bsb is Bigvai. Bigvai is printed. Nehemiah 10 bsb is Bigvai. Bigvai is printed. | 	BP496;BP497		0	0	hebrew
 E78209;E78298	רְחוּם	OT	person	8	Rehum	利宏	0	Rehum	bsb	An untrusted pairing suggested Rehum (5 of 8). That spelling is not used. Confirm before the book that contains it is translated. Ezra 4 bsb is Rehum. Verse 9 the esv cell is doubled and is not the name. The status is bsb. The english column stays Rehum. Rehum is printed. Nehemiah 10 bsb is Rehum. Rehum is printed. | 	BP2413;BP2415		0	0	hebrew
 E78210	פַּרְעֹשׁ	OT	person	6	Parosh	巴錄	0	Parosh	bsb	Ezra 8:3 bsb is Parosh. Parosh is printed. Ezra 10:25 bsb is Parosh. Parosh is printed. Nehemiah 3 bsb is Parosh. Parosh is printed. Nehemiah 7 bsb is Parosh. Parosh is printed. Nehemiah 10 bsb is Parosh. Parosh is printed. | 	BP2274		0	0	hebrew
-E78212	פַּחַת מֹואָב	OT	person	6	Pahatmoab	巴哈‧摩押	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:6 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. Ezra 8:4 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Ezra 10:30 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 3:11 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 7:11 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 10:14 has no cell. The status stays provisional. The english column stays Pahatmoab. Pahatmoab is printed. | 	BP2265		0	0	hebrew
+E78212	פַּחַת מֹואָב	OT	person	6	Pahath-moab	巴哈‧摩押	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:6 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. Ezra 8:4 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Ezra 10:30 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 3:11 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 7:11 has no names-file cell. The english column is Pahatmoab. Pahatmoab is printed. The status stays provisional. Nehemiah 10:14 has no cell. The status stays provisional. The english column stays Pahatmoab. Pahatmoab is printed. | 	BP2265		0	0	hebrew
 E78213	זַתּוּא	OT	person	4	Zattu	薩土	0	Zattu	bsb	An untrusted pairing suggested Zattu (3 of 4). That spelling is not used. Confirm before the book that contains it is translated. Ezra 10:27 bsb is Zattu. The english column stays Zatu. Zattu is printed. Nehemiah 7 bsb is Zattu. The status is bsb. The english column stays Zatu. Zattu is printed. Nehemiah 10 bsb is Zattu. The english column stays Zatu. Zattu is printed. | 	BP2986		0	0	hebrew
 E78214	זַכָּי	OT	person	3	Zaccai	薩改	0	Zaccai	bsb	An untrusted pairing suggested Zaccai (2 of 3). That spelling is not used. Confirm before the book that contains it is translated. Nehemiah 3:20 the bsb cell is empty. The english column is Zakay. Zakay is printed. The status stays provisional. Nehemiah 7 bsb is Zaccai. The status is bsb. The english column stays Zakay. Zaccai is printed. | 1 EN variant verse(s) -> overrides file	BP2960		1	0	hebrew
 E78215	בֵּבַי	OT	person	6	Bebai	比拜	0	Bebai	bsb	Ezra 8:11 bsb is Bebai. Bebai is printed. Ezra 10:28 bsb is Bebai. Bebai is printed. Nehemiah 7 bsb is Bebai. Bebai is printed. Nehemiah 10 bsb is Bebai. Bebai is printed. | 	BP420		0	0	hebrew
@@ -2139,7 +2139,7 @@ E78271	פְּרוּדָא	OT	person	1	Peruda	比路大	0		bsb	No BSB row paired 
 E78272	יַעְלָה	OT	person	2	Jaala	雅拉	0	Jaalah	bsb	ESV majority is Jaalah. BSB spelling is used. Nehemiah 7 the final aleph is this row. bsb is Jaala. Jaala is printed. | 	BP661		0	0	hebrew
 E78273	דַּרְקֹון	OT	person	2	Darkon	達昆	0	Darkon	bsb	Nehemiah 7 bsb is Darkon. Darkon is printed. | 	BP981		0	0	hebrew
 E78274	חַטִּיל	OT	person	2	Hattil	哈替	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 7 bsb is Hattil. Hattil is printed. | 	BP1456		0	0	hebrew
-E78275	פֹּכֶרֶת הַצְּבָיִים	OT	person	2	Pokerethatsebayim	玻黑列‧哈斯巴音	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:57 has no names-file cell. The english column is Pokerethatsebayim. Pokerethatsebayim is printed. Nehemiah 7:59 has no names-file cell. The english column is Pokerethatsebayim. Pokerethatsebayim is printed. The status stays provisional. | 			0	0	hebrew
+E78275	פֹּכֶרֶת הַצְּבָיִים	OT	person	2	Pochereth-hazzebaim	玻黑列‧哈斯巴音	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:57 has no names-file cell. The english column is Pokerethatsebayim. Pokerethatsebayim is printed. Nehemiah 7:59 has no names-file cell. The english column is Pokerethatsebayim. Pokerethatsebayim is printed. The status stays provisional. | 			0	0	hebrew
 E78276	אָמִי	OT	person	1	Ami	亞米	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:57 bsb is Ami. The status is bsb. The english column stays Ami. Ami is printed. | 	BP218		0	0	hebrew
 E78277	תֵּל מֶלַח	OT	person	2	Telmelah	特‧米拉	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:59 has no names-file cell. The english column is Telmelah. Telmelah is printed. Nehemiah 7:61 has no names-file cell. The english column is Telmelah. Telmelah is printed. The status stays provisional. | 		BL1148	0	0	hebrew
 E78278	תֵּל חַרְשָׁא	OT	person	2	Telharsa	特‧哈薩	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Ezra 2:59 has no names-file cell. The english column is Telharsa. Telharsa is printed. Nehemiah 7:61 has no names-file cell. The english column is Telharsa. Telharsa is printed. The status stays provisional. | 		BL1147	0	0	hebrew
@@ -2225,7 +2225,7 @@ E78530	חַרְהֲיָה	OT	person	1	Harhaiah	哈海雅	0	Harhaiah	bsb	Nehemiah
 E78535	חֲרוּמַף	OT	person	1	Harumaph	哈路抹	0	Harumaph	bsb	Nehemiah 3 bsb is Harumaph. Harumaph is printed. | 	BP1424		0	0	hebrew
 E78536	חֲשַׁבְנְיָה	OT	person	2	Hashabneiah	哈沙尼	0	Hashabneiah	bsb	Nehemiah 3 bsb is Hashabneiah. Hashabneiah is printed. Nehemiah 9 bsb is Hashabneiah. Hashabneiah is printed. | 	BP1439;BP1440		0	0	hebrew
 E78538	לֹוחֵשׁ	OT	person	2	Lohes	哈羅黑	0	Hoshea	provisional	An untrusted pairing suggested Hoshea (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. Nehemiah 3:12 the bsb cell is empty. The english column is Lohes. Lohes is printed. The status stays provisional. Nehemiah 10:24 the bsb cell is empty. The status stays provisional. The english column stays Lohes. Lohes is printed. | 	BP1357		0	0	hebrew
-E75895	בֵּית הַכֶּרֶם	OT	person	2	Beythakarem	伯‧哈基琳	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 3:14 has no names-file cell. The english column is Beythakarem. Beythakarem is printed. The status stays provisional. | 			0	0	hebrew
+E75895	בֵּית הַכֶּרֶם	OT	person	2	Beth-hakkerem	伯‧哈基琳	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 3:14 has no names-file cell. The english column is Beythakarem. Beythakarem is printed. The status stays provisional. | 			0	0	hebrew
 E78539	שַׁלּוּן	OT	person	1	Salun	沙崙	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 3:15 the bsb cell is empty and the esv cell is Shallum. Shallum is printed. The english column stays Salun. The status stays provisional. | 	BP2527		0	0	hebrew
 E78540	כָּל חֹזֶה	OT	person	2	Kolhozeh	各荷西	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 3:15 has no names-file cell. The english column is Kolhozeh. Kolhozeh is printed. The status stays provisional. Nehemiah 11:5 has no cell. The status stays provisional. The english column stays Kolhozeh. Kolhozeh is printed. | 1 TC variant verse(s)	BP951;BP952		0	1	hebrew
 E78543	עַזְבּוּק	OT	person	1	Azbuk	押卜	0		bsb	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. Nehemiah 3:16 bsb is Azbuk. The status is bsb. The english column stays Azbuq. Azbuk is printed. | 	BP550		0	0	hebrew
@@ -2342,7 +2342,7 @@ E75565	רַהַב	OT	person	6	Rahab	拉哈伯	0	Rahab	bsb			BL969	0	0	hebrew
 E77181	בַּרַכְאֵל	OT	person	2	Barachel	巴拉迦	0	Barachel	bsb		BP400		0	0	hebrew
 E77255	יְמִימָה	OT	person	1	Jemimah	耶米瑪	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP837		0	0	hebrew
 E77256	קְצִיעָה	OT	person	1	Keziah	基洗亞	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1783		0	0	hebrew
-E77257	קֶרֶן הַפּוּךְ	OT	person	1	Qerenhappuk	基連‧哈樸	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1780		0	0	hebrew
+E77257	קֶרֶן הַפּוּךְ	OT	person	1	Keren-happuch	基連‧哈樸	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1780		0	0	hebrew
 E76924	יְהֹוסֵף	OT	person	1	Joseph	約瑟	0	Israel	bsb		BP1714		0	0	hebrew
 E76926	גְּבָל	OT	person	1	Gebal	迦巴勒	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
 E76064	יִשְׂחָק	OT	person	4	Isaac	以撒	0	Isaac	provisional	An untrusted pairing suggested Isaac (4 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 	BP616		0	0	hebrew
@@ -2364,16 +2364,16 @@ E75288	לַיְשָׁה	OT	person	1	Laishah	萊煞	0	Laishah	bsb			BL714	0	0	heb
 E75289	מַדְמֵנָה	OT	person	1	Madmenah	瑪得米那	0	Madmenah	bsb	1 Chronicles 2:49 bsb is Madmannah. The english column is Madmenah. Madmannah is printed. | 		BL751	0	0	hebrew
 E75290	גֵּבִים	OT	person	1	Gebim	基柄	0	Gebim	bsb			BL450	0	0	hebrew
 E75305	פַּתְרֹוס	OT	person	5	Pathros	巴特羅	0	Pathros	provisional	An untrusted pairing suggested Pathros (4 of 5). That spelling is not used. Confirm before the book that contains it is translated. | 		BL925	0	0	hebrew
-E75351	קִיר מֹואָב	OT	person	1	Qirmoab	基珥	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
+E75351	קִיר מֹואָב	OT	person	1	Kir of Moab	基珥	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
 E75352	יַהַץ	OT	person	2	Jahaz	雅雜	0	Jahaz	bsb	Judges 11:20 has no names-file cell. Yahats is printed. | 		BL617	0	0	hebrew
-E75354	עֶגְלַת שְׁלִשִׁיָּה	OT	person	2	Eglatselisiya	伊基拉‧施利施亞	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
+E75354	עֶגְלַת שְׁלִשִׁיָּה	OT	person	2	Eglath-shelishiyah	伊基拉‧施利施亞	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
 E75355	לוּחִית	OT	person	2	Luhith	魯希	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL736	1	0	hebrew
 E75356	חֹרֹונָיִם	OT	person	4	Horonaim	何羅念	0	Horonaim	provisional	An untrusted pairing suggested Horonaim (2 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 1 TC variant verse(s)		BL581	0	1	hebrew
 E75357	נִמְרִים	OT	person	2	Nimrim	寧林	0	Nimrim	provisional	An untrusted pairing suggested Nimrim (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 		BL897	0	0	hebrew
 E75360	אֶגְלַיִם	OT	person	1	Eglaim	以基蓮	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL359	0	0	hebrew
 E75362	בְּאֵר אֵילִים	OT	person	1	Beereylim	比珥‧以琳	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL166	0	0	hebrew
 E75363	דִּימֹון	OT	person	2	Dimon	底本	0	Dibon	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL331	0	0	hebrew
-E75375	קִיר חֶרֶשׂ	OT	person	3	Qirhares	吉珥‧哈列設	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL694	0	0	hebrew
+E75375	קִיר חֶרֶשׂ	OT	person	3	Kir-hareseth	吉珥‧哈列設	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL694	0	0	hebrew
 E75421	נֹף	OT	person	7	Memphis	挪弗	0	Memphis	bsb			BL779	0	0	hebrew
 E75426	סַרְגֹון	OT	person	1	Sargon	撒珥根	0	Sargon	bsb		BP2830		0	0	hebrew
 E75442	שֹׁועַ	OT	person	2	Shua	書亞	0	Shoa	provisional	An untrusted pairing suggested Shoa (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL1087	1	0	hebrew
@@ -2412,8 +2412,8 @@ E76086	יְהוּכַל	OT	person	1	Jehucal	猶甲	0	Jehucal	bsb		BP822		0	0	heb
 E76090	יִרְאִיָּיה	OT	person	2	Irijah	伊利雅	0	Irijah	bsb		BP614		0	0	hebrew
 E76092	יוּכַל	OT	person	1	Jucal	猶甲	0	Jucal	bsb		BP822		0	0	hebrew
 E76093	מַלְכִּיָּהוּ	OT	person	1	Malchiah	瑪基雅	0	Malchiah	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1906		0	0	hebrew
-E76094	עֶבֶד מֶלֶךְ	OT	person	6	Ebedmelek	以伯‧米勒	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1029		0	0	hebrew
-E76100	נֵרְגַל שַׂר אֶצֶר	OT	person	3	Neregalsaretser	尼甲‧沙利薛	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2183		0	0	hebrew
+E76094	עֶבֶד מֶלֶךְ	OT	person	6	Ebed-melech	以伯‧米勒	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1029		0	0	hebrew
+E76100	נֵרְגַל שַׂר אֶצֶר	OT	person	3	Nergal-sharezer	尼甲‧沙利薛	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2183		0	0	hebrew
 E76101	סַמְגַּר נְבוּ	OT	person	1	Samgarnebu	三甲‧尼波	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2466		0	0	hebrew
 E76102	שַׂר סְכִים	OT	person	1	Sarsekim	撒西金	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
 E76105	נְבוּשַׁזְבָּן	OT	person	1	Nebushazban	尼布沙斯班	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2168		0	0	hebrew
@@ -2472,7 +2472,7 @@ E78177	בֵּלְאשַׁצַּר	OT	person	1	Belshazzar	伯沙撒	0	Belshazzar	
 E78179	אוּלַי	OT	person	2	Ulai	烏萊	0	Ulai	bsb			BL1185	0	0	hebrew
 E78182	גַּבְרִיאֵל	OT	person	2	Gabriel	加百列	0	Gabriel	bsb		BP1261		0	0	hebrew
 E76452	דִּבְלָיִם	OT	person	1	Diblaim	滴拉音	0	Diblaim	bsb		BP1009		0	0	hebrew
-E76454	לֹא רֻחָמָה	OT	person	3	Loruhama	羅‧路哈瑪	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1829		0	0	hebrew
+E76454	לֹא רֻחָמָה	OT	person	3	Lo-ruhamah	羅‧路哈瑪	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1829		0	0	hebrew
 E76455	לֹא עַמִּי	OT	person	2	Loami	羅‧阿米	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP1827		0	0	hebrew
 E76456	עַמִּי	OT	person	1	Ami	亞米	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP218		0	0	hebrew
 E76457	רֻחָמָה	OT	person	1	Ruhama	路哈瑪	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	hebrew
@@ -2593,7 +2593,7 @@ G4947	Συρία	NT	place	8	Syria	敘利亞	0	Syria	provisional	No BSB row paire
 G1179	Δεκάπολις	NT	place	3	Decapolis	低加坡里	0	Decapolis	bsb			BL328	0	0	greek
 G1067	γέεννα	NT	title	12	Hell	地獄	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G3475	Μωϋσῆς, Μωσῆς	NT	person	80	Moses	摩西	0	Moses	bsb		BP2108		0	0	greek
-G1046	Γαδαρηνός	NT	gentilic	1	Gadarenos	加大拉	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G1046	Γαδαρηνός	NT	gentilic	1	Gadarene	加大拉	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G3156	Ματθαῖος	NT	person	5	Matthew	馬太	0	Matthew	provisional	An untrusted pairing suggested Matthew (3 of 5). That spelling is not used. Confirm before the book that contains it is translated. | 	BP1971		0	0	greek
 G5376	Φίλιππος	NT	person	36	Philip	腓力	0	Philip	bsb	1 EN variant verse(s) -> overrides file; 3 TC variant verse(s)	BP2344;BP2346	BL942	1	3	greek
 G918	Βαρθολομαῖος	NT	person	4	Bartholomew	巴多羅買	0	Bartholomew	provisional	An untrusted pairing suggested Bartholomew (3 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 	BP405		0	0	greek
@@ -2618,10 +2618,10 @@ G1082	Γεννησαρέτ	NT	place	3	Gennesaret	革尼撒勒	0	Gennesaret	bsb		
 G5478	Χανααναῖος	NT	gentilic	1	Canaanite	迦南	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G3093	Μαγδαλά, Μαγαδάν	NT	place	1	Magadan	馬加丹	0	Magadan	bsb			BL753	0	0	greek
 G2542	Καισάρεια	NT	place	17	Caesarea	凱撒利亞	0	Caesarea	bsb	2 TC variant verse(s)		BL266	0	2	greek
-G920	Βαριωνᾶς	NT	person	1	Barionas	約拿的兒子	0	Bar-Jonah	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G920	Βαριωνᾶς	NT	person	1	Bar-Jonah	約拿的兒子	0	Bar-Jonah	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G2410	Ἱεριχώ	NT	place	7	Jericho	耶利哥	0	Jericho	bsb			BL634	0	0	greek
 G967	Βηθφαγή	NT	place	3	Bethphage	伯法其	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL229	0	0	greek
-G1638	ἐλαιών	NT	place	12	Elaion	橄欖山	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL861	0	0	greek
+G1638	ἐλαιών	NT	place	12	Olives	橄欖山	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL861	0	0	greek
 G4622	Σιών	NT	place	7	Zion	錫安	0	Zion	bsb			BL1263	0	0	greek
 G963	Βηθανία	NT	place	12	Bethany	伯大尼	0	Bethany	bsb			BL186	0	0	greek
 G2265	Ἡρωδιανοί	NT	title	3	Herodians	希律黨	0	Herodians	bsb	1 TC variant verse(s)			0	1	greek
@@ -2634,7 +2634,7 @@ G1158	Δανιήλ	NT	person	1	Daniel	但以理	0	Daniel	bsb		BP975		0	0	greek
 G3575	Νῶε	NT	person	8	Noah	挪亞	0	Noah	bsb		BP2210		0	0	greek
 G2533	Καϊάφας	NT	person	9	Caiaphas	該亞法	0	Caiaphas	bsb		BP532		0	0	greek
 G1068	Γεθσημανῆ	NT	place	2	Gethsemane	客西馬尼	0	Gethsemane	bsb			BL462	0	0	greek
-G1057	Γαλιλαῖος	NT	gentilic	11	Galilaios	加利利人	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G1057	Γαλιλαῖος	NT	gentilic	11	Galilean	加利利人	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G4091	Πιλᾶτος	NT	person	55	Pilate	彼拉多	0	Pilate	bsb	1 TC variant verse(s)	BP2365		0	1	greek
 G912	Βαραββᾶς	NT	person	11	Barabbas	巴拉巴	0	Barabbas	bsb		BP399		0	0	greek
 G2956	Κυρηναῖος	NT	gentilic	6	Cyrenian	古利奈	0	Cyrene	bsb	default = the demonym (lexeme's own reading, cf. case-6 rule): BSB phrase-forms of Cyrene at 5 verses (overrides carry Cyrene), demonym Cyrenians at Acts 6:9 kept as override. Class convention per 06 survey | fixed 2026-12-18 (case 7, user-approved)		BL317	6	0	greek
@@ -2649,7 +2649,7 @@ G2401	Ἰδουμαία	NT	place	1	Idumea	以土買	0	Idumea	bsb			BL357	0	0	gre
 G993	Βοανεργές	NT	person	1	Boanerges	半尼其	0	Boanerges	bsb				0	0	greek
 G1086	Γεργεσηνός, Γερασηνός	NT	gentilic	3	Gergesenos	格拉森	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G2383	Ἰάειρος	NT	person	2	Jairus	葉魯	0	Jairus	bsb		BP711		0	0	greek
-G2500	Ἰωσῆς	NT	person	3	Ioses	約西	0	Joses	provisional	An untrusted pairing suggested Joses (2 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 			0	0	greek
+G2500	Ἰωσῆς	NT	person	3	Joses	約西	0	Joses	provisional	An untrusted pairing suggested Joses (2 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 			0	0	greek
 G2878	κορβᾶν	NT	title	1	Corban	各耳板	0	Corban	bsb				0	0	greek
 G1674	Ἑλληνίς	NT	gentilic	2	Greek	希臘	0	Gentile	bsb	ESV majority is Gentile. BSB spelling is used. | 		BL495	0	0	greek
 G4949	Συροφοίνισσα	NT	gentilic	1	Syrophoenician	敘利亞的腓尼基	0	Syrophoenician	bsb				0	0	greek
@@ -2726,7 +2726,7 @@ G4606	Σιδώνιος	NT	gentilic	2	Sidonian	西頓	0		provisional	No BSB row p
 G1666	Ἐλισσαῖος	NT	person	1	Elisha	以利沙	0	Elisha	bsb		BP1153		0	0	greek
 G3497	Νεεμάν, Ναιμάν	NT	person	1	Naaman	乃縵	0	Naaman	bsb		BP2121		0	0	greek
 G4948	Σύρος	NT	gentilic	1	Syrian	敘利亞	0	Syrian	bsb				0	0	greek
-G2207	ζηλωτής	NT	title	8	Zelotes	西門	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2746		0	0	greek
+G2207	ζηλωτής	NT	title	8	Zealot	奮銳黨	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2746		0	0	greek
 G3484	Ναΐν	NT	place	1	Nain	拿因	0	Nain	bsb			BL872	0	0	greek
 G2489	Ἰωάννα, Ἰωανάν	NT	person	2	Joanna	約亞拿	0	Joanna	bsb		BP1628		0	0	greek
 G5529	Χουζᾶς	NT	person	1	Chuza	苦撒	0	Chuza	bsb		BP945		0	0	greek
@@ -2749,7 +2749,7 @@ G3530	Νικόδημος	NT	person	5	Nicodemus	尼哥德慕	0	Nicodemus	bsb		BP2
 G137	Αἰνών	NT	place	1	Aenon	哀嫩	0	Aenon	bsb			BL33	0	0	greek
 G4530	Σαλείμ	NT	place	1	Salim	撒冷	0	Salim	bsb			BL1019	0	0	greek
 G4965	Συχάρ	NT	place	1	Sychar	敘加	0	Sychar	bsb			BL1119	0	0	greek
-G4542	Σαμαρεῖτις	NT	gentilic	2	Samareitis	撒馬利亞女人	0	Samaritan	provisional	An untrusted pairing suggested Samaritan (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 			0	0	greek
+G4542	Σαμαρεῖτις	NT	gentilic	2	Samaritan	撒瑪利亞女人	0	Samaritan	provisional	An untrusted pairing suggested Samaritan (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 			0	0	greek
 G4262	προβατικός	NT	place	1	Sheep Gate	羊門	0		code				0	0	greek
 G964	Βηθεσδά	NT	place	1	Bethesda	畢士大	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL205	0	0	greek
 G5085	Τιβεριάς	NT	place	3	Tiberias	提比哩亞	0	Tiberias	bsb			BL1161	0	0	greek
@@ -2786,9 +2786,9 @@ G367	Ἀνανίας	NT	person	11	Ananias	亞拿尼亞	0	Ananias	bsb		BP258;BP25
 G4551	Σαπφείρη	NT	person	1	Sapphira	撒非喇	0	Sapphira	bsb		BP2472		0	0	greek
 G1059	Γαμαλιήλ	NT	person	2	Gamaliel	迦瑪列	0	Gamaliel	provisional	An untrusted pairing suggested Gamaliel (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 	BP1277		0	0	greek
 G2333	Θευδᾶς	NT	person	1	Theudas	杜達	0	Theudas	bsb		BP2850		0	0	greek
-G1675	Ἑλληνιστής	NT	gentilic	3	Grecian	說希臘話的猶太	0	Hellenists	provisional	An untrusted pairing suggested Grecian, Jews (1 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)		BL495	1	1	greek
+G1675	Ἑλληνιστής	NT	gentilic	3	Hellenists	說希臘話的猶太人	0	Hellenists	provisional	An untrusted pairing suggested Grecian, Jews (1 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file; 1 TC variant verse(s)		BL495	1	1	greek
 G1445	Ἑβραῖος	NT	place	4	Hebrews	希伯來	0		code	2 EN variant verse(s) -> overrides file; 1 TC variant verse(s)			2	1	greek
-G4736	Στέφανος	NT	person	6	Stephanos	司提反	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2802		0	0	greek
+G4736	Στέφανος	NT	person	6	Stephen	司提反	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2802		0	0	greek
 G4402	Πρόχορος	NT	person	1	Prochorus	伯羅哥羅	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2371		0	0	greek
 G3527	Νικάνωρ	NT	person	1	Nicanor	尼迦挪	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2203		0	0	greek
 G5096	Τίμων	NT	person	1	Timon	提門	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2862		0	0	greek
@@ -2807,7 +2807,7 @@ G1697	Ἐμμόρ	NT	person	1	Hamor	哈抹	0	Hamor	bsb		BP1365		0	0	greek
 G124	Αἰγύπτιος	NT	place	5	Egyptian	埃及人	0		code				0	0	greek
 G3099	Μαδιάν	NT	place	1	Midian	米甸	0	Midian	bsb			BL796	0	0	greek
 G4614	Σινᾶ	NT	place	4	Sinai	西奈	0	Sinai	provisional	An untrusted pairing suggested Sinai (4 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 		BL855	0	0	greek
-G2281	θάλασσα	NT	place	2	Thalassa	紅海	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL986	0	0	greek
+G2281	θάλασσα	NT	place	2	Red Sea	紅海	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL986	0	0	greek
 G3434	Μολόχ	NT	title	1	Molech	摩洛	0	Moloch	bsb	ESV majority is Moloch. BSB spelling is used. | 	BP2104		0	0	greek
 G4481	Ῥεμφάν, Ῥαιφάν	NT	title	1	Rephan	理番	0	Rephan	bsb				0	0	greek
 G4569	Σαῦλος	NT	person	15	Saul	掃羅	0	Saul	bsb		BP2478		0	0	greek
@@ -2836,19 +2836,19 @@ G2804	Κλαύδιος	NT	person	3	Claudius	克勞第	0	Claudius	bsb	1 TC varian
 G3138	Μάρκος	NT	person	8	Mark	馬可	0	Mark	bsb				0	0	greek
 G4498	Ῥόδη	NT	person	1	Rhoda	羅大	0	Rhoda	bsb		BP2439		0	0	greek
 G5183	Τύριος	NT	gentilic	1	Tyrian	推羅	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. |  | fixed 2026-12-18 (case 5, user-approved): EN people -> Tyrian. The old EN was a gloss fallback: the word was zip-paired to the BSB phrase token 『people』 of the verse cell 『people of Tyre』 (ref row 44/12/20). Tag = the gentilic (v2 NT-adjective convention, cf. Jews/猶太人, Romans/羅馬人); the verse text carries BSB's own phrase. TC kept 推羅 (city-form) for symmetry with the settled sibling Σιδώνιος = Sidonian/西頓; census: 40/45 NT gentilics are city-form (人-form only Jews/Galilaios/Romans/Philippians/Samareitis, where the paired 和修 cell is itself the people-word). Status stays provisional (v2 adjective class convention) pending book-level review. Census leads logged: Ναζωραῖος EN 『Nazareth』 looks mislabeled (lexeme is the demonym); broader demonym-as-city class (Ἱεροσολυμίτης->Jerusalem, Κυρηναῖος->Cyrene, Κύπριος, Ἀντιοχεύς…) deserves a one-time survey.		BL1184	0	0	greek
-G986	Βλάστος	NT	person	1	Blastos	推羅	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL1184	0	0	greek
+G986	Βλάστος	NT	person	1	Blastus	伯拉士都	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL1184	0	0	greek
 G3526	Νίγερ	NT	person	1	Niger	尼結	0	Niger	bsb				0	0	greek
 G3066	Λούκιος	NT	person	2	Lucius	路求	0	Lucius	bsb		BP1833		0	0	greek
 G3127	Μαναήν	NT	person	1	Manaen	馬念	0	Manaen	bsb		BP1926		0	0	greek
 G4581	Σελεύκεια	NT	place	1	Barnabas, Seleucia	西流基	0	Seleucia	bsb	ESV majority is Seleucia. BSB spelling is used. | 		BL1045	0	0	greek
 G4529	Σαλαμίς	NT	place	1	Salamis	撒拉米	0	Salamis	bsb			BL1016	0	0	greek
 G3974	Πάφος	NT	place	2	Paphos	帕弗	0	Paphos	bsb			BL919	0	0	greek
-G919	Βαριησοῦς	NT	person	1	Bariesous	巴耶穌	0	Bar-Jesus	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G919	Βαριησοῦς	NT	person	1	Bar-Jesus	巴耶穌	0	Bar-Jesus	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G4588	Σέργιος	NT	person	1	Sergius	士求	0	Sergius	bsb				0	0	greek
 G3972	Παῦλος	NT	person	158	Paul	保羅	0	Paul	bsb	1 EN variant verse(s) -> overrides file	BP2479		1	0	greek
 G1681	Ἐλύμας	NT	person	1	Elymas	以呂馬	0	Elymas	bsb		BP403		0	0	greek
 G4011	Πέργη	NT	place	3	Perga	別加	0	Perga	bsb			BL936	0	0	greek
-G4099	Πισιδία	NT	place	2	Pisidian	彼西底	0	Pisidia	provisional	An untrusted pairing suggested Pisidian (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL952	1	0	greek
+G4099	Πισιδία	NT	place	2	Pisidia	彼西底	0	Pisidia	provisional	An untrusted pairing suggested Pisidian (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL952	1	0	greek
 G2797	Κίς	NT	person	1	Kish	基士	0	Kish	bsb		BP1784		0	0	greek
 G958	Βενιαμίν	NT	person	4	Benjamin	便雅憫	0	Benjamin	provisional	An untrusted pairing suggested Benjamin (2 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 	BP463		0	0	greek
 G2430	Ἰκόνιον	NT	place	6	Iconium	以哥念	0	Iconium	bsb			BL590	0	0	greek
@@ -2878,7 +2878,7 @@ G960	Βέροια	NT	place	2	Berea	庇哩亞	0	Berea	bsb			BL177	0	0	greek
 G116	Ἀθῆναι	NT	place	4	Athens	雅典	0	Athens	provisional	An untrusted pairing suggested Athens (4 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 		BL118	0	0	greek
 G1946	Ἐπικούρειος	NT	title	1	Epicurean	伊壁鳩魯	0	Epicurean	bsb				0	0	greek
 G4770	Στωϊκός	NT	place	1	Stoic	斯多亞	0		code				0	0	greek
-G697	Ἄρειος Πάγος	NT	place	4	Areiospagos	亞略巴古	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL87	1	0	greek
+G697	Ἄρειος Πάγος	NT	place	4	Areopagus	亞略巴古	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL87	1	0	greek
 G117	Ἀθηναῖος	NT	place	2	Athenians	雅典人	0		code				0	0	greek
 G1354	Διονύσιος	NT	person	1	Dionysius	丟尼修	0	Dionysius	bsb		BP1013		0	0	greek
 G698	Ἀρεοπαγίτης	NT	gentilic	1	Areopagite	亞略巴古	0	Areopagite	bsb			BL87	0	0	greek
@@ -2937,7 +2937,7 @@ G67	Ἀγρίππας	NT	person	11	Agrippa	亞基帕	0	Agrippa	bsb		BP111		0	0	g
 G959	Βερνίκη	NT	person	3	Bernice	百妮基	0	Bernice	bsb		BP482		0	0	greek
 G2457	Ἰούλιος	NT	person	2	Julius	猶流	0	Julius	bsb		BP1763		0	0	greek
 G98	Ἀδραμυττηνός	NT	gentilic	1	Adramyttium	亞大米田	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | | kept Adramyttium: the adjective modifies the ship (a ship from Adramyttium, Acts 27:2) so the port name reads clearest; decision recorded per 06 survey | fixed 2026-12-18 (case 7 judgment item, user-approved)			0	0	greek
-G3460	Μύρα	NT	place	1	Mura	每拉	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL864	0	0	greek
+G3460	Μύρα	NT	place	1	Myra	每拉	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL864	0	0	greek
 G3073	Λυκία	NT	place	1	Lycia	呂家	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL740	0	0	greek
 G222	Ἀλεξανδρῖνος	NT	gentilic	2	Alexandrian	亞歷山大	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G2834	Κνίδος	NT	place	1	Cnidus	革尼土	0	Cnidus	bsb			BL304	0	0	greek
@@ -2955,11 +2955,11 @@ G1359	Διόσκουροι	NT	title	1	twin	宙斯雙子	0		provisional	No BSB ro
 G4946	Συράκουσαι	NT	place	1	Syracuse	敘拉古	0	Syracuse	bsb			BL1121	0	0	greek
 G4484	Ῥήγιον	NT	place	1	Rhegium	利基翁	0	Rhegium	bsb			BL999	0	0	greek
 G4223	Ποτίολοι	NT	place	1	Puteoli	部丟利	0	Puteoli	bsb			BL963	0	0	greek
-G675	Ἄππιος	NT	place	1	Appios	亞比烏市	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G675	Ἄππιος	NT	place	1	Appius	亞比烏市	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G5410	Φόρον	NT	place	1	Forum	亞比烏	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL427	0	0	greek
-G4999	Ταβέρναι	NT	place	1	Tabernai	三館	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL1159	0	0	greek
+G4999	Ταβέρναι	NT	place	1	Taverns	三館	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 		BL1159	0	0	greek
 G4564	Σάρρα	NT	person	4	Sarah	撒拉	0	Sarah	provisional	An untrusted pairing suggested Sarah (3 of 4). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file	BP2473		1	0	greek
-G4479	Ῥεβέκκα	NT	person	1	Rebekka	利百加	0	Rebekah	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G4479	Ῥεβέκκα	NT	person	1	Rebekah	利百加	0	Rebekah	provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G2269	Ἠσαῦ	NT	place	3	Esau	以掃	0	Esau	bsb		BP1216		0	0	greek
 G5617	Ὡσηέ	NT	person	1	Hosea	何西阿書	0	Hosea	bsb		BP1555		0	0	greek
 G4519	σαβαώθ	NT	title	2	Hosts	萬軍	0	hosts	bsb	ESV majority is hosts. BSB spelling is used. | 			0	0	greek
@@ -2973,7 +2973,7 @@ G408	Ἀνδρόνικος	NT	person	1	Andronicus	安多尼古	0	Andronicus	bsb	
 G2458	Ἰουνιᾶς	NT	person	1	Junia	猶尼亞	0	Junia	bsb		BP1764		0	0	greek
 G291	Ἀμπλίας	NT	person	1	Ampliatus	暗伯利	0	Ampliatus	bsb		BP241		0	0	greek
 G3773	Οὐρβανός	NT	person	1	Urbanus	耳巴奴	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2894		0	0	greek
-G4720	Στάχυς	NT	person	1	Stachus	士大古	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2774		0	0	greek
+G4720	Στάχυς	NT	person	1	Stachys	士大古	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2774		0	0	greek
 G559	Ἀπελλῆς	NT	person	1	Apelles	亞比利	0	Apelles	bsb		BP273		0	0	greek
 G711	Ἀριστόβουλος	NT	person	1	Aristobulus	亞利多布	0	Aristobulus	bsb		BP307		0	0	greek
 G2267	Ἡρωδίων	NT	person	1	Herodion	希羅天	0	Herodion	bsb		BP1508		0	0	greek
@@ -3009,7 +3009,7 @@ G28	Ἄγαρ	NT	person	2	Hagar	夏甲	0	Hagar	bsb		BP1348		0	0	greek
 G1891	Ἐπαφρόδιτος	NT	person	2	Epaphroditus	以巴弗提	0	Epaphroditus	bsb		BP1196		0	0	greek
 G2136	Εὐοδία	NT	person	1	Euodia	友阿蝶	0	Euodia	bsb		BP1229		0	0	greek
 G4941	Συντύχη	NT	person	1	Syntyche	循都基	0	Syntyche	bsb		BP2777		0	0	greek
-G2815	Κλήμης	NT	person	1	Klemes	革利免	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP949		0	0	greek
+G2815	Κλήμης	NT	person	1	Clement	革利免	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP949		0	0	greek
 G5374	Φιλιππήσιος	NT	gentilic	1	Philippians	腓立比人	0	Philippians	bsb				0	0	greek
 G2857	Κολοσσαί, Κολασσαί	NT	place	1	Colossae	歌羅西	0	Colossae	bsb			BL305	0	0	greek
 G1889	Ἐπαφρᾶς	NT	person	3	Epaphras	以巴弗	0	Epaphras	provisional	An untrusted pairing suggested Epaphras (2 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 	BP1195		0	0	greek
@@ -3060,7 +3060,7 @@ G3413	Μιχαήλ	NT	person	2	Michael	米迦勒	0	Michael	bsb		BP2067		0	0	gree
 G2879	Κορέ	NT	person	1	Korah	可拉	0	Korah	bsb		BP1794		0	0	greek
 G1	Ἀλφα	NT	title	3	Alpha	阿拉法	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G3963	Πάτμος	NT	place	1	Patmos	拔摩	0	Patmos	bsb			BL926	0	0	greek
-G4667	Σμύρνα	NT	place	2	Smurna	士每拿	0	Smyrna	provisional	An untrusted pairing suggested Smyrna (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL1103	1	0	greek
+G4667	Σμύρνα	NT	place	2	Smyrna	士每拿	0	Smyrna	provisional	An untrusted pairing suggested Smyrna (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 1 EN variant verse(s) -> overrides file		BL1103	1	0	greek
 G4010	Πέργαμος	NT	place	2	Pergamum	別迦摩	0	Pergamum	provisional	An untrusted pairing suggested Pergamum (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 		BL937	0	0	greek
 G4554	Σάρδεις	NT	place	3	Sardis	撒狄	0	Sardis	provisional	An untrusted pairing suggested Sardis (2 of 3). That spelling is not used. Confirm before the book that contains it is translated. | 		BL1027	0	0	greek
 G5359	Φιλαδέλφεια	NT	place	2	Philadelphia	非拉鐵非	0	Philadelphia	provisional	An untrusted pairing suggested Philadelphia (1 of 2). That spelling is not used. Confirm before the book that contains it is translated. | 		BL941	0	0	greek
@@ -3071,7 +3071,7 @@ G2403	Ἰεζαβήλ	NT	person	1	Jezebel	耶洗別	0	Jezebel	bsb		BP1605		0	0	g
 G4502	Ῥουβήν	NT	person	1	Reuben	呂便	0	Reuben	bsb		BP2429		0	0	greek
 G1045	Γάδ	NT	person	1	Gad	迦得	0	Gad	bsb		BP1262		0	0	greek
 G2466	Ἰσαχάρ	NT	person	1	Issachar	以薩迦	0	Issachar	bsb		BP645		0	0	greek
-G894	ἄψινθος	NT	title	1	Apsinthos	苦艾	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
+G894	ἄψινθος	NT	title	1	Wormwood	苦艾	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G3	Ἀβαδδών	NT	title	1	Abaddon	亞巴頓	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 	BP2		0	0	greek
 G623	Ἀπολλύων	NT	title	1	Apollyon	亞玻倫	0		provisional	No BSB row paired with this lexeme. Confirm the spelling before the book that contains it is translated. | 			0	0	greek
 G2166	Εὐφράτης	NT	place	2	Euphrates	幼發拉底	0	Euphrates	bsb			BL421	0	0	greek

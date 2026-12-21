@@ -1,0 +1,558 @@
+file	lexeme	column	before	after	reason
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	ζηλωτής	ABT_TC	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Σαμαρεῖτις	ABT_TC	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ἑλληνιστής	ABT_TC	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Βλάστος	ABT_TC	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_master.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαδαρηνός	EnglishName	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Βαριωνᾶς	EnglishName	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Βλάστος	EnglishName	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Βλάστος	ChineseName	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Βαριησοῦς	EnglishName	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Πισιδία	EnglishName	Pisidian	Pisidia	Region noun, not adjective
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Μύρα	EnglishName	Mura	Myra	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ἄππιος	EnglishName	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ταβέρναι	EnglishName	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Ῥεβέκκα	EnglishName	Rebekka	Rebekah	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Στάχυς	EnglishName	Stachus	Stachys	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Κλήμης	EnglishName	Klemes	Clement	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	Σμύρνα	EnglishName	Smurna	Smyrna	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/word_name_map.tsv	ἄψινθος	EnglishName	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+rebuild_v1_with_v3_fixes_applied/name_overrides_by_verse.tsv	Ἑλληνιστής	ABT_TC	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	ζηλωτής	ABT_TC	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Σαμαρεῖτις	ABT_TC	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ἑλληνιστής	ABT_TC	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Βλάστος	ABT_TC	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_master.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαδαρηνός	EnglishName	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Βαριωνᾶς	EnglishName	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἑλληνιστής	ChineseName	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Βλάστος	EnglishName	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Βλάστος	ChineseName	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Βαριησοῦς	EnglishName	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Πισιδία	EnglishName	Pisidian	Pisidia	Region noun, not adjective
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Μύρα	EnglishName	Mura	Myra	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ἄππιος	EnglishName	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ταβέρναι	EnglishName	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Ῥεβέκκα	EnglishName	Rebekka	Rebekah	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Στάχυς	EnglishName	Stachus	Stachys	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Κλήμης	EnglishName	Klemes	Clement	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	Σμύρνα	EnglishName	Smurna	Smyrna	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/word_name_map.tsv	ἄψινθος	EnglishName	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+rebuild_v2_with_v3_fixes_applied/name_overrides_by_verse.tsv	Ἑλληνιστής	ABT_TC	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+v3_additional_features/name_categories.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+v3_additional_features/name_categories.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_categories.tsv	ζηλωτής	ABT_TC	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_categories.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_categories.tsv	Σαμαρεῖτις	ABT_TC	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_categories.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+v3_additional_features/name_categories.tsv	Ἑλληνιστής	ABT_TC	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+v3_additional_features/name_categories.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+v3_additional_features/name_categories.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_categories.tsv	Βλάστος	ABT_TC	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_categories.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+v3_additional_features/name_categories.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+v3_additional_features/name_categories.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+v3_additional_features/name_categories.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+v3_additional_features/name_categories.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_first_occurrence.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+v3_additional_features/name_first_occurrence.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_first_occurrence.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+v3_additional_features/name_first_occurrence.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_first_occurrence.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+v3_additional_features/name_first_occurrence.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+v3_additional_features/name_first_occurrence.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+v3_additional_features/name_first_occurrence.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+v3_additional_features/name_first_occurrence.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+v3_additional_features/name_first_occurrence.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+v3_additional_features/name_meanings.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_meanings.tsv	ζηλωτής	ABT_TC	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_meanings.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_meanings.tsv	Σαμαρεῖτις	ABT_TC	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_meanings.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+v3_additional_features/name_meanings.tsv	Ἑλληνιστής	ABT_TC	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+v3_additional_features/name_meanings.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+v3_additional_features/name_meanings.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_meanings.tsv	Βλάστος	ABT_TC	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_meanings.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+v3_additional_features/name_meanings.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+v3_additional_features/name_meanings.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+v3_additional_features/name_meanings.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+v3_additional_features/name_meanings.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+v3_additional_features/name_transliterations.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+v3_additional_features/name_transliterations.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+v3_additional_features/name_transliterations.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+v3_additional_features/name_transliterations.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+v3_additional_features/name_transliterations.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+v3_additional_features/name_transliterations.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+v3_additional_features/name_transliterations.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+v3_additional_features/name_transliterations.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+v3_additional_features/name_transliterations.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+v3_additional_features/name_transliterations.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Γαδαρηνός	EnglishName	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Βαριωνᾶς	EnglishName	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v4.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v4.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v4.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+word_name_map_master_v4.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+word_name_map_master_v4.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἑλληνιστής	ChineseName	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v4.tsv	Βλάστος	EnglishName	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+word_name_map_master_v4.tsv	Βλάστος	ChineseName	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+word_name_map_master_v4.tsv	Βαριησοῦς	EnglishName	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Πισιδία	EnglishName	Pisidian	Pisidia	Region noun, not adjective
+word_name_map_master_v4.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Μύρα	EnglishName	Mura	Myra	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Ἄππιος	EnglishName	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+word_name_map_master_v4.tsv	Ταβέρναι	EnglishName	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+word_name_map_master_v4.tsv	Ῥεβέκκα	EnglishName	Rebekka	Rebekah	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	Στάχυς	EnglishName	Stachus	Stachys	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	Κλήμης	EnglishName	Klemes	Clement	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+word_name_map_master_v4.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v4.tsv	Σμύρνα	EnglishName	Smurna	Smyrna	Raw Greek fallback -> standard English
+word_name_map_master_v4.tsv	ἄψινθος	EnglishName	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Γαδαρηνός	EnglishName	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Βαριωνᾶς	EnglishName	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v3.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v3.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v3.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+word_name_map_master_v3.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+word_name_map_master_v3.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἑλληνιστής	ChineseName	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+word_name_map_master_v3.tsv	Βλάστος	EnglishName	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+word_name_map_master_v3.tsv	Βλάστος	ChineseName	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+word_name_map_master_v3.tsv	Βαριησοῦς	EnglishName	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Πισιδία	EnglishName	Pisidian	Pisidia	Region noun, not adjective
+word_name_map_master_v3.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Μύρα	EnglishName	Mura	Myra	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Ἄππιος	EnglishName	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+word_name_map_master_v3.tsv	Ταβέρναι	EnglishName	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+word_name_map_master_v3.tsv	Ῥεβέκκα	EnglishName	Rebekka	Rebekah	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	Στάχυς	EnglishName	Stachus	Stachys	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	Κλήμης	EnglishName	Klemes	Clement	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+word_name_map_master_v3.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+word_name_map_master_v3.tsv	Σμύρνα	EnglishName	Smurna	Smyrna	Raw Greek fallback -> standard English
+word_name_map_master_v3.tsv	ἄψινθος	EnglishName	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Γαδαρηνός	ABT_EN	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Βαριωνᾶς	ABT_EN	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	ἐλαιών	ABT_EN	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/name_master.tsv	Γαλιλαῖος	ABT_EN	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Ἰωσῆς	ABT_EN	Ioses	Joses	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	ζηλωτής	ABT_EN	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/name_master.tsv	ζηλωτής	ABT_TC	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/name_master.tsv	Σαμαρεῖτις	ABT_EN	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/name_master.tsv	Σαμαρεῖτις	ABT_TC	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/name_master.tsv	Ἑλληνιστής	ABT_EN	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/name_master.tsv	Ἑλληνιστής	ABT_TC	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/name_master.tsv	Στέφανος	ABT_EN	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	θάλασσα	ABT_EN	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+24b/rebuild_v2/name_master.tsv	Βλάστος	ABT_EN	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+24b/rebuild_v2/name_master.tsv	Βλάστος	ABT_TC	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+24b/rebuild_v2/name_master.tsv	Βαριησοῦς	ABT_EN	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Πισιδία	ABT_EN	Pisidian	Pisidia	Region noun, not adjective
+24b/rebuild_v2/name_master.tsv	Ἄρειος Πάγος	ABT_EN	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Μύρα	ABT_EN	Mura	Myra	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Ἄππιος	ABT_EN	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+24b/rebuild_v2/name_master.tsv	Ταβέρναι	ABT_EN	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+24b/rebuild_v2/name_master.tsv	Ῥεβέκκα	ABT_EN	Rebekka	Rebekah	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Στάχυς	ABT_EN	Stachus	Stachys	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Κλήμης	ABT_EN	Klemes	Clement	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	Σμύρνα	ABT_EN	Smurna	Smyrna	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_master.tsv	ἄψινθος	ABT_EN	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Γαδαρηνός	EnglishName	Gadarenos	Gadarene	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Βαριωνᾶς	EnglishName	Barionas	Bar-Jonah	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἰωσῆς	EnglishName	Ioses	Joses	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/word_name_map.tsv	Σαμαρεῖτις	EnglishName	Samareitis	Samaritan	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/word_name_map.tsv	Σαμαρεῖτις	ChineseName	撒馬利亞女人	撒瑪利亞女人	Raw Greek fallback -> standard English; TC 撒馬利亞 -> 撒瑪利亞
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἐλαιών	EnglishName	Elaion	Olives	Raw Greek fallback -> standard English (Mount of Olives)
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Γαλιλαῖος	EnglishName	Galilaios	Galilean	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἑλληνιστής	EnglishName	Grecian	Hellenists	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/word_name_map.tsv	Ἑλληνιστής	ChineseName	說希臘話的猶太	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἑλληνιστής	ChineseName	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
+24b/rebuild_v2/word_name_map.tsv	Βλάστος	EnglishName	Blastos	Blastus	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+24b/rebuild_v2/word_name_map.tsv	Βλάστος	ChineseName	推羅	伯拉士都	Raw Greek fallback -> Blastus; TC Tyre (推羅) -> 伯拉士都
+24b/rebuild_v2/word_name_map.tsv	Βαριησοῦς	EnglishName	Bariesous	Bar-Jesus	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Πισιδία	EnglishName	Pisidian	Pisidia	Region noun, not adjective
+24b/rebuild_v2/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἄρειος Πάγος	EnglishName	Areiospagos	Areopagus	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	Στέφανος	EnglishName	Stephanos	Stephen	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Μύρα	EnglishName	Mura	Myra	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Ἄππιος	EnglishName	Appios	Appius	Raw Greek fallback -> standard English (Forum of Appius)
+24b/rebuild_v2/word_name_map.tsv	Ταβέρναι	EnglishName	Tabernai	Taverns	Raw Greek fallback -> standard English (Three Taverns)
+24b/rebuild_v2/word_name_map.tsv	Ῥεβέκκα	EnglishName	Rebekka	Rebekah	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	Στάχυς	EnglishName	Stachus	Stachys	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	Κλήμης	EnglishName	Klemes	Clement	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	θάλασσα	EnglishName	Thalassa	Red Sea	Raw Greek fallback -> contextual Red Sea
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	EnglishName	Zelotes	Zealot	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	ζηλωτής	ChineseName	西門	奮銳黨	Raw Greek fallback -> standard English; TC Simon -> 奮銳黨
+24b/rebuild_v2/word_name_map.tsv	Σμύρνα	EnglishName	Smurna	Smyrna	Raw Greek fallback -> standard English
+24b/rebuild_v2/word_name_map.tsv	ἄψινθος	EnglishName	Apsinthos	Wormwood	Raw Greek fallback -> standard English
+24b/rebuild_v2/name_overrides_by_verse.tsv	Ἑλληνιστής	ABT_TC	希臘	說希臘話的猶太人	Standard ESV rendering; TC missing 人
