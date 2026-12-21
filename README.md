@@ -225,3 +225,7 @@ The per-verse vote could not be patched (each exclusion tweak just relocates the
 | `04_name_master_rebuild_plan.md` | Rebuild plan + phase-by-phase progress log (Phases 0–7, all done) |
 | `rebuild_v1_with_v3_fixes_applied/` | **Version-1 rebuild deliverables — start here** (`word_name_map.tsv`, `name_master.tsv`, `name_overrides_by_verse.tsv`, phase scripts & reports; see the top of this README) |
 | `rebuild_v2_with_v3_fixes_applied/` | **Version-2** (optional extension): same files + NT name-bearing adjectives (`v2_nt_adjectives.tsv` verdict list, `v2_report.md`); see the top of this README |
+
+## License
+
+<a href="https://github.com/accordbible/bible-names">Accord Bible Names</a> © 2026 by <a href="https://github.com/accordbible">AccordBible</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
