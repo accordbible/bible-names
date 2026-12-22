@@ -8908,7 +8908,7 @@ WordID	ClauseID	Book	Chapter	Verse	Word	Lexeme	MorphologyCode	EnglishName	Chines
 121862	23501	6	15	26	אֲמָ֥ם	אֲמָם	nmpr.u.sg.a	Amam	亞曼	place		BL54	A	code;token:Amam;row-rcuv2011t;exlb-id	code	E73664,H538,			unknown	toponym	ʾmm	Joshua 15:26	
 121864	23501	6	15	26	שְׁמַ֖ע	שְׁמַע	nmpr.u.sg.a	Shema	示瑪	place		BL1071	A	code;token:Shema;row-rcuv2011t;exlb-id	code	E73665,H8090,	hearing; report	聽聞; 傳言	semantic	toponym	šmʿ	Joshua 15:26	
 121866	23501	6	15	26	מֹולָדָֽה	מֹולָדָה	nmpr.u.sg.a	Moladah	摩拉大	place		BL816	A	code;token:Moladah;row-rcuv2011t;exlb-id	code	E73666,H4137,	birth; origin	出生之地	semantic	person	mwldh	Joshua 15:26	
-121868	23502	6	15	27	חֲצַ֥ר גַּדָּ֛ה	חֲצַר גַּדָּה	nmpr.u.sg.a	Hatsargada	哈薩‧迦大	person		BL538	B	code;default-22;index2-perverse(BL538);kind22	code	E73667,H2693,	village of the (river) bank	河岸的村庄	traditional	toponym	ḥṣr gdh	Joshua 15:27	
+121868	23502	6	15	27	חֲצַ֥ר גַּדָּ֛ה	חֲצַר גַּדָּה	nmpr.u.sg.a	Hatsargada	哈薩‧迦大	person		BL538	B	code;default-22;index2-perverse(BL538);kind22	code	E73667,H2693,	village of the (river) bank	河岸的村莊	traditional	toponym	ḥṣr gdh	Joshua 15:27	
 121870	23502	6	15	27	חֶשְׁמֹ֖ון	חֶשְׁמֹון	nmpr.u.sg.a	Heshmon	黑實門	place		BL566	A	code;token:Heshmon;row-rcuv2011t;exlb-id	code	E73668,H2829,	envoy; eunuch	使者	traditional	toponym	ḥšmwn	Joshua 15:27	
 121872	23502	6	15	27	בֵ֥ית פָּֽלֶט	בֵּית פֶּלֶט	nmpr.u.sg.a	Beth-pelet	伯‧帕列	person			B	code;default-22;none;kind22;phase6-TC	code	E73669,H1046,	house of escape	逃脫之家	semantic	toponym	byt plṭ	Joshua 15:27	
 121874	23503	6	15	28	חֲצַ֥ר שׁוּעָ֛ל	חֲצַר שׁוּעָל	nmpr.u.sg.a	Hazar-shual	哈薩‧書亞	person		BL539	B	code;default-22;index2-perverse(BL539);kind22	code	E73670,H2705,	settlement of the fox	狐狸寨	semantic	toponym	ḥṣr šwʿl	Joshua 15:28	
@@ -19104,7 +19104,7 @@ WordID	ClauseID	Book	Chapter	Verse	Word	Lexeme	MorphologyCode	EnglishName	Chines
 392976	84851	13	4	12	אֶשְׁתֹּ֗ון	אֶשְׁתֹּון	nmpr.m.sg.a	Eshton	伊施屯	person	BP1220		A	code;token:Eshton;row-rcuv2011t;exlb-id	code	E78773,H850,			unknown	person	ʾštwn	1 Chronicles 4:11	
 392980	84851	13	4	12	רָפָא֙	רָפָא	nmpr.m.sg.a	Rapha	伯拉巴	person	BP486		B	code;token:Beth-rapha;row-rcuv2011t;exlb-id	code	E78774,H1051,	healed; healed by	醫治	semantic	person	rpʾ	1 Chronicles 4:12	
 392983	84851	13	4	12	פָּסֵ֔חַ	פָּסֵחַ	nmpr.m.sg.a	Paseah	巴西亞	person	BP2280		A	code;token:Paseah;row-rcuv2011t;exlb-id	code	E78254,H6454,	limper; halting one	瘸腿者	semantic	person	psḥ	1 Chronicles 4:12	
-392986	84851	13	4	12	תְּחִנָּ֖ה	תְּחִנָּה	nmpr.m.sg.a	Tehinnah	提欣拿	person	BP2834		A	code;token:Tehinnah;row-rcuv2011t;exlb-id	code	E78775,H8468,	supplication; entreaty	恳求	semantic	person	tḥnh	1 Chronicles 4:12	
+392986	84851	13	4	12	תְּחִנָּ֖ה	תְּחִנָּה	nmpr.m.sg.a	Tehinnah	提欣拿	person	BP2834		A	code;token:Tehinnah;row-rcuv2011t;exlb-id	code	E78775,H8468,	supplication; entreaty	懇求	semantic	person	tḥnh	1 Chronicles 4:12	
 392988	84851	13	4	12	עִ֣יר נָחָ֑שׁ	עִיר נָחָשׁ	nmpr.u.sg.a	Tehinnah	提欣拿	person	BP2834		B	code;default-22;index2-perverse(BP2834);kind22	code	E78776,H5904,	city of the serpent	蛇之城	semantic	person	ʿyr nḥš	1 Chronicles 4:12	
 392991	84852	13	4	12	רֵכָֽה	רֵכָה	nmpr.u.sg.a	Recah	利迦	person	BP2405		A	code;token:Recah;row-rcuv2011t;exlb-id	code	E78777,H7397,	broadness; width	寬闊	uncertain	person	rkh	1 Chronicles 4:12	
 392994	84853	13	4	13	קְנַ֔ז	קְנַז	nmpr.u.sg.a	Kenaz	基納斯	person	BP1777		A	code;token:Kenaz;row-rcuv2011t;exlb-id	code	E71417,H7073,	hunter	獵人	uncertain	person	qnz	Genesis 36:11	
