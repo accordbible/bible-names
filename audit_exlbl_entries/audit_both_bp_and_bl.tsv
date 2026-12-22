@@ -1,0 +1,86 @@
+testament	lexeme	LexicalEntry	kind	count	ABT_EN	ABT_TC	num_bp	num_bl	bp_word_occurrences	bl_word_occurrences	unassigned_word_occurrences	exlbpIDs_resolved	exlblIDs_resolved
+OT	יְהוּדָה	E71222	person	819	Judah	猶大	6	1	271	537	11	BP1542=Hodaviah; BP1750=Juda; BP1751=Judah; BP1752=Judah; BP1753=Judah; BP1754=Judah	BL657=Judah/Judaea
+OT	שְׁלֹמֹה	E74417	person	293	Solomon	所羅門	1	1	276	2	15	BP2762=Solomon	BL585=Lebanon
+OT	מֹואָב	E70911	person	180	Moab	摩押	1	1	1	175	4	BP2103=Moab	BL815=Moab
+OT	אַשּׁוּר	E70161	person	151	Assyria	亞述	1	1	1	137	13	BP349=Asshur	BL111=Asshur/Assyria/Assur
+OT	מְנַשֶּׁה	E71600	person	146	Manasseh	瑪拿西	3	1	141	1	4	BP1929=Manasseh; BP1930=Manasseh; BP1931=Manasseh	BL1136=Tappuah
+OT	אֲרָם	E70556	person	143	Aram	亞蘭	2	5	5	124	14	BP285=Aram; BP286=Aram	BL1122=Syria/Syrians; BL357=Edom/Syria/Idumea; BL82=Aram/Syria; BL85=Aramzobah; BL916=Padan-Aram
+OT	גִּלְעָד	E71290	person	134	Gilead	基列	2	3	14	86	34	BP1317=Gilead; BP1319=Gilead	BL475=Gilead; BL838=Gilead; BL984=Ramoth-Gilead
+OT	עֵשָׂו	E71101	person	97	Esau	以掃	1	1	94	1	2	BP1216=Esau	BL408=Esau
+OT	חֶבְרֹון	E70669;E71898	person	71	Hebron	希伯崙	2	1	8	53	10	BP1475=Hebron; BP1476=Hebron	BL551=Hebron
+OT	דָּן	E70718	person	70	Dan	但	1	1	66	1	3	BP973=Dan	BL323=Dan/Dan-Jaan
+OT	בִּלְעָם	E72955;E78870	person	61	Balaam	巴蘭	1	1	57	1	3	BP593=Balaam	BL248=Bileam
+OT	נַפְתָּלִי	E71227	person	51	Naphtali	拿弗他利	1	1	45	5	1	BP2149=Naphtali	BL679=Kedesh-Naphtali
+NT	Ἰούδας	G2455	person	41	Judas	猶大	7	1	36	5	0	BP1749=Juda; BP1750=Juda; BP1755=Judah; BP1756=Judas; BP1757=Judas; BP1758=Judas; BP1759=Judas	BL657=Judah/Judaea
+OT	עֲמָלֵק	E71419	person	39	Amalek	亞瑪力	1	1	33	5	1	BP197=Amalek	BL53=Amalek
+NT	Φίλιππος	G5376	person	36	Philip	腓力	2	1	34	2	0	BP2344=Philip; BP2346=Philip	BL942=Philippi
+OT	יִזְרְעֶאל	E73729;E76453	person	36	Jezreel	耶斯列	1	4	4	25	7	BP1612=Jezreel	BL1211=Jezreel; BL642=Jezreel; BL643=Jezreel; BL644=Jezreel
+OT	כּוּשׁ	E70157;E70504	person	30	Cush	古實	2	1	5	25	0	BP962=Cush; BP963=Cush	BL312=Ethiopia/Cush
+OT	יִפְתָּח	E73706;E74040	person	30	Jephthah	耶弗他	1	1	25	1	4	BP839=Jephthah	BL598=Jiphtah
+OT	יֵשׁוּעַ	E78203;E78358;E78624	person	30	Jeshua	耶書亞	7	1	29	1	0	BP892=Jeshua; BP893=Jeshua; BP894=Jeshua; BP895=Jeshua; BP896=Jeshua; BP898=Jeshua; BP899=Jeshua	BL640=Jeshua
+OT	עֵילָם	E70553	person	28	Elam	以攔	5	1	10	16	2	BP1049=Elam; BP1050=Elam; BP1051=Elam; BP1052=Elam; BP1054=Elam	BL365=Elam
+OT	תַּרְשִׁישׁ	E70496;E77563	person	28	Tarshish	他施	2	1	8	15	5	BP2799=Tarshish; BP2800=Tarshish	BL1139=Tharshish/Tarshish
+OT	יָבֵישׁ	E74120;E74973	person	24	Jabesh-gilead	基列的雅比	1	2	3	18	3	BP674=Jabesh	BL610=Jabesh; BL611=Jabesh-Gilead
+OT	תָּמָר	E71516;E76448	person	24	Tamar	她瑪	3	1	22	2	0	BP2792=Tamar/Thamar; BP2793=Tamar; BP2794=Tamar	BL1135=Tamar
+OT	מַעֲכָה	E70995;E74467	person	23	Maacah	瑪迦	7	1	15	6	2	BP1839=Maacah; BP1840=Maachah; BP1841=Maachah; BP1842=Maachah; BP1843=Maachah; BP1844=Maachah; BP1845=Maachah	BL743=Maacah/Maachah
+OT	מָדַי	E70487;E78065	person	21	Medes	瑪代	1	1	2	17	2	BP1880=Madai	BL776=Medes/Media
+OT	חֶצְרֹון	E71663;E73625	person	18	Hezron	希斯崙	2	1	16	1	1	BP1519=Hezron; BP1520=Hezron	BL568=Hezron
+OT	עֲנָתֹות	E73865;E78592	person	15	Anathoth	亞拿突	2	1	2	13	0	BP262=Anathoth; BP263=Anathoth	BL63=Anathoth
+OT	אָדָם	E70090;E70330;E73523	person	14	Adam	亞當	1	1	8	1	5	BP78=Adam	BL21=Adam
+OT	בֶּלַע	E70682;E71448	person	14	Bela	比拉	3	1	12	2	0	BP434=Bela; BP435=Bela; BP436=Belah	BL172=Bela
+OT	עֶגְלֹון	E73558;E73908	person	13	Eglon	伊磯倫	1	1	4	6	3	BP1037=Eglon	BL361=Eglon
+OT	עֶפְרֹון	E71002;E73639	person	13	Ephron	以弗崙	1	1	12	1	0	BP1208=Ephron	BL834=Ephron
+OT	נְבֹו	E73111;E75729	person	13	Nebo	尼波	1	3	4	9	0	BP2166=Nebo	BL849=Nebo; BL883=Nebo; BL884=Nebo
+OT	אֹופִיר	E70574;E78656	person	13	Ophir	俄斐	1	1	2	8	3	BP2253=Ophir	BL911=Ophir
+OT	גֹּוג	E76402	person	12	Gog	歌革	2	1	10	2	0	BP1325=Gog; BP1326=Gog	BL1205=Hamon-Gog
+OT	יָאִיר	E73126	person	12	Jair	睚珥	3	2	7	5	0	BP708=Jair; BP709=Jair; BP710=Jair	BL535=Jair/Havoth-Jair; BL619=Jair
+OT	בְּתוּאֵל	E70988;E73783	person	11	Bethuel	彼土利	1	2	9	2	0	BP487=Bethuel	BL240=Bethuel; BL241=Bethul
+OT	בִּלְהָה	E71216;E78813	person	11	Bilhah	辟拉	1	1	10	1	0	BP502=Bilhah	BL249=Bilhah
+OT	דְּדָן	E70510	person	11	Dedan	底但	2	1	5	5	1	BP998=Dedan; BP999=Dedan	BL329=Dedan
+OT	יָוָן	E70488	person	11	Javan	雅完	1	1	6	4	1	BP744=Javan	BL495=Grecia/Greece
+OT	חֵפֶר	E73055;E73589	person	10	Hepher	希弗	3	2	7	3	0	BP1496=Hepher; BP1497=Hepher; BP1498=Hepher	BL443=Gittah-Hepher/Gath-Hepher; BL561=Hepher
+OT	אִמֵּר	E75992	person	10	Immer	音麥	2	1	8	2	0	BP599=Immer; BP600=Immer	BL596=Immer
+OT	רְחֹב	E72865;E74447	person	10	Rehob	利合	1	3	4	6	0	BP2410=Rehob	BL987=Rehob; BL988=Rehob; BL989=Rehob
+OT	זִיף	E73659;E78784	person	10	Ziph	西弗	1	2	1	7	2	BP3091=Ziph	BL1266=Ziph; BL1267=Ziph
+OT	צֹעַר	E70663	person	10	Zoar	瑣珥	1	1	2	7	1	BP3099=Zoar	BL1271=Zoar
+OT	עַשְׁתֹּרֶת	E73901;E74772	person	9	Ashtoreths	亞斯她錄	1	1	3	6	0	BP341=Ashtoreth	BL106=Astaroth/Ashtaroth
+OT	מֶשֶׁךְ	E70490	person	9	Meshech	米設	1	1	7	2	0	BP2012=Meshech	BL788=Mesech/Meshech
+OT	עֻזָּא	E75073	person	9	Uzza	烏撒	2	1	7	2	0	BP2915=Uzza; BP2916=Uzzah	BL1192=Uzza
+OT	עַבְדֹּון	E73869;E74049	person	8	Abdon	押頓	3	1	7	1	0	BP10=Abdon; BP11=Abdon; BP12=Abdon	BL3=Abdon
+OT	אֲרִיאֵל	E74604;E75542	person	8	Ariel	亞利伊勒	1	1	2	4	2	BP302=Ariel	BL89=Ariel
+OT	עַזְמָוֶת	E74620	person	8	Azmaveth	亞斯瑪威	4	1	6	2	0	BP555=Azmaveth; BP556=Azmaveth; BP557=Azmaveth; BP558=Azmaveth	BL129=Azmaveth
+OT	עֵיבָל	E71434;E73286	person	8	Ebal	以巴路	2	1	3	5	0	BP1026=Ebal; BP2227=Obal	BL832=Ebal
+OT	כִּתִּיִּים	E70497	person	8	Kittites	基提	1	2	1	4	3	BP1789=Kittim	BL316=Chittim/Cyprus; BL707=Chittim
+OT	מָרֵשָׁה	E73710;E78699	person	8	Mareshah	瑪利沙	1	1	1	7	0	BP2009=Mesha	BL767=Mareshah
+OT	חֲוִילָה	E70150	person	7	Havilah	哈腓拉	2	1	4	3	0	BP1461=Havilah; BP1462=Havilah	BL534=Havilah
+OT	אֵילֹון	E71143;E73850	person	6	Elon	以倫	2	2	4	2	0	BP1182=Elon; BP1184=Elon	BL373=Elon; BL374=Elon-Beth-Hanan
+OT	אֶפְרָתָה	E76596	person	6	Ephrathah	以法他	1	2	2	3	1	BP1207=Ephrath	BL403=Ephrath; BL404=Ephratah
+OT	אֶשְׁכֹּל	E70710;E72872	person	6	Eshcol	以實各	1	1	2	4	0	BP1218=Eshcol	BL1202=Eshcol
+OT	אֶשְׁתְּמֹעַ	E73715	person	6	Eshtemoa	以實提莫	1	2	2	4	0	BP1219=Eshtemoa	BL412=Eshtemoa; BL413=Eshtemoh
+OT	רֶקֶם	E73099;E73775	person	6	Rekem	利金	3	1	5	1	0	BP2390=Rakem; BP2418=Rekem; BP2419=Rekem	BL993=Rekem
+OT	תַּחַת	E73142;E78855	person	6	Tahath	他哈	1	1	2	2	2	BP2786=Tahath	BL1132=Tahath
+OT	עֲרָד	E72911;E78961	person	5	Arad	亞拉得	1	1	3	2	0	BP281=Arad	BL81=Arad
+OT	אַרְגֹּב	E73227	person	5	Argob	亞珥歌伯	1	1	1	4	0	BP298=Argob	BL88=Argob
+OT	בֶּצֶר	E73249;E78929	person	5	Bezer	比悉	1	1	1	4	0	BP492=Bezer	BL247=Bezer
+OT	אֶפְרָת	E71398	person	5	Ephrath	以法他	1	1	1	4	0	BP1207=Ephrath	BL403=Ephrath
+OT	חֹסָה	E73829;E79085	person	5	Hosah	何薩	1	1	4	1	0	BP1554=Hosah	BL583=Hosah
+OT	יָפִיעַ	E73555;E73795	person	5	Japhia	雅非亞	2	1	4	1	0	BP727=Japhia; BP728=Japhia	BL623=Japhia
+OT	לוּד	E70555	person	5	Lud	路德	1	1	2	3	0	BP1834=Lud	BL735=Lud/Lydians/Lydia
+OT	נַעֲמָה	E70324;E73703	person	5	Naamah	拿瑪	1	1	4	1	0	BP2118=Naamah	BL866=Naamah
+OT	רַעְמָה	E70507	person	5	Raamah	拉瑪	1	1	3	2	0	BP2380=Raamah	BL964=Raamah
+OT	עָלֶמֶת	E78868;E78883	person	4	Alemeth	亞拉篾	1	1	2	2	0	BP185=Alemeth	BL45=Alemeth
+OT	גְּדֹר	E73735	person	4	Gedor	基多	1	2	2	2	0	BP1292=Gedor	BL455=Gedor; BL456=Gedor
+OT	יַעְבֵּץ	E78729	person	4	Jabez	雅比斯	1	1	3	1	0	BP675=Jabez	BL612=Jabez
+OT	נִמְרֹד	E70511	person	4	Nimrod	寧錄	1	1	2	2	0	BP2206=Nimrod	BL898=Nimrod
+OT	תֹּוגַרְמָה	E70494	person	4	Togarmah	陀迦瑪	1	1	1	1	2	BP2875=Togarmah	BL239=Togarmah
+OT	בְּרָכָה	E70616;E79050	person	3	Beracah	比拉迦	1	1	1	2	0	BP468=Berachah	BL1200=Berachah
+OT	כַּרְכְּמִישׁ	E75271	person	3	Carchemish	迦基米施	1	1	2	1	0	BP925=Carchemish	BL277=Carchemish
+OT	עֵדֶר	E73653;E79108	person	3	Eder	以得	1	1	2	1	0	BP1035=Eder	BL356=Eder
+OT	נָפִישׁ	E71084	person	3	Naphish	拿非施	1	1	2	1	0	BP2148=Naphish	BL876=Nephish
+OT	צַלְמֹון	E74031;E74612	person	3	Zalmon	撒們	1	1	2	1	0	BP2982=Zalmon	BL858=Zalmon
+OT	צוּף	E74127	person	3	Zuph	蘇弗	1	1	1	1	1	BP3108=Zuph	BL1276=Zup
+NT	Σαλά	G4527	person	2	Sala	沙拉	1	1	1	1	0	BP2593=Shelah	BL1237=Salmon
+OT	עֲנָנְיָה	E78546;E78627	person	2	Ananiah	亞難尼	1	1	1	1	0	BP257=Ananiah	BL62=Ananiah
+OT	בֶּרֶד	E70804;E78899	person	2	Bered	巴列	1	1	1	1	0	BP476=Bered	BL178=Bered
+OT	שׁוּעָל	E74216;E78926	person	2	Shual	書亞	1	1	1	1	0	BP2730=Shual	BL1088=Shual
+OT	טֶלֶם	E73660;E78482	person	2	Telem	提鍊	1	1	1	1	0	BP2836=Telem	BL1146=Telem

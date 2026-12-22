@@ -1,0 +1,279 @@
+testament	lexeme	LexicalEntry	kind	count	ABT_EN	ABT_TC	status	candidate_exlbp_count	candidate_exlbp	candidate_exlbl_count	candidate_exlbl
+NT	Ἰουδαῖος	G2453	gentilic	194	Jews	猶太人	glossary	0		0	
+NT	Φαρισαῖος	G5330	title	98	Pharisees	法利賽	split	0		0	
+OT	אֶסְתֵּר	E77572	person	55	Esther	以斯帖	bsb	0		0	
+OT	אֲשֵׁרָה	E72429	person	40	Asherah	亞舍拉	bsb	0		0	
+NT	Καῖσαρ	G2541	title	29	Caesar	凱撒	bsb	0		0	
+NT	Βαρνάβας	G921	person	28	Barnabas	巴拿巴	bsb	0		0	
+OT	עֹבֵד אֱדֹום	E74435	person	20	Obed-edom	俄別‧以東	bsb	0		0	
+OT	עֲבֵד נְגֹו	E77623;E77844	person	15	Abednego	亞伯尼歌	provisional	0		0	
+OT	מֵישַׁךְ	E77622;E77843	person	15	Meshach	米煞	provisional	0		0	
+OT	שַׁדְרַךְ	E77621;E77842	person	15	Shadrach	沙得拉	provisional	0		0	
+NT	Σαδδουκαῖος	G4523	title	14	Sadducees	撒都該	bsb	0		0	
+NT	γέεννα	G1067	title	12	Hell	地獄	provisional	0		0	
+NT	Μαγδαληνή	G3094	gentilic	12	Magdalene	抹大拉	bsb	0		0	
+NT	Ῥωμαῖος	G4514	gentilic	12	Romans	羅馬人	provisional	0		0	
+OT	אָרְנָן	E79096	person	12	Ornan	阿珥楠	bsb	0		0	
+NT	Γαλιλαῖος	G1057	gentilic	11	Galilean	加利利人	provisional	0		0	
+OT	בֵּלְטְשַׁאצַּר	E77620;E77747	person	10	Belteshazzar	伯提沙撒	provisional	0		0	
+NT	Κηφᾶς	G2786	person	9	Cephas	磯法	bsb	0		0	
+OT	יִתְרֹו	E71850	person	9	Jethro	葉特羅	bsb	0		0	
+NT	Μάρκος	G3138	person	8	Mark	馬可	bsb	0		0	
+OT	כְּבָר	E76164	person	8	Chebar	迦巴魯	bsb	0		1	BL283=Chebar
+NT	Βεελζεβούλ	G954	title	7	Beelzebul	別西卜	bsb	0		0	
+NT	Ναζαρηνός	G3479	gentilic	6	Nazarene	拿撒勒人	code	0		0	
+NT	Αἰγύπτιος	G124	place	5	Egyptian	埃及人	code	0		1	BL362=Egypt/Egyptians/Egyptian
+NT	Ἐφέσιος	G2180	place	5	Ephesians	以弗所人	code	0		0	
+NT	Ἑβραῖος	G1445	place	4	Hebrews	希伯來	code	0		0	
+OT	עֲזָאזֵל	E72611	person	4	Azazel	阿撒瀉勒	bsb	0		0	
+OT	כּוּשַׁן רִשְׁעָתָיִם	E73906	person	4	Cushan-rishathaim	古珊‧利薩田	bsb	0		0	
+OT	דְּעוּאֵל	E72760	person	4	Deuel	丟珥	bsb	0		0	
+OT	חֹרְשָׁה	E74320	person	4	Horesh	樹林	bsb	0		0	
+OT	יְשֻׁרוּן	E73454	person	4	Jeshurun	耶書崙	bsb	0		0	
+OT	קִיר	E74990	person	4	Kir	吉珥	bsb	0		0	
+OT	שֵׁשְׁבַּצַּר	E78199;E78372	person	4	Sheshbazzar	設巴薩	bsb	0		0	
+OT	שְׁתַר בֹּוזְנַי	E78362	person	4	Shethar-bozenai	示他‧波斯乃	bsb	0		0	
+NT	Ἀλφα	G1	title	3	Alpha	阿拉法	provisional	0		0	
+NT	Χριστιανός	G5546	title	3	Christian	基督徒	provisional	0		0	
+NT	Γεργεσηνός, Γερασηνός	G1086	gentilic	3	Gergesenos	格拉森	provisional	0		0	
+NT	Ἡρωδιανοί	G2265	title	3	Herodians	希律黨	bsb	0		0	
+NT	Πόντιος	G4194	person	3	Pontius	本丟‧彼拉多	provisional	0		0	
+OT	לַחַי רֹאִי	E70803	person	3	Beer-lahai-roi	庇耳‧拉海‧萊	bsb	0		0	
+OT	בֵּל	E75727	person	3	Bel	彼勒	bsb	0		0	
+OT	אֶבְיָסָף	E78854	person	3	Ebiasaph	以比雅撒	bsb	0		0	
+OT	אֵימִים	E70692	person	3	Emites	以米	bsb	0		0	
+OT	גֹּויִם	E70676	person	3	Goiim	戈印	bsb	0		0	
+OT	חֲרֹשֶׁת הַגֹּויִם	E73926	person	3	Harosheth-hagoyim	夏羅設‧哈歌印	bsb	0		0	
+OT	כָּנַנְיָהוּ	E79224	person	3	Kananyahu	基拿尼雅	provisional	0		0	
+OT	לוּדִים	E70523	person	3	Ludites	路低人	bsb	0		0	
+OT	מַעֲלֵה עַקְרַבִּים	E73161	person	3	Maaleh-akrabbim	亞克拉濱斜坡	bsb	0		0	
+OT	פֹּוטִי פֶרַע	E71597	person	3	Potiphera	波提‧非拉	bsb	0		0	
+OT	שׁוּבָאֵל	E79116	person	3	Shubael	書巴業	bsb	0		0	
+OT	תִּגְלַת פִּלְאֶסֶר	E74983	person	3	Tiglath-pileser	提革拉‧毗列色	bsb	0		0	
+OT	תִּלְּגַת פִּלְנְאֶסֶר	E78835	person	3	Tiglath-pileser	提革拉‧毗列色	bsb	0		0	
+NT	Ἀλεξανδρῖνος	G222	gentilic	2	Alexandrian	亞歷山大	provisional	0		0	
+NT	Ἀθηναῖος	G117	place	2	Athenians	雅典人	code	0		0	
+NT	Βαρσαβᾶς	G923	person	2	Barsabbas	巴撒巴	bsb	0		0	
+NT	Γαλατικός	G1054	gentilic	2	Galatian	加拉太	provisional	0		0	
+NT	σαβαώθ	G4519	title	2	Hosts	萬軍	bsb	0		0	
+NT	Ἰουδαϊσμός	G2454	title	2	Judaism	猶太教	provisional	0		0	
+NT	Μεσσίας	G3323	title	2	Messiah	彌賽亞	bsb	0		0	
+NT	Σαμαρεῖτις	G4542	gentilic	2	Samaritan	撒瑪利亞女人	provisional	0		0	
+NT	Σιδώνιος	G4606	gentilic	2	Sidonian	西頓	provisional	0		0	
+NT	Κανανίτης, Καναναῖος	G2581	title	2	Zealot	激進黨	bsb	0		0	
+NT	Ζεύς, Δίς	G2203	title	2	Zeus	宙斯	bsb	0		0	
+OT	אָבֵל בֵּית מַעֲכָה	E74814	person	2	Abel-beth-maacah	亞伯‧伯‧瑪迦	bsb	0		0	
+OT	אֲדֹנִירָם	E74659	person	2	Adoniram	亞多尼蘭	bsb	0		0	
+OT	עֶרֶב	E74762	person	2	Arab	俄立	bsb	0		1	BL78=Arab
+OT	בַּעַל בְּרִית	E74016	person	2	Baal-berith	巴力‧比利土	bsb	0		0	
+OT	בֵּית הַכֶּרֶם	E75895	person	2	Beth-hakkerem	伯‧哈基琳	provisional	0		0	
+OT	בֵּית פֶּלֶט	E73669	person	2	Beth-pelet	伯‧帕列	bsb	0		0	
+OT	עֶגְלַת שְׁלִשִׁיָּה	E75354	person	2	Eglath-shelishiyah	伊基拉‧施利施亞	provisional	0		0	
+OT	עֵינַיִם	E71523	person	2	Enaim	伊拿印	bsb	0		0	
+OT	אֶשְׁבַּעַל	E78982	person	2	Esbaal	伊施巴力	bsb	0		0	
+OT	גִּדְגָּד	E73279	person	2	Gudgoda	谷歌大	bsb	0		0	
+OT	עִיֵּי הָעֲבָרִים	E72916	person	2	Iye-abarim	以耶‧亞巴琳	bsb	0		0	
+OT	כָּרִי	E74943	person	2	Kari	迦利	split	0		0	
+OT	כִּסְלֵו	E76697	person	2	Kislev	基斯流	provisional	0		0	
+OT	קְוֵא	E79170	person	2	Kue	科威	bsb	0		0	
+OT	מַעֲלֵה אֲדֻמִּים	E73631	person	2	Maaleadumim	亞都冥斜坡	bsb	0		0	
+OT	מֵאָה	E78522	person	2	Mea	哈米亞樓	provisional	0		0	
+OT	מִגְדַּל עֵדֶר	E71404	person	2	Migdal-eder	以得臺	bsb	0		0	
+OT	מִגְדֹּל סְוֵנֵה	E76370	person	2	Migdolsewene	從密奪到色弗尼	provisional	0		0	
+OT	נְטֹפָה	E78224	person	2	Netophah	尼陀法	bsb	0		0	
+OT	נִיסָן	E77583	person	2	Nisan	尼散月	bsb	0		0	
+OT	נִסְרֹךְ	E75057	person	2	Nisroch	尼斯洛	bsb	0		0	
+OT	אָזְנִי	E73025;E73026	person	2	Ozni	阿斯尼	bsb	0		0	
+OT	פֹּכֶרֶת הַצְּבָיִים	E78275	person	2	Pochereth-hazzebaim	玻黑列‧哈斯巴音	provisional	0		0	
+OT	קֹהֶלֶת	E77455	person	2	Qohelet	傳道者	provisional	0		0	
+OT	רִמֹּון פֶּרֶץ	E73135	person	2	Rimonparets	臨門‧帕烈	bsb	0		0	
+OT	גֵּיא מֶלַח	E74453	person	2	Valley of Salt	鹽谷	bsb	0		0	
+OT	יָרֵב	E76471	person	2	Yareb	大王	provisional	0		0	
+OT	יִפְתַּח אֵל	E73799	person	2	Yiptahel	伊弗他‧伊勒谷	bsb	0		0	
+NT	Ἀδραμυττηνός	G98	gentilic	1	Adramyttium	亞大米田	provisional	0		1	BL29=Adramyttium
+NT	Ἀπολλύων	G623	title	1	Apollyon	亞玻倫	provisional	0		0	
+NT	Ἄππιος	G675	place	1	Appius	亞比烏市	provisional	0		0	
+NT	Ἀρνὶ	G6095	person	1	Arni	亞尼	bsb	0		0	
+NT	Βαριησοῦς	G919	person	1	Bar-Jesus	巴耶穌	provisional	0		0	
+NT	Βαριωνᾶς	G920	person	1	Bar-Jonah	約拿的兒子	provisional	0		0	
+NT	Βελίαλ	G955	title	1	Belial	彼列	bsb	0		0	
+NT	Βεροιαῖος	G961	place	1	Berean	庇哩亞	code	0		0	
+NT	Βαραχίας	G914	person	1	Berechiah	巴拉加	bsb	5	BP471=Berechiah; BP472=Berechiah; BP473=Berechiah; BP474=Berechiah; BP475=Berechiah	0	
+NT	Βοανεργές	G993	person	1	Boanerges	半尼其	bsb	0		0	
+NT	Χανααναῖος	G5478	gentilic	1	Canaanite	迦南	provisional	0		0	
+NT	Κάρπος	G2591	person	1	Carpus	加布	bsb	0		0	
+NT	κορβᾶν	G2878	title	1	Corban	各耳板	bsb	0		0	
+NT	Ἐπικούρειος	G1946	title	1	Epicurean	伊壁鳩魯	bsb	0		0	
+NT	Λιβερτῖνος	G3032	title	1	Freedmen	自由人	provisional	0		0	
+NT	Γαδαρηνός	G1046	gentilic	1	Gadarene	加大拉	provisional	0		0	
+NT	Ἰταλικός	G2483	gentilic	1	Italian	義大利	provisional	0		0	
+NT	Ἰτουραΐα	G2484	place	1	Ituraea	以土利亞	provisional	0		1	BL604=Ituraea
+NT	Ἰωαννᾶς	G2490	person	1	Joanan	約亞拿	bsb	0		0	
+NT	Νίγερ	G3526	person	1	Niger	尼結	bsb	0		0	
+NT	Εὐροκλύδων	G2148	title	1	Northeaster	友拉革羅	bsb	0		0	
+NT	Νυμφᾶς	G3564	person	1	Nympha	寧法	bsb	0		0	
+NT	Πάρθος	G3934	gentilic	1	Parthians	帕提亞	bsb	0		0	
+NT	Φιλιππήσιος	G5374	gentilic	1	Philippians	腓立比人	bsb	0		0	
+NT	Φοῖνιξ	G5405	place	1	Phoenix	非尼基	bsb	0		0	
+NT	Ῥεμφάν, Ῥαιφάν	G4481	title	1	Rephan	理番	bsb	0		0	
+NT	Σκύθης	G4658	gentilic	1	Scythian	西古提	bsb	0		0	
+NT	Σέργιος	G4588	person	1	Sergius	士求	bsb	0		0	
+NT	προβατικός	G4262	place	1	Sheep Gate	羊門	code	0		0	
+NT	Σωσίπατρος	G4989	person	1	Sosipater	所西巴德	bsb	0		0	
+NT	Στωϊκός	G4770	place	1	Stoic	斯多亞	code	0		0	
+NT	Σύρος	G4948	gentilic	1	Syrian	敘利亞	bsb	0		0	
+NT	Συροφοίνισσα	G4949	gentilic	1	Syrophoenician	敘利亞的腓尼基	bsb	0		0	
+NT	σύρτις	G4950	place	1	Syrtis	賽耳底	bsb	0		0	
+NT	ἄψινθος	G894	title	1	Wormwood	苦艾	provisional	0		0	
+NT	χερουβίμ	G5502	title	1	cherubim	基路伯	provisional	0		0	
+NT	Διόσκουροι	G1359	title	1	twin	宙斯雙子	provisional	0		0	
+OT	אָבֵל כְּרָמִים	E74044	person	1	Abelkeramim	亞備勒‧基拉明	bsb	0		0	
+OT	אֲבִי עַלְבֹון	E74618	person	1	Abialebon	亞比‧亞本	bsb	0		0	
+OT	אֲדָמִי הַנֶּקֶב	E73833	person	1	Adamihaneqeb	亞大米‧尼吉	bsb	0		0	
+OT	אַחְרַח	E78937	person	1	Aharah	亞哈拉	bsb	0		0	
+OT	אַחְזַי	E78614	person	1	Ahzai	亞哈賽	bsb	0		0	
+OT	עֲמַשְׁסַי	E78613	person	1	Amashai	亞瑪帥	bsb	0		0	
+OT	אֲרַם מַעֲכָה	E79091	person	1	Arammaaka	亞蘭‧瑪迦	bsb	0		0	
+OT	אֲרֹוד	E73028	person	1	Arod	亞律	bsb	0		0	
+OT	אֲשִׁימָא	E75008	person	1	Ashima	亞示瑪	bsb	0		0	
+OT	עַשְׁתְּרֹת קַרְנַיִם	E70689	person	1	Ashtaroth-qarnayim	亞特律‧加寧	bsb	0		0	
+OT	אַסִּר	E78736	person	1	Asir	亞惜	bsb	0		0	
+OT	עַטְרֹות בֵּית יֹואָב	E78726	person	1	Atrotbeytyoab	亞他綠‧伯‧約押	bsb	0		0	
+OT	עַטְרֹות שֹׁופָן	E73120	person	1	Atrotsopan	亞他錄‧朔反	bsb	0		0	
+OT	בַּעֲלֵי יְהוּדָה	E74426	person	1	Baaleyyehuda	巴拉‧猶大	provisional	0		0	
+OT	בַּעַל שָׁלִשָׁה	E74899	person	1	Baalsalisa	巴力‧沙利沙	bsb	0		0	
+OT	בַּת שׁוּעַ	E78734	person	1	Batsua	拔‧書亞	bsb	0		0	
+OT	בְּעֶלְיָדָע	E79069	person	1	Beeliada	比利雅大	bsb	0		0	
+OT	בְּאֵרֹת בְּנֵי יַעֲקָן	E73277	person	1	Beerotbeneyyaaqan	比羅比尼‧亞干	bsb	0		0	
+OT	בֶּן אֹונִי	E71400	person	1	Ben-oni	便‧俄尼	bsb	0		0	
+OT	בֵּית עַזְמָוֶת	E78568	person	1	Beytazmawet	伯‧亞斯瑪弗	provisional	0		0	
+OT	בֵּית בִּרְאִי	E78817	person	1	Beytbiri	伯‧比利	bsb	0		0	
+OT	בֵּית עֶדֶן	E76528	person	1	Beyteden	伯‧伊甸	provisional	0		0	
+OT	בֵּית עֵקֶד	E74935	person	1	Beyteqed	伯‧艾克特	bsb	0		0	
+OT	בֵּית עֵקֶד הָרֹעִים	E74934	person	1	Beyteqedharoim	伯‧艾克特	bsb	0		0	
+OT	בֵּית גָּדֵר	E78718	person	1	Beytgader	伯‧迦得	bsb	0		0	
+OT	בֵּית הַגָּן	E74928	person	1	Beythagan	伯‧哈干	bsb	0		0	
+OT	בֵּית הַגִּלְגָּל	E78646	person	1	Beythagilgal	伯‧吉甲	provisional	0		0	
+OT	בֵּית הָרָם	E73622	person	1	Beythorom	伯‧亞蘭	bsb	0		0	
+OT	בִּדְקַר	E74926	person	1	Bidkar	畢甲	bsb	0		0	
+OT	בִּקְעַת אָוֶן	E76527	person	1	Biqatawen	亞文平原	provisional	0		0	
+OT	בִּרְזַיִת	E78909	person	1	Birzayit	比撒威	bsb	0		0	
+OT	בֹּור עָשָׁן	E74366	person	1	Borasan	坡拉珊	bsb	0		0	
+OT	צֶמַח	E70901	person	1	Branch	苗裔	provisional	0		0	
+OT	בּוּל	E74719	person	1	Bul	布勒月	bsb	0		0	
+OT	עַמֹּנָה	E73770	person	1	Chephar-ammoni	基法‧阿摩尼	bsb	0		0	
+OT	כִּידֹן	E79067	person	1	Chidon	基頓	bsb	0		0	
+OT	דֶּקֶר	E74661	person	1	Deqer	便‧底甲	bsb	0		0	
+OT	מְנִי	E75844	person	1	Destiny	命運	bsb	0		0	
+OT	דֹּודַי	E79152	person	1	Dodai	朵代	bsb	0		0	
+OT	אֵל בְּרִית	E74030	person	1	Elberit	伊勒‧比利土	bsb	0		0	
+OT	אֶלְפֶּלֶט	E79068	person	1	Elpelet	以法列	bsb	0		0	
+OT	קְצִיץ	E73765	person	1	Emek-keziz	伊麥‧基悉	bsb	0		0	
+OT	עֵשֶׁק	E78993	person	1	Eshek	以設	bsb	0		0	
+OT	אֶתְנִי	E78865	person	1	Ethni	伊特尼	bsb	0		0	
+OT	עֵין חֲרֹד	E73990	person	1	Eynharod	哈律泉	bsb	0		0	
+OT	עֵין הַתַּנִּין	E78519	person	1	Eynhatanin	野狗泉	provisional	0		0	
+OT	גַּד	E75843	person	1	Gad	迦得	bsb	2	BP1262=Gad; BP1263=Gad	0	
+OT	גְּבָל	E76926	person	1	Gebal	迦巴勒	provisional	0		0	
+OT	גְּבַל	E76329	person	1	Gebal	迦巴勒	bsb	0		0	
+OT	גֹּעָה	E76055	person	1	Goata	歌亞	provisional	0		0	
+OT	הַפִּצֵּץ	E79113	person	1	Happitsets	哈闢悉	bsb	0		0	
+OT	הַר חֶרֶס	E73895	person	1	Harheres	希烈山	bsb	0		0	
+OT	הַרְמֹון	E76537	person	1	Harmona	哈門	provisional	0		0	
+OT	הָשֵׁם	E79019	person	1	Hashem	哈深	provisional	0		0	
+OT	חַסְרָה	E79231	person	1	Hasrah	哈斯拉	bsb	0		0	
+OT	חָצֹור חֲדַתָּה	E73662	person	1	Hatsorhadata	夏瑣‧哈大他	provisional	0		0	
+OT	חֵלֶם	E76695	person	1	Helem	希連	bsb	0		0	
+OT	חֵן	E76696	person	1	Hen	賢	provisional	0		0	
+OT	חֶצְרֹו	E79026	person	1	Hezro	希斯羅	bsb	0		0	
+OT	קָדֹושׁ	E72130	person	1	Holy	至聖者	provisional	0		0	
+OT	חָפְרַע	E76118	person	1	Hophra	合弗拉	provisional	0		0	
+OT	חֻבָּה	E78918	person	1	Huba	耶戶巴	bsb	0		0	
+OT	חוּפָם	E73075	person	1	Hupham	戶反	bsb	0		0	
+OT	חוּרַי	E79017	person	1	Hurai	戶萊	bsb	0		0	
+OT	חוּשָׁה	E78758	person	1	Hushah	戶沙	bsb	0		0	
+OT	עִילַי	E79015	person	1	Ilai	以來	bsb	0		0	
+OT	עִמָּנוּ אֵל	E75233	person	1	Immanuel	以馬內利	provisional	0		0	
+OT	עִיר הַמֶּלַח	E73743	person	1	Irhamelah	鹽城	bsb	0		0	
+OT	יַעַר	E77002	person	1	Jaar	雅珥	bsb	0		0	
+OT	יַעֲרֵי	E74563	person	1	Jaare-oregim	雅雷	bsb	0		0	
+OT	יָנוּם	E73722	person	1	Janim	雅農	bsb	0		0	
+OT	קַנָּא	E72140	person	1	Jealous	忌邪者	provisional	0		0	
+OT	יְדִידְיָהּ	E74478	person	1	Jedidiah	耶底底亞	bsb	0		0	
+OT	יְחִיָּה	E79082	person	1	Jehiah	耶希亞	provisional	0		0	
+OT	יְשַׂרְאֵלָה	E79138	person	1	Jesarelah	耶薩利拉	bsb	0		0	
+OT	יָרְקֳעָם	E78702	person	1	Jorkeam	約干	bsb	0		0	
+OT	כִּיּוּן	E76546	person	1	Kaiwan	迦溫	bsb	0		0	
+OT	כְּלֻהוּ	E78505	person	1	Keluhu	基祿	provisional	0		0	
+OT	קִיר מֹואָב	E75351	person	1	Kir of Moab	基珥	provisional	0		0	
+OT	כִּסְלֹת תָּבֹר	E73793	person	1	Kislottabor	吉斯綠‧他泊	bsb	0		0	
+OT	קוּשָׁיָהוּ	E79070	person	1	Kushaiah	古沙雅	bsb	0		0	
+OT	מַעַדְיָה	E78631	person	1	Maadiah	瑪底雅	bsb	0		0	
+OT	מַעֲלֵה גוּר	E74929	person	1	Maalegur	姑珥坡	bsb	0		0	
+OT	מַעֲלֵה הֶחָרֶס	E74010	person	1	Maalehehares	希列斯斜坡	bsb	0		0	
+OT	מַכְבֵּנָה	E78715	person	1	Machbenah	抹比拿	bsb	0		0	
+OT	מַגְבִּישׁ	E78226	person	1	Magbish	末必	bsb	0		0	
+OT	חֲצִי הַמְּנֻחֹות	E78720	person	1	Manahathites	米努‧哈人	bsb	0		0	
+OT	מְרֹדָךְ	E76142	person	1	Marduk	米羅達	bsb	0		0	
+OT	מְבֻנַּי	E74611	person	1	Mebunnai	米本乃	bsb	0		0	
+OT	מְצֹבָיָה	E79046	person	1	Mezobaite	米瑣八	bsb	0		0	
+OT	מִסְפָּר	E78207	person	1	Mispar	米斯拔	bsb	0		0	
+OT	מֹועַדְיָה	E78641	person	1	Moadiah	摩亞底	bsb	0		0	
+OT	נֹעַם	E76707	person	1	Naam	拿安	bsb	1	BP2117=Naam	0	
+OT	נָכֹון	E74432	person	1	Nacon	拿艮	bsb	0		0	
+OT	נְחוּם	E78566	person	1	Nehum	尼宏	bsb	0		0	
+OT	נְחֻשְׁתָּן	E75016	person	1	Nehushtan	尼忽士但	bsb	0		0	
+OT	נְפוּסִים	E78258	person	1	Nepusim	尼普心	provisional	0		0	
+OT	נֵרְגַל	E75007	person	1	Nergal	匿甲	bsb	0		0	
+OT	נְטָעִים	E78811	person	1	Netaim	尼他應	bsb	0		0	
+OT	נִבְחַז	E75009	person	1	Nibhaz	匿哈	bsb	0		0	
+OT	נֹא אָמֹון	E76623	person	1	Noamon	挪亞們	provisional	0		0	
+OT	נֹוחָה	E78938	person	1	Nohah	挪哈	bsb	0		0	
+OT	עַפְרָה	E76579	person	1	Ophrah	俄弗拉	bsb	1	BP2254=Ophrah	2	BL913=Ophrah; BL914=Ophrah
+OT	פִּלְחָא	E78598	person	1	Pelahiah	毗利哈	bsb	0		0	
+OT	קַרְקַע	E73627	person	1	Qarqaa	甲加	bsb	0		0	
+OT	רָמֹות	E78494	person	1	Ramot	拉末	provisional	0		0	
+OT	רְחֹבֹת עִיר	E70520	person	1	Rehoboth-ir	利河伯	bsb	0		0	
+OT	רֹודָנִים	E78655	person	1	Rodanims	羅單	bsb	0		0	
+OT	רֻחָמָה	E76457	person	1	Ruhama	路哈瑪	provisional	0		0	
+OT	שַׁחֲצִימָה	E73815	person	1	Sahatsima	沙哈洗瑪	bsb	0		0	
+OT	סִכּוּת	E76545	person	1	Sakkuth	撒古特	bsb	0		0	
+OT	שַׂר סְכִים	E76102	person	1	Sarsekim	撒西金	provisional	0		0	
+OT	שְׁבָאִים	E76523	person	1	Sebayim	示巴人	provisional	0		0	
+OT	שְׂעִירָה	E73921	person	1	Seirata	西伊拉	bsb	0		0	
+OT	שָׁגֵה	E79021	person	1	Shagee	沙基	bsb	0		0	
+OT	שַׁלְמַן	E76493	person	1	Shalman	沙勒幔	provisional	0		0	
+OT	שַׁוְשָׁא	E79089	person	1	Shavsha	沙威沙	bsb	0		0	
+OT	שְׁבָט	E76682	person	1	Shebat	細罷特	bsb	0		0	
+OT	שְׁפוּפָן	E78942	person	1	Shephuphan	示孚汛	bsb	0		0	
+OT	שִׁבְעָה	E71139	person	1	Shibah	示巴	bsb	0		0	
+OT	שִׁמְרִית	E79215	person	1	Shimrith	示米利	bsb	0		0	
+OT	שִׂיאֹן	E73253	person	1	Shion	示按	bsb	0		1	BL1085=Shion
+OT	שִׁישָׁא	E74656	person	1	Shisha	示沙	bsb	0		0	
+OT	שׁוּחָם	E73079	person	1	Shuham	書含	bsb	0		0	
+OT	שִׁכְּרֹון	E73644	person	1	Sikerona	施基崙	bsb	0		0	
+OT	סִפַּי	E79093	person	1	Sippai	細派	bsb	0		0	
+OT	סִיוָן	E77599	person	1	Sivan	西彎月	bsb	0		0	
+OT	סֻכֹּות בְּנֹות	E75006	person	1	Sukotbenot	疏割‧比訥	bsb	0		0	
+OT	סוּף	E73194	person	1	Suph	疏弗	provisional	0		0	
+OT	סוּפָה	E72920	person	1	Suphah	蘇法	bsb	0		0	
+OT	טַבְרִמֹּן	E74811	person	1	Tabrimmon	他伯利門	bsb	0		0	
+OT	תַּמּוּז	E76203	person	1	Tammuz	搭模斯	bsb	0		0	
+OT	תַּרְתָּק	E75010	person	1	Tartak	他珥他	bsb	0		0	
+OT	טֵבֵת	E77575	person	1	Tebeth	提別月	bsb	0		0	
+OT	תֹּוחַ	E78862	person	1	Toah	陀亞	bsb	0		0	
+OT	תָּרְמָה	E74026	person	1	Torma	提爾瑪	bsb	0		0	
+OT	צְרֵרָה	E73999	person	1	Tsererata	西利拉	bsb	0		0	
+OT	עֻלָּא	E78935	person	1	Ulla	烏拉	bsb	0		0	
+OT	אֻזֵּן שֶׁאֱרָה	E78903	person	1	Uzenseera	烏羨‧舍伊拉	bsb	0		0	
+OT	וָהֵב	E72919	person	1	Waheb	哇哈伯	bsb	0		0	
+OT	יַעֲשַׂי	E78507	person	1	Yaasay	雅掃	provisional	0		0	
+OT	יַדַּי	E78514	person	1	Yaday	雅玳	provisional	0		0	
+OT	זַמְזֻמִּים	E73220	person	1	Zamzummites	散送冥	bsb	0		0	
+OT	צָפְנַת פַּעְנֵחַ	E71595	person	1	Zaphenath-paneah	撒發那特‧巴內亞	bsb	0		0	
+OT	זְבוּדָּה	E75099	person	1	Zebuda	西布大	bsb	0		0	
+OT	צְפֹון	E73021	person	1	Zephon	洗分	bsb	0		0	
+OT	צֶרֶת הַשַּׁחַר	E73615	person	1	Zereth-shahar	細列‧哈沙轄	bsb	0		0	
+OT	צָחַר	E76344	person	1	Zohar	瑣轄	bsb	2	BP3101=Zohar; BP3102=Zohar	0	
+OT	צֹופַי	E78859	person	1	Zophai	瑣菲	bsb	0		0	
+OT	זוּזִים	E70690	person	1	Zuzim	蘇西人	bsb	0		0	

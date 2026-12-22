@@ -1,0 +1,532 @@
+testament	lexeme	LexicalEntry	count	ABT_EN	ABT_TC	id_column	id	db_entry	id_count_in_row	word_occurrences	sample_refs
+OT	אֲרָם	E70556	143	Aram	亞蘭	exlblIDs	BL1122	Syria/Syrians	5	104	Judg 10:6/2Sam 8:5/2Sam 10:8
+NT	Ἰουδαία	G2449	44	Judea	猶太	exlblIDs	BL658	Judaea	1	43	Matt 2:1/Matt 2:5/Matt 2:22
+OT	אֲחַשְׁוֵרֹושׁ	E77538	31	Xerxes	亞哈隨魯	exlbpIDs	BP117	Ahasuerus	1	29	Ezra 4:6/Esth 1:1/Esth 1:2
+NT	Ἕλλην	G1672	25	Greeks	希臘	exlblIDs	BL495	Grecia/Greece	1	25	John 7:35/John 12:20/Acts 14:1
+NT	Τιμόθεος	G5095	24	Timothy	提摩太	exlbpIDs	BP2863	Timotheus	1	24	Acts 16:1/Acts 17:14/Acts 17:15
+OT	שׁוּשַׁן	E77540	21	Susa	書珊	exlblIDs	BL1118	Shushan	1	20	Neh 1:1/Esth 1:2/Esth 1:5
+OT	קִרְיַת יְעָרִים	E73549	19	Kiriath-jearim	基列‧耶琳	exlblIDs	BL701	Kirjath-Jearim/Kirjath	1	19	Josh 9:17/Josh 15:9/Josh 15:60
+OT	פֶּרֶץ	E71535	15	Perez	法勒斯	exlbpIDs	BP2338	Pharez	1	15	Gen 38:29/Gen 46:12/Num 26:20
+OT	קָרֵחַ	E75117	14	Kareah	加利亞	exlbpIDs	BP919	Careah	1	14	2Kgs 25:23/Jer 40:8/Jer 40:13
+NT	Ναζωραῖος	G3480	13	Nazarene	拿撒勒	exlblIDs	BL878	Nazareth	1	13	Matt 2:23/Matt 26:71/Luke 18:37
+OT	פַּשְׁחוּר	E75991	14	Pashhur	巴施戶珥	exlbpIDs	BP2283	Pashur	1	12	1Chr 9:12/Ezra 2:38/Ezra 10:22
+NT	Ἰσκαριώτης, Ἰσκαριώθ	G2469	11	Iscariot	加略	exlblIDs	BL683	Kerioth	1	11	Matt 10:4/Matt 26:14/Mark 3:19
+OT	שָׁאוּל	E71460	406	Saul	掃羅	exlbpIDs	BP2562	Shaul	3	10	Gen 36:37/Gen 36:38/Gen 46:10
+OT	שְׁאַלְתִּיאֵל	E76676;E78357	10	Shealtiel	撒拉鐵	exlbpIDs	BP2456	Salathiel	1	10	1Chr 3:17/Ezra 3:2/Ezra 3:8
+OT	יֹורָם	E74452	20	Joram	約蘭	exlbpIDs	BP803	Jehoram	3	9	2Kgs 8:21/2Kgs 8:23/2Kgs 8:24
+NT	Ἐλισάβετ	G1665	9	Elizabeth	伊利莎白	exlbpIDs	BP1152	Elisabeth	1	9	Luke 1:5/Luke 1:7/Luke 1:13
+OT	קִרְיַת אַרְבַּע	E70996	9	Kiriath-arba	基列‧亞巴	exlblIDs	BL697	Kirjath-Arba/Arbah	1	9	Gen 23:2/Gen 35:27/Josh 14:15
+OT	יֹורָם	E74452	20	Joram	約蘭	exlbpIDs	BP804	Jehoram	3	8	2Kgs 8:16/2Kgs 8:25/2Kgs 8:28
+OT	בְּצַלְאֵל	E72396	9	Bezalel	比撒列	exlbpIDs	BP490	Bezaleel	2	8	Exod 31:2/Exod 35:30/Exod 36:1
+NT	Σαμαρείτης	G4541	9	Samaritans	撒瑪利亞	exlblIDs	BL1022	Samaria	1	8	Matt 10:5/Luke 9:52/Luke 10:33
+NT	ζηλωτής	G2207	8	Zealot	奮銳黨	exlbpIDs	BP2746	Simon	1	8	Luke 6:15/Acts 1:13/Acts 21:20
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1840	Maachah	7	7	1Kgs 15:2/1Kgs 15:10/1Kgs 15:13
+OT	יְהֹונָדָב	E74486	8	Jonadab	約拿達	exlbpIDs	BP799	Jehonadab	2	7	2Kgs 10:15/2Kgs 10:23/Jer 35:8
+OT	אָהֳלִיבָמָה	E71405;E78664	8	Oholibamah	阿何利巴瑪	exlbpIDs	BP173	Aholibamah	2	7	Gen 36:2/Gen 36:5/Gen 36:14
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2195	Nethaneel	9	6	Num 1:8/Num 2:5/Num 7:18
+OT	עַשְׁתֹּרֶת	E73901;E74772	9	Ashtoreths	亞斯她錄	exlblIDs	BL106	Astaroth/Ashtaroth	1	6	Judg 2:13/Judg 10:6/1Sam 7:3
+OT	בֵּית שְׁאָן	E73757	9	Beth-shean	伯‧珊	exlblIDs	BL232	Beth-Shan	2	6	Josh 17:16/Judg 1:27/1Sam 31:10
+OT	בָּשְׂמַת	E71142	7	Basemath	巴實抹	exlbpIDs	BP414	Bashemath	2	6	Gen 26:34/Gen 36:3/Gen 36:4
+OT	מַהֲלַלְאֵל	E70348	7	Mahalalel	瑪勒列	exlbpIDs	BP1886	Mahalaleel	2	6	Gen 5:12/Gen 5:13/Gen 5:15
+OT	יָהְצָה	E72931	7	Yahetsa	雅哈撒	exlblIDs	BL618	Jahzah/Jahazah	2	6	Num 21:23/Deut 2:32/Josh 13:18
+OT	קֵינָן	E70347	6	Kenan	該南	exlbpIDs	BP534	Cainan	1	6	Gen 5:9/Gen 5:10/Gen 5:12
+OT	אָהֳלִיבָה	E76291	6	Oholibah	阿荷利巴	exlbpIDs	BP171	Aholibah	1	6	Ezek 23:4/Ezek 23:11/Ezek 23:22
+OT	יְשִׁימֹן	E72929	6	Yeshimon	曠野	exlblIDs	BL639	Jeshimon	1	6	Num 21:20/Num 23:28/1Sam 23:19
+NT	Ἰούδας	G2455	41	Judas	猶大	exlblIDs	BL657	Judah/Judaea	1	5	Luke 3:33/Heb 7:14/Heb 8:8
+OT	גֵּרְשֹׁם	E71845	14	Gershom	革順	exlbpIDs	BP1305	Gershon	4	5	1Chr 6:16/1Chr 6:17/1Chr 6:62
+OT	לַעְדָּן	E78907	7	Ladan	拉但	exlbpIDs	BP1802	Laadan	1	5	1Chr 7:26/1Chr 23:7/1Chr 23:8
+OT	אֲרַם נַהֲרַיִם	E71015	5	Aram-naharaim	美索不達米亞	exlblIDs	BL790	Mesopotamia	1	5	Gen 24:10/Deut 23:4/Judg 3:8
+NT	Ἄρτεμις	G735	5	Artemis	亞底米	exlbpIDs	BP1008	Diana	1	5	Acts 19:24/Acts 19:27/Acts 19:28
+OT	יְכָנְיָה	E76034	5	Jeconiah	耶哥尼雅	exlbpIDs	BP791	Jehoiachin	1	5	1Chr 3:16/1Chr 3:17/Esth 2:6
+OT	אָהֳלָה	E76290	5	Oholah	阿荷拉	exlbpIDs	BP169	Aholah	1	5	Ezek 23:4/Ezek 23:5/Ezek 23:36
+OT	אָהֳלִיאָב	E72400	5	Oholiab	亞何利亞伯	exlbpIDs	BP170	Aholiab	1	5	Exod 31:6/Exod 35:34/Exod 36:1
+OT	פַּלּוּא	E71662	5	Pallu	法路	exlbpIDs	BP2325	Phallu	1	5	Gen 46:9/Exod 6:14/Num 26:5
+OT	רָחָב	E73519	5	Rahab	喇合	exlbpIDs	BP2385	Rachab	1	5	Josh 2:1/Josh 2:3/Josh 6:17
+OT	חֲנֹוךְ	E70301;E70303	16	Enoch	以諾	exlbpIDs	BP1403	Hanoch	3	4	Gen 46:9/Exod 6:14/Num 26:5
+OT	יָוָן	E70488	11	Javan	雅完	exlblIDs	BL495	Grecia/Greece	1	4	Dan 8:21/Dan 10:20/Dan 11:2
+OT	עַכְסָה	E73647	5	Acsah	押撒	exlbpIDs	BP68	Achsah	2	4	Josh 15:16/Josh 15:17/Judg 1:12
+NT	Ἀριμαθαία	G707	4	Arimathea	亞利馬太	exlblIDs	BL90	Arimathaea	1	4	Matt 27:57/Mark 15:43/Luke 23:51
+OT	חֲנַמְאֵל	E76056	4	Hanamel	哈拿篾	exlbpIDs	BP1369	Hanameel	1	4	Jer 32:7/Jer 32:8/Jer 32:9
+OT	הֲתָךְ	E77589	4	Hathach	哈他革	exlbpIDs	BP1452	Hatach	1	4	Esth 4:5/Esth 4:6/Esth 4:9
+OT	הֵגַי	E77569	4	Hegai	希該	exlbpIDs	BP1477	Hege	1	4	Esth 2:3/Esth 2:8/Esth 2:15
+OT	יַעְלָם	E71411	4	Jalam	雅蘭	exlbpIDs	BP662	Jaalam	1	4	Gen 36:5/Gen 36:14/Gen 36:18
+OT	קִרְיַת סֵפֶר	E73646	4	Kiriath-sepher	基列‧西弗	exlblIDs	BL703	Kirjath-Sepher	1	4	Josh 15:15/Josh 15:16/Judg 1:11
+OT	מְרִיב בַּעַל	E78983	4	Merib-baal	米非波設	exlbpIDs	BP1999	Mephibosheth	1	4	1Chr 8:34/1Chr 9:40
+OT	מְעוּנִים	E78257	4	Meunim	米烏寧	exlbpIDs	BP1985	Mehunim	1	4	1Chr 4:41/2Chr 26:7/Ezra 2:50
+OT	נְכֹה	E75094	4	Neco	尼哥	exlbpIDs	BP2337	Necho	1	4	2Kgs 23:29/2Kgs 23:33/2Kgs 23:34
+OT	נְכֹו	E76119	4	Neco	尼哥	exlbpIDs	BP2337	Necho	1	4	2Chr 35:20/2Chr 35:22/2Chr 36:4
+OT	סַלְכָה	E73234	4	Salecah	撒迦	exlblIDs	BL1017	Salchah/Salcah	1	4	Deut 3:10/Josh 12:5/Josh 13:11
+OT	סִבְּכַי	E74559	4	Sibbecai	西比該	exlbpIDs	BP2737	Sibbechai	1	4	2Sam 21:18/1Chr 11:29/1Chr 20:4
+NT	Σιλουανός	G4610	4	Silvanus	西拉	exlblIDs	BL1044	Sela	1	4	2Cor 1:19/1Thess 1:1/2Thess 1:1
+OT	תַּתְּנַי	E78361	4	Tattenai	達乃	exlbpIDs	BP2831	Tatnai	1	4	Ezra 5:3/Ezra 5:6/Ezra 6:6
+NT	Θεσσαλονικεύς	G2331	4	Thessalonians	帖撒羅尼迦	exlblIDs	BL1158	Thessalonica	1	4	Acts 20:4/Acts 27:2/1Thess 1:1
+OT	אֲרָם	E70556	143	Aram	亞蘭	exlblIDs	BL357	Edom/Syria/Idumea	5	3	2Sam 8:12/2Sam 8:13/2Chr 20:2
+NT	Ἰούδας	G2455	41	Judas	猶大	exlbpIDs	BP1755	Judah	7	3	Matt 13:55/Mark 6:3/Jude 1:1
+OT	יְשַׁעְיָהוּ	E75035	35	Isaiah	以賽亞	exlbpIDs	BP885	Jeshaiah	2	3	1Chr 25:3/1Chr 25:15/1Chr 26:25
+OT	עֲשָׂיָה	E75084	8	Asaiah	亞帥雅	exlbpIDs	BP324	Asahiah	4	3	2Kgs 22:12/2Kgs 22:14/2Chr 34:20
+OT	אֵילַת	E73216	8	Elath	以拉他	exlblIDs	BL375	Eloth	2	3	1Kgs 9:26/2Chr 8:17/2Chr 26:2
+OT	אֱלִיפֶלֶט	E74421	8	Eliphelet	以利法列	exlbpIDs	BP1143	Eliphalet	6	3	2Sam 5:16/1Chr 3:8/1Chr 14:7
+OT	כִּתִּיִּים	E70497	8	Kittites	基提	exlblIDs	BL316	Chittim/Cyprus	2	3	Isa 23:1/Isa 23:12/Jer 2:10
+OT	יֹונָדָב	E74484	7	Jonadab	約拿達	exlbpIDs	BP799	Jehonadab	2	3	Jer 35:6/Jer 35:10/Jer 35:19
+OT	יִשִּׁיָּה	E78497	6	Isshiah	伊示雅	exlbpIDs	BP628	Ishijah	4	3	1Chr 24:25/Ezra 10:31
+OT	יִשְׁוִי	E71689;E73081	5	Ishvi	亦施韋	exlbpIDs	BP648	Isui	2	3	Gen 46:17/Num 26:44/1Chr 7:30
+OT	אֱלִיצָפָן	E72776	4	Elizaphan	以利撒反	exlbpIDs	BP1189	Elzaphan	2	3	Num 3:30/1Chr 15:8/2Chr 29:13
+OT	נֹא	E76125	4	Thebes	挪	exlblIDs	BL1156	No	1	3	Ezek 30:14/Ezek 30:15/Ezek 30:16
+OT	כָּנְיָהוּ	E76006	3	Coniah	哥尼雅	exlbpIDs	BP791	Jehoiachin	1	3	Jer 22:24/Jer 22:28/Jer 37:1
+NT	Δίδυμος	G1324	3	Didumos	多馬	exlbpIDs	BP2851	Thomas	1	3	John 11:16/John 20:24/John 21:2
+OT	עֵין דֹּור	E73760	3	Eyndor	隱‧多珥	exlblIDs	BL385	En-Dor	1	3	Josh 17:11/1Sam 28:7/Ps 83:10
+OT	חֲכִילָה	E74322	3	Hakila	哈基拉	exlblIDs	BL500	Hachilah	1	3	1Sam 23:19/1Sam 26:1/1Sam 26:3
+OT	חֻפִּים	E71701	3	Huppites	戶品	exlbpIDs	BP1569	Huppim	1	3	Gen 46:21/1Chr 7:12/1Chr 7:15
+OT	עַוָּה	E75032	3	Ivvah	以瓦	exlblIDs	BL605	Ivah	1	3	2Kgs 18:34/2Kgs 19:13/Isa 37:13
+NT	Φάρες	G5329	3	Perez	法勒斯	exlbpIDs	BP2338	Pharez	1	3	Matt 1:3/Luke 3:33
+OT	פִּיכֹל	E70952	3	Phicol	非各	exlbpIDs	BP2341	Phichol	1	3	Gen 21:22/Gen 21:32/Gen 26:26
+NT	Φοινίκη	G5403	3	Phoenicia	腓尼基	exlblIDs	BL944	Phenice/Phenicia	1	3	Acts 11:19/Acts 15:3/Acts 21:2
+NT	Πρίσκα	G4251	3	Prisca	百基拉	exlbpIDs	BP2370	Priscilla	1	3	Rom 16:3/1Cor 16:19/2Tim 4:19
+NT	Σαλαθιήλ	G4528	3	Shealtiel	撒拉鐵	exlbpIDs	BP2456	Salathiel	1	3	Matt 1:12/Luke 3:27
+NT	Ζοροβάβελ	G2216	3	Zerubbabel	所羅巴伯	exlbpIDs	BP3106	Zorobabel	1	3	Matt 1:12/Matt 1:13/Luke 3:27
+NT	Ἰησοῦς	G2424	917	Jesus	耶穌	exlbpIDs	BP1727	Joshua	4	2	Acts 7:45/Heb 4:8
+OT	שְׁלֹמֹה	E74417	293	Solomon	所羅門	exlblIDs	BL585	Lebanon	1	2	1Kgs 10:21/2Chr 9:20
+OT	בָּבֶל	E70514;E77689	287	Babylon	巴比倫	exlblIDs	BL150	Babel	3	2	Gen 10:10/Gen 11:9
+OT	שְׁמוּאֵל	E73175	140	Samuel	撒母耳	exlbpIDs	BP2654	Shemuel	2	2	Num 34:20/1Chr 7:2
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1842	Maachah	7	2	1Chr 7:15/1Chr 7:16
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1843	Maachah	7	2	1Chr 8:29/1Chr 9:35
+OT	מָדַי	E70487;E78065	21	Medes	瑪代	exlbpIDs	BP1880	Madai	1	2	Gen 10:2/1Chr 1:5
+OT	מִיכָיְהוּ	E74091	21	Micaiah	米該雅	exlbpIDs	BP2050	Micah	3	2	Judg 17:1/Judg 17:4
+OT	מִיכָיְהוּ	E74091	21	Micaiah	米該雅	exlbpIDs	BP2071	Michaiah	3	2	Jer 36:11/Jer 36:13
+OT	אֲחִיָּה	E74227	19	Ahijah	亞希雅	exlbpIDs	BP126	Ahiah	9	2	1Sam 14:3/1Sam 14:18
+OT	טֹובִיָּה	E76692	17	Tobiah	多比雅	exlbpIDs	BP2874	Tobijah	2	2	Zech 6:10/Zech 6:14
+OT	חֲנֹוךְ	E70301;E70303	16	Enoch	以諾	exlbpIDs	BP1402	Hanoch	3	2	Gen 25:4/1Chr 1:33
+OT	הֹושֵׁעַ	E72846	16	Hoshea	何細亞	exlbpIDs	BP1555	Hosea	5	2	Hos 1:1/Hos 1:2
+OT	מַלְכִּיָּה	E75998	15	Malchijah	瑪基雅	exlbpIDs	BP1907	Malchiah	10	2	Jer 21:1/Jer 38:1
+OT	גֹּוג	E76402	12	Gog	歌革	exlblIDs	BL1205	Hamon-Gog	1	2	Ezek 39:11/Ezek 39:15
+OT	שְׁכַנְיָה	E78448	8	Shecaniah	示迦尼	exlbpIDs	BP2583	Shechaniah	4	2	Ezra 10:2/Neh 3:29
+OT	כִּנֶּרֶת	E73173	7	Chinnereth	基尼烈	exlblIDs	BL295	Chinneroth/Cinneroth	4	2	Josh 11:2/1Kgs 15:20
+OT	עֲזַרְאֵל	E78511	6	Azarel	亞薩列	exlbpIDs	BP370	Azareel	4	2	1Chr 12:6/Neh 11:13
+OT	אֶלְעָשָׂה	E76035	6	Elasah	以利亞薩	exlbpIDs	BP1060	Eleasah	4	2	1Chr 2:39/1Chr 2:40
+OT	אֶלְעָשָׂה	E76035	6	Elasah	以利亞薩	exlbpIDs	BP1061	Eleasah	4	2	1Chr 8:37/1Chr 9:43
+OT	הֹודִיָּה	E78577	6	Hodiah	荷第雅	exlbpIDs	BP1545	Hodijah	2	2	Neh 8:7/Neh 9:5
+OT	חֲנַנְאֵל	E76054	4	Hananel	哈楠業	exlblIDs	BL1177	Hananeel	1	2	Neh 3:1/Zech 14:10
+OT	שַׂלְמָא	E78668	4	Salmon	撒門	exlbpIDs	BP2462	Salma	2	2	1Chr 2:51/1Chr 2:54
+NT	Ἀμώς	G301	3	Amos	亞們	exlbpIDs	BP236	Amon	2	2	Matt 1:10
+OT	בְּרָכָה	E70616;E79050	3	Beracah	比拉迦	exlblIDs	BL1200	Berachah	1	2	2Chr 20:26
+NT	Κύπριος	G2953	3	Cypriot	塞浦路斯	exlblIDs	BL316	Chittim/Cyprus	1	2	Acts 4:36/Acts 11:20
+OT	חוּרָם	E78943	3	Huram-abi	戶蘭	exlbpIDs	BP1533	Hiram	2	2	2Chr 2:13/2Chr 4:16
+NT	Νινευΐτης	G3536	3	Ninevite	尼尼微	exlblIDs	BL899	Nineveh	1	2	Matt 12:41/Luke 11:32
+OT	סַלַּי	E78609	3	Sallai	撒來	exlbpIDs	BP2461	Sallu	2	2	Neh 12:7/Neh 12:20
+OT	שֻׁפִּים	E78886	3	Shuppites	書品	exlbpIDs	BP2732	Shuppim	2	2	1Chr 7:12/1Chr 7:15
+OT	צָרְתָן	E73524	3	Zarethan	撒拉但	exlblIDs	BL1243	Zaretan/Zartanah	1	2	Josh 3:16/1Kgs 7:46
+OT	אֲמָנָה	E74902	2	Abana	亞瑪拿	exlblIDs	BL55	Amana	1	2	2Kgs 5:12/Song 4:8
+OT	אֲבִישָׁלֹום	E74806	2	Abishalom	押沙龍	exlbpIDs	BP59	Absalom	1	2	1Kgs 15:2/1Kgs 15:10
+OT	עַבְרֹנָה	E73150	2	Abronah	阿博拿	exlblIDs	BL13	Ebronah	1	2	Num 33:34/Num 33:35
+OT	אֲדֹנִי צֶדֶק	E73550	2	Adonitsedeq	亞多尼‧洗德	exlbpIDs	BP101	Adoni-zedek	1	2	Josh 10:1/Josh 10:3
+OT	אַשְׁחוּר	E78675	2	Ashhur	亞施戶	exlbpIDs	BP342	Ashur	1	2	1Chr 2:24/1Chr 4:5
+OT	עַטְרֹות אַדָּר	E73748	2	Atrotadar	亞他綠‧亞達	exlblIDs	BL115	Ataroth-Addar	1	2	Josh 16:5/Josh 18:13
+OT	בָּמֹות בַּעַל	E72967	2	Bamotbaal	巴末‧巴力	exlblIDs	BL158	Bamoth-Baal	1	2	Num 22:41/Josh 13:17
+NT	Κρής	G2912	2	Cretans	克里特	exlblIDs	BL310	Crete	1	2	Acts 2:11/Titus 1:12
+OT	אֶפֶס דַּמִּים	E74261	2	Epesdamim	以弗‧大憫	exlblIDs	BL399	Ephes-Dammim	1	2	1Sam 17:1/1Chr 11:13
+OT	אֱוִיל מְרֹדַךְ	E75121	2	Ewilmerodak	以未‧米羅達	exlbpIDs	BP1233	Evil-merodach	1	2	2Kgs 25:27/Jer 52:31
+OT	עֵין שֶׁמֶשׁ	E73632	2	Eynsemes	隱‧示麥	exlblIDs	BL396	En-Shemesh	1	2	Josh 15:7/Josh 18:17
+NT	Ἑλληνίς	G1674	2	Greek	希臘	exlblIDs	BL495	Grecia/Greece	1	2	Mark 7:26/Acts 17:12
+OT	חֲכַלְיָה	E78515	2	Hacaliah	哈迦利亞	exlbpIDs	BP1336	Hachaliah	1	2	Neh 1:1/Neh 10:1
+OT	חַצְצֹן תָּמָר	E70702	2	Hatsatson-tamar	哈洗遜‧他瑪	exlblIDs	BL542	Hazezon-Tamar/Hazazon-Tamar	1	2	Gen 14:7/2Chr 20:2
+OT	חֳבַיָּה	E78282	2	Hobaiah	哈巴雅	exlbpIDs	BP1333	Habaiah	1	2	Ezra 2:61/Neh 7:63
+OT	יִשְׁוָה	E71688	2	Ishvah	亦施瓦	exlbpIDs	BP640	Ishuah	1	2	Gen 46:17/1Chr 7:30
+OT	יַעְרָה	E79009	2	Jarah	雅拉	exlbpIDs	BP661	Jaalah	1	2	1Chr 9:42
+OT	יְכָלְיָהוּ	E74969	2	Jecoliah	耶可利雅	exlbpIDs	BP750	Jecholiah	1	2	2Kgs 15:2/2Chr 26:3
+NT	Ἰεχονίας	G2423	2	Jeconiah	耶哥尼雅	exlbpIDs	BP791	Jehoiachin	1	2	Matt 1:11/Matt 1:12
+OT	יְהֹועַדָּה	E78987	2	Jehoaddah	耶何阿達	exlbpIDs	BP782	Jehoadah	1	2	1Chr 8:36
+OT	יְהֹושַׁבְעַת	E79210	2	Jehoshabeath	約示巴	exlbpIDs	BP811	Jehosheba	1	2	2Chr 22:11
+NT	Ἰωράμ	G2496	2	Joram	約蘭	exlbpIDs	BP803	Jehoram	1	2	Matt 1:8
+OT	קִרְיַת בַּעַל	E73739	2	Kiriath-baal	基列‧巴力	exlblIDs	BL699	Kirjath-Baal	1	2	Josh 15:60/Josh 18:14
+OT	לֹא עַמִּי	E76455	2	Loami	羅‧阿米	exlbpIDs	BP1827	Lo-ammi	1	2	Hos 1:9/Hos 2:23
+OT	מַחֲנֵה דָן	E74058	2	Mahanedan	瑪哈尼‧但	exlblIDs	BL757	Dan/Mahaneh-Dan	1	2	Judg 13:25/Judg 18:12
+OT	מַהֵר שָׁלָל חָשׁ בַּז	E75239	2	Mahersalalhasbaz	瑪黑珥‧沙拉勒‧哈施‧罷斯	exlbpIDs	BP1894	Maher-shalal-hash-baz	1	2	Isa 8:1/Isa 8:3
+OT	מַחְסֵיָה	E76059	2	Mahseiah	瑪西雅	exlbpIDs	BP1867	Maaseiah	1	2	Jer 32:12/Jer 51:59
+OT	מִכְמְתָת	E73749	2	Michmethath	密米他	exlblIDs	BL794	Michmethah	1	2	Josh 16:6/Josh 17:7
+OT	מִתְקָה	E73144	2	Mithkah	密加	exlblIDs	BL807	Mithcah	1	2	Num 33:28/Num 33:29
+NT	Νικολαΐτης	G3531	2	Nicolaitans	尼哥拉	exlbpIDs	BP2205	Nicolas	1	2	Rev 2:6/Rev 2:15
+NT	Πέργαμος	G4010	2	Pergamum	別迦摩	exlblIDs	BL937	Pergamos	1	2	Rev 1:11/Rev 2:12
+OT	פֻּרָה	E73995	2	Purah	普拉	exlbpIDs	BP2353	Phurah	1	2	Judg 7:10/Judg 7:11
+OT	פֻּוָּה	E71674	2	Puvah	普瓦	exlbpIDs	BP2373	Puah	1	2	Gen 46:13/Num 26:23
+NT	Ῥαάβ	G4460	2	Rahab	喇合	exlbpIDs	BP2385	Rachab	1	2	Heb 11:31/Jas 2:25
+NT	θάλασσα	G2281	2	Red Sea	紅海	exlblIDs	BL986	Red/sea	1	2	Acts 7:36/Heb 11:29
+OT	סַבְתְּכָא	E70508	2	Sabteca	撒弗提迦	exlbpIDs	BP2452	Sabtecha	1	2	Gen 10:7/1Chr 1:9
+OT	שָׂכָר	E79022	2	Sachar	沙甲	exlbpIDs	BP2453	Sacar	1	2	1Chr 11:35/1Chr 26:4
+OT	שֶׁפֶר	E73139	2	Shepher	沙斐	exlblIDs	BL854	Shapher	1	2	Num 33:23/Num 33:24
+OT	שֹׁופַךְ	E79092	2	Shophach	朔法	exlbpIDs	BP2717	Shobach	1	2	1Chr 19:16/1Chr 19:18
+OT	סִסְמַי	E78696	2	Sismai	西斯買	exlbpIDs	BP2756	Sisamai	1	2	1Chr 2:40
+OT	תַּדְמֹר	E74753	2	Tamar	達莫	exlblIDs	BL1131	Tadmor	1	2	1Kgs 9:18/2Chr 8:4
+OT	תָּמַח	E78266	2	Temah	答瑪	exlbpIDs	BP2846	Thamah	1	2	Ezra 2:53/Neh 7:55
+OT	תָּרַח	E73143	2	Terah	他拉	exlblIDs	BL1151	Tarah	1	2	Num 33:27/Num 33:28
+NT	Θαδδαῖος	G2280	2	Thaddaeus	達太	exlbpIDs	BP1815	Lebbaeus	1	2	Matt 10:3/Mark 3:18
+OT	תִּמְנַת סֶרַח	E73861	2	Timnatserah	亭拿‧西拉	exlblIDs	BL1167	Timnath-Serah	1	2	Josh 19:50/Josh 24:30
+OT	יָנֹוחָה	E73751	2	Yanoha	亞挪	exlblIDs	BL622	Janoah	1	2	Josh 16:6/Josh 16:7
+OT	צִלְּתַי	E78970	2	Zillethai	洗勒太	exlbpIDs	BP3082	Zilthai	1	2	1Chr 8:20/1Chr 12:20
+OT	זִו	E74692	2	Ziv	西弗	exlblIDs	BL1266	Ziph	1	2	1Kgs 6:1/1Kgs 6:37
+NT	Ἰησοῦς	G2424	917	Jesus	耶穌	exlbpIDs	BP1709	Jose	4	1	Luke 3:29
+OT	יְהוּדָה	E71222	819	Judah	猶大	exlbpIDs	BP1542	Hodaviah	6	1	Ezra 3:9
+OT	שָׁאוּל	E71460	406	Saul	掃羅	exlbpIDs	BP2563	Shaul	3	1	1Chr 6:24
+OT	אַשּׁוּר	E70161	151	Assyria	亞述	exlbpIDs	BP349	Asshur	1	1	1Chr 1:17
+OT	מְנַשֶּׁה	E71600	146	Manasseh	瑪拿西	exlblIDs	BL1136	Tappuah	1	1	Josh 17:8
+OT	יְהֹונָתָן	E74102	82	Jonathan	約拿單	exlbpIDs	BP800	Jehonathan	7	1	1Chr 27:25
+OT	יְהֹונָתָן	E74102	82	Jonathan	約拿單	exlbpIDs	BP801	Jehonathan	7	1	2Chr 17:8
+OT	יְהֹונָתָן	E74102	82	Jonathan	約拿單	exlbpIDs	BP802	Jehonathan	7	1	Neh 12:18
+OT	אֲבִימֶלֶךְ	E70914	67	Abimelech	亞比米勒	exlbpIDs	BP149	Ahimelech	3	1	1Chr 18:16
+OT	בִּלְעָם	E72955;E78870	61	Balaam	巴蘭	exlblIDs	BL248	Bileam	1	1	1Chr 6:70
+OT	שִׁמְעֹון	E71218	44	Simeon	西緬	exlbpIDs	BP2697	Shimeon	2	1	Ezra 10:31
+OT	יְחִזְקִיָּהוּ	E75063	41	Hezekiah	希西家	exlbpIDs	BP781	Jehizkiah	2	1	2Chr 28:12
+OT	מִצְפָּה	E71320;E73619	41	Mizpah	米斯巴	exlblIDs	BL810	Mizpeh	3	1	Josh 11:3
+OT	יְהֹויָקִים	E75098	37	Jehoiakim	約雅敬	exlbpIDs	BP3031	Zedekiah	1	1	Jer 27:1
+OT	עִבְרִי	E70708;E79124	35	Hebrew	希伯來人	exlbpIDs	BP1587	Ibri	1	1	1Chr 24:27
+OT	מִיכָה	E74093	33	Micah	米迦	exlbpIDs	BP2054	Micaiah	5	1	2Chr 18:14
+OT	יִפְתָּח	E73706;E74040	30	Jephthah	耶弗他	exlblIDs	BL598	Jiphtah	1	1	Josh 15:43
+OT	אֲבִיָּה	E74185	23	Abijah	亞比雅	exlbpIDs	BP15	Abiah	5	1	1Sam 8:2
+OT	אֲבִיָּה	E74185	23	Abijah	亞比雅	exlbpIDs	BP17	Abiah	5	1	1Chr 7:8
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1841	Maachah	7	1	1Chr 2:48
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1844	Maachah	7	1	1Chr 11:43
+OT	מַעֲכָה	E70995;E74467	23	Maacah	瑪迦	exlbpIDs	BP1845	Maachah	7	1	1Chr 27:16
+OT	יְהֹואָחָז	E74940	20	Jehoahaz	約哈斯	exlbpIDs	BP121	Ahaziah	2	1	2Chr 21:17
+OT	אֲחִיָּה	E74227	19	Ahijah	亞希雅	exlbpIDs	BP127	Ahiah	9	1	1Kgs 4:3
+OT	אֲחִיָּה	E74227	19	Ahijah	亞希雅	exlbpIDs	BP128	Ahiah	9	1	1Chr 8:7
+OT	גֶּבַע	E73772	19	Geba	迦巴	exlblIDs	BL466	Gibeath/Gibeah	3	1	Judg 20:10
+OT	רְפָאִים	E70688;E73636	19	Rephaim	利乏音	exlblIDs	BL1196	Achor	1	1	Josh 15:8
+OT	מִיכַל	E74243	18	Michal	米甲	exlbpIDs	BP2001	Merab	2	1	2Sam 21:8
+OT	עֲזַרְיָהוּ	E74654	16	Azariah	亞撒利雅	exlbpIDs	BP121	Ahaziah	11	1	2Chr 22:6
+OT	הֹושֵׁעַ	E72846	16	Hoshea	何細亞	exlbpIDs	BP1727	Joshua	5	1	Deut 32:44
+OT	מַלְכִּיָּה	E75998	15	Malchijah	瑪基雅	exlbpIDs	BP1902	Malchiah	10	1	Ezra 10:31
+OT	מַלְכִּיָּה	E75998	15	Malchijah	瑪基雅	exlbpIDs	BP1903	Malchiah	10	1	Neh 3:14
+OT	מַלְכִּיָּה	E75998	15	Malchijah	瑪基雅	exlbpIDs	BP1904	Malchiah	10	1	Neh 3:31
+OT	מַלְכִּיָּה	E75998	15	Malchijah	瑪基雅	exlbpIDs	BP1905	Malchiah	10	1	Neh 8:4
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2187	Nethaneel	9	1	1Chr 15:24
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2188	Nethaneel	9	1	1Chr 24:6
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2189	Nethaneel	9	1	1Chr 26:4
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2190	Nethaneel	9	1	2Chr 17:7
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2191	Nethaneel	9	1	2Chr 35:9
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2192	Nethaneel	9	1	Ezra 10:22
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2193	Nethaneel	9	1	Neh 12:21
+OT	נְתַנְאֵל	E72745	14	Nethanel	拿坦業	exlbpIDs	BP2194	Nethaneel	9	1	Neh 12:36
+OT	חִזְקִיָּה	E75014	13	Hezekiah	希西家	exlbpIDs	BP1535	Hizkiah	4	1	Zeph 1:1
+OT	בְּתוּאֵל	E70988;E73783	11	Bethuel	彼土利	exlblIDs	BL241	Bethul	2	1	Josh 19:4
+OT	אַיָּלֹון	E73563	10	Aijalon	亞雅崙	exlblIDs	BL1197	Ajalon	2	1	Josh 10:12
+OT	בֶּן הִנֹּם	E73634	9	Ben-hinnom	欣嫩子	exlblIDs	BL1196	Achor	1	1	Josh 15:8
+OT	בְּצַלְאֵל	E72396	9	Bezalel	比撒列	exlbpIDs	BP491	Bezaleel	2	1	Ezra 10:30
+OT	יְהֹוחָנָן	E78473	9	Jehohanan	約哈難	exlbpIDs	BP1673	Johanan	8	1	Ezra 10:6
+OT	יְהֹוחָנָן	E78473	9	Jehohanan	約哈難	exlbpIDs	BP1674	Johanan	8	1	Neh 6:18
+OT	יְעוּשׁ	E71410	9	Jeush	耶烏施	exlbpIDs	BP825	Jehush	4	1	1Chr 8:39
+OT	עֵיבָל	E71434;E73286	8	Ebal	以巴路	exlbpIDs	BP2227	Obal	2	1	1Chr 1:22
+OT	אֵלִיָּה	E74878	8	Elijah	以利亞	exlbpIDs	BP1081	Eliah	4	1	1Chr 8:27
+OT	אֵלִיָּה	E74878	8	Elijah	以利亞	exlbpIDs	BP1082	Eliah	4	1	Ezra 10:26
+OT	יְהוּד	E73854;E77746	8	Judah	猶大	exlblIDs	BL632	Jehud	2	1	Josh 19:45
+OT	כִּתִּיִּים	E70497	8	Kittites	基提	exlbpIDs	BP1789	Kittim	1	1	Dan 11:30
+OT	כִּתִּיִּים	E70497	8	Kittites	基提	exlblIDs	BL707	Chittim	2	1	Num 24:24
+OT	מָרֵשָׁה	E73710;E78699	8	Mareshah	瑪利沙	exlbpIDs	BP2009	Mesha	1	1	1Chr 2:42
+OT	אָהֳלִיבָמָה	E71405;E78664	8	Oholibamah	阿何利巴瑪	exlbpIDs	BP172	Aholibamah	2	1	Gen 36:25
+OT	שְׁכַנְיָה	E78448	8	Shecaniah	示迦尼	exlbpIDs	BP2584	Shechaniah	4	1	Neh 6:18
+OT	בָּשְׂמַת	E71142	7	Basemath	巴實抹	exlbpIDs	BP415	Basmath	2	1	1Kgs 4:15
+OT	בֶּרֶכְיָה	E76680	7	Berechiah	比利家	exlbpIDs	BP469	Berachiah	5	1	1Chr 15:23
+OT	כִּנֶּרֶת	E73173	7	Chinnereth	基尼烈	exlblIDs	BL1030	Chinneroth	4	1	Josh 12:3
+OT	יֶרֶד	E70351	7	Jared	雅列	exlbpIDs	BP846	Jered	2	1	1Chr 4:18
+OT	מַהֲלַלְאֵל	E70348	7	Mahalalel	瑪勒列	exlbpIDs	BP1885	Mahalaleel	2	1	Neh 11:4
+OT	יָהְצָה	E72931	7	Yahetsa	雅哈撒	exlblIDs	BL617	Jahaz	2	1	Judg 11:20
+OT	עֲזַרְאֵל	E78511	6	Azarel	亞薩列	exlbpIDs	BP369	Azarael	4	1	Neh 12:36
+OT	עֲזַרְאֵל	E78511	6	Azarel	亞薩列	exlbpIDs	BP371	Azareel	4	1	1Chr 27:22
+OT	עֲזַרְאֵל	E78511	6	Azarel	亞薩列	exlbpIDs	BP372	Azareel	4	1	Ezra 10:41
+OT	אֶפְרָתָה	E76596	6	Ephrathah	以法他	exlblIDs	BL404	Ephratah	2	1	Ruth 4:11
+OT	אֶשְׁתְּמֹעַ	E73715	6	Eshtemoa	以實提莫	exlblIDs	BL413	Eshtemoh	2	1	Josh 15:50
+OT	הַגְרִי	E76925;E79030	6	Hagri	夏甲人	exlbpIDs	BP1350	Haggeri	1	1	1Chr 11:38
+OT	יִשִּׁיָּה	E78497	6	Isshiah	伊示雅	exlbpIDs	BP627	Ishiah	4	1	1Chr 7:3
+OT	יִשִּׁיָּה	E78497	6	Isshiah	伊示雅	exlbpIDs	BP901	Jesiah	4	1	1Chr 23:20
+OT	קֹוץ	E78283	6	Koz	哥斯	exlbpIDs	BP958	Coz	1	1	1Chr 4:8
+OT	רֶקֶם	E73099;E73775	6	Rekem	利金	exlbpIDs	BP2390	Rakem	3	1	1Chr 7:16
+OT	עַכְסָה	E73647	5	Acsah	押撒	exlbpIDs	BP67	Achsa	2	1	1Chr 2:49
+OT	דִּישָׁן	E71429	5	Dishan	底珊	exlbpIDs	BP1016	Dishon	2	1	Gen 36:26
+OT	חַשּׁוּב	E78537	5	Hasshub	哈述	exlbpIDs	BP1442	Hashub	4	1	Neh 3:11
+OT	חַשּׁוּב	E78537	5	Hasshub	哈述	exlbpIDs	BP1443	Hashub	4	1	Neh 3:23
+OT	חַשּׁוּב	E78537	5	Hasshub	哈述	exlbpIDs	BP1444	Hashub	4	1	Neh 10:23
+OT	יִשְׁוִי	E71689;E73081	5	Ishvi	亦施韋	exlbpIDs	BP641	Ishui	2	1	1Sam 14:49
+OT	יֹויָדָע	E78525	5	Joiada	耶何耶大	exlbpIDs	BP792	Jehoiada	2	1	Neh 13:28
+OT	עַוִּים	E73221	4	Avvim	亞衛	exlblIDs	BL124	Avim	1	1	Josh 18:23
+OT	בֶּרֶכְיָהוּ	E76683	4	Berechiah	比利家	exlbpIDs	BP469	Berachiah	3	1	1Chr 15:17
+OT	דְּלָיָה	E78281	4	Delaiah	第萊雅	exlbpIDs	BP970	Dalaiah	3	1	1Chr 3:24
+OT	יֹואָחָז	E74959	4	Jehoahaz	約哈斯	exlbpIDs	BP1627	Joahaz	2	1	2Chr 34:8
+OT	יְשַׁעְיָה	E78451	4	Jeshaiah	耶篩亞	exlbpIDs	BP883	Jesaiah	4	1	1Chr 3:21
+OT	יְשַׁעְיָה	E78451	4	Jeshaiah	耶篩亞	exlbpIDs	BP884	Jesaiah	4	1	Neh 11:7
+OT	מַלְכָּם	E76136	4	Malkam	米勒公	exlbpIDs	BP1900	Malcham	1	1	1Chr 8:9
+OT	מִיכָא	E74463	4	Mica	米迦	exlbpIDs	BP2055	Micha	3	1	Neh 10:11
+OT	מִיכָא	E74463	4	Mica	米迦	exlbpIDs	BP2056	Micha	3	1	Neh 11:22
+OT	שִׁיחֹור	E73600	4	Shihor	西曷河	exlblIDs	BL259	Egypt/Nile	1	1	Jer 2:18
+OT	אֲדֹנִי בֶזֶק	E73884	3	Adonibezeq	比色	exlblIDs	BL245	Bezek	1	1	Judg 1:5
+OT	עַזּוּר	E76033	3	Azzur	押朔	exlbpIDs	BP569	Azur	3	1	Jer 28:1
+OT	עַזּוּר	E76033	3	Azzur	押朔	exlbpIDs	BP570	Azur	3	1	Ezek 11:1
+OT	בְּרָכָה	E70616;E79050	3	Beracah	比拉迦	exlbpIDs	BP468	Berachah	1	1	1Chr 12:3
+OT	יְחֶזְקֵאל	E76166	3	Ezekiel	以西結	exlbpIDs	BP768	Jehezekel	2	1	1Chr 24:16
+NT	Ἑλληνιστής	G1675	3	Hellenists	說希臘話的猶太人	exlblIDs	BL495	Grecia/Greece	1	1	Acts 11:20
+OT	יִגְאָל	E72845	3	Igal	以甲	exlbpIDs	BP595	Igeal	2	1	1Chr 3:22
+OT	אִיתִיאֵל	E77361	3	Itiel	以鐵	exlbpIDs	BP650	Ithiel	1	1	Neh 11:7
+OT	יִזְרַחְיָה	E78651	3	Izrahiah	伊斯拉希	exlbpIDs	BP1611	Jezrahiah	2	1	Neh 12:42
+OT	יְקַמְיָה	E78697	3	Jekamiah	耶加米雅	exlbpIDs	BP749	Jecamiah	2	1	1Chr 3:18
+OT	כִּמְהָם	E74536	3	Kimham	金罕	exlbpIDs	BP941	Chimham	1	1	2Sam 19:38
+OT	מְשֵׁיזַבְאֵל	E78524	3	Meshezabel	米示薩別	exlbpIDs	BP2014	Meshezabeel	3	1	Neh 10:21
+OT	מְשֵׁיזַבְאֵל	E78524	3	Meshezabel	米示薩別	exlbpIDs	BP2015	Meshezabeel	3	1	Neh 11:24
+OT	מְשֵׁיזַבְאֵל	E78524	3	Meshezabel	米示薩別	exlbpIDs	BP2016	Meshezabeel	3	1	Neh 3:4
+OT	מִיכָיָה	E75083	3	Micaiah	米該亞	exlbpIDs	BP2070	Michaiah	2	1	Neh 12:41
+OT	נָפִישׁ	E71084	3	Naphish	拿非施	exlblIDs	BL876	Nephish	1	1	1Chr 5:19
+OT	שְׁלֹמֹות	E79119	3	Shelomoth	示羅摩	exlbpIDs	BP2606	Shelomith	1	1	1Chr 26:26
+OT	שְׁפַטְיָהוּ	E79056	3	Shephatiah	示法提雅	exlbpIDs	BP2656	Shephathiah	3	1	1Chr 27:16
+OT	שִׁמְעָה	E74485	3	Shimeah	示米亞	exlbpIDs	BP2700	Shimma	2	1	2Sam 21:21
+OT	שֻׁפִּים	E78886	3	Shuppites	書品	exlbpIDs	BP2733	Shuppim	2	1	1Chr 26:16
+OT	צוּף	E74127	3	Zuph	蘇弗	exlblIDs	BL1276	Zup	1	1	1Sam 9:5
+OT	אַדָּר	E73626;E78939	2	Adar	亞大	exlbpIDs	BP80	Addar	1	1	1Chr 8:3
+OT	עֲנָמִים	E70524	2	Anamites	亞拿米	exlbpIDs	BP253	Anamim	1	1	1Chr 1:11
+OT	עַיָּה	E78626	2	Ayyah	艾雅	exlblIDs	BL39	Aija	1	1	Neh 11:31
+OT	כַּסְלֻחִים	E70528	2	Casluhites	帕斯魯細	exlbpIDs	BP2288	Pathrusim	1	1	1Chr 1:12
+OT	אֶלְיְהֹועֵינַי	E78449	2	Eliehoenai	以利約乃	exlbpIDs	BP1124	Elihoenai	2	1	Ezra 8:4
+OT	אֶלְיְהֹועֵינַי	E78449	2	Eliehoenai	以利約乃	exlbpIDs	BP1141	Elioenai	2	1	1Chr 26:3
+OT	חַנִּיאֵל	E73180	2	Hanniel	漢尼業	exlbpIDs	BP1399	Haniel	2	1	1Chr 7:39
+OT	חֲשַׁבְנְיָה	E78536	2	Hashabneiah	哈沙尼	exlbpIDs	BP1439	Hashabniah	2	1	Neh 3:10
+OT	חֲשַׁבְנְיָה	E78536	2	Hashabneiah	哈沙尼	exlbpIDs	BP1440	Hashabniah	2	1	Neh 9:5
+OT	חֹותָם	E78912	2	Hotham	何坦	exlbpIDs	BP1563	Hothan	2	1	1Chr 11:44
+OT	עִיִּים	E73154	2	Iyim	以耶‧亞巴琳	exlblIDs	BL593	Iim	2	1	Josh 15:29
+OT	עִיִּים	E73154	2	Iyim	以耶‧亞巴琳	exlblIDs	BL607	Iim	2	1	Num 33:45
+OT	יַעֲשִׂיאֵל	E79045	2	Jaasiel	雅西業	exlbpIDs	BP741	Jasiel	2	1	1Chr 11:47
+OT	יְהַלֶּלְאֵל	E78783	2	Jehallelel	耶哈利勒	exlbpIDs	BP764	Jehaleleel	2	1	1Chr 4:16
+OT	יְהַלֶּלְאֵל	E78783	2	Jehallelel	耶哈利勒	exlbpIDs	BP765	Jehalelel	2	1	2Chr 29:12
+OT	יֹושָׁפָט	E79033	2	Joshaphat	約沙法	exlbpIDs	BP810	Jehoshaphat	2	1	1Chr 15:24
+OT	כָּל חֹזֶה	E78540	2	Kolhozeh	各荷西	exlbpIDs	BP951	Col-hozeh	2	1	Neh 3:15
+OT	כָּל חֹזֶה	E78540	2	Kolhozeh	各荷西	exlbpIDs	BP952	Col-hozeh	2	1	Neh 11:5
+OT	כּוּת	E75002	2	Kuta	古他	exlblIDs	BL314	Cuth	1	1	2Kgs 17:30
+OT	לְהָבִים	E70525	2	Lehabites	利哈比	exlbpIDs	BP1816	Lehabim	1	1	1Chr 1:11
+OT	מְשִׁלֵּמֹות	E78615	2	Meshillemoth	米實利末	exlbpIDs	BP2017	Meshillemith	2	1	Neh 11:13
+OT	מִיכָיָהוּ	E79189	2	Micaiah	米該亞	exlbpIDs	BP2069	Michaiah	2	1	2Chr 17:7
+OT	נַפְתֻּחִים	E70526	2	Naphtuhites	拿弗土希	exlbpIDs	BP2150	Naphtuhim	1	1	1Chr 1:11
+OT	פַּתְרֻסִים	E70527	2	Pathrusites	帕斯魯細	exlbpIDs	BP2288	Pathrusim	1	1	1Chr 1:12
+OT	פֶּרֶץ עֻזָּה	E74434	2	Peretsuza	毗列斯‧烏撒	exlblIDs	BL934	Perez-Uzza	2	1	1Chr 13:11
+OT	פֶּרֶץ עֻזָּה	E74434	2	Peretsuza	毗列斯‧烏撒	exlblIDs	BL935	Perez-Uzzah	2	1	2Sam 6:8
+OT	פְּתֹור	E72956	2	Petora	毗奪	exlblIDs	BL939	Pethor	1	1	Deut 23:4
+OT	רוּמָה	E73720	2	Rumah	魯瑪	exlblIDs	BL344	Dumah	2	1	Josh 15:52
+NT	Σαλά	G4527	2	Sala	沙拉	exlbpIDs	BP2593	Shelah	1	1	Luke 3:35
+NT	Σαλά	G4527	2	Sala	沙拉	exlblIDs	BL1237	Salmon	1	1	Luke 3:32
+OT	שַׁלְמָי	E78248	2	Salmay	薩買	exlbpIDs	BP2528	Shalmai	1	1	Neh 7:48
+OT	שַׁמָּא	E74601	2	Sama	珊瑪	exlbpIDs	BP2537	Shamma	1	1	1Chr 7:37
+OT	שֹׁועַ	E75442	2	Shua	書亞	exlblIDs	BL1087	Shoa	1	1	Ezek 23:23
+OT	טָבְאֵל	E75230	2	Tabeel	他別	exlbpIDs	BP2779	Tabeal	2	1	Isa 7:6
+OT	יְהֹועַדָּן	E74961	2	Yehoadan	約耶但	exlbpIDs	BP783	Jehoaddan	1	1	2Chr 25:1
+OT	אָבֵל מָיִם	E79196	1	Abelmayim	亞伯‧瑪音	exlblIDs	BL7	Abel-Maim	1	1	2Chr 16:4
+OT	עַכֹּו	E73890	1	Acco	亞柯	exlblIDs	BL15	Accho	1	1	Judg 1:31
+OT	אַדָּן	E78280	1	Addan	亞頓	exlblIDs	BL25	Addon	1	1	Ezra 2:59
+NT	Ἀδρίας	G99	1	Adriatic	亞得里亞海	exlblIDs	BL986	Red/sea	1	1	Acts 27:27
+OT	אֲחֻזָּם	E78761	1	Ahuzzam	亞戶撒	exlbpIDs	BP175	Ahuzam	1	1	1Chr 4:6
+OT	עָכָר	E78666	1	Akar	亞干	exlbpIDs	BP61	Achan	1	1	1Chr 2:7
+NT	Ἀκελδαμά	G184	1	Akeldama	亞革大馬	exlblIDs	BL43	Aceldama	1	1	Acts 1:19
+OT	אַלַּמֶּלֶךְ	E73819	1	Allammelech	亞拉米勒	exlblIDs	BL47	Alammelech	1	1	Josh 19:26
+OT	אַמָּה	E74383	1	Ama	亞瑪	exlblIDs	BL57	Ammah	1	1	2Sam 2:24
+NT	Ἀμπλίας	G291	1	Ampliatus	暗伯利	exlbpIDs	BP241	Amplias	1	1	Rom 16:8
+OT	עַנְתֹתִיָּה	E78974	1	Anthothijah	安陀提雅	exlbpIDs	BP271	Antothijah	1	1	1Chr 8:24
+NT	Ἄραψ	G690	1	Arabs	阿拉伯	exlblIDs	BL80	Arabia	1	1	Acts 2:11
+NT	Ἀρεοπαγίτης	G698	1	Areopagite	亞略巴古	exlblIDs	BL87	Areopagus/Mars Hill	1	1	Acts 17:34
+OT	אֲרֻבֹּות	E74665	1	Arubboth	亞魯泊	exlblIDs	BL97	Aruboth	1	1	1Kgs 4:10
+OT	אֲשַׂרְאֵל	E78787	1	Asarel	亞撒列	exlbpIDs	BP333	Asareel	1	1	1Chr 4:16
+OT	אָסְנַפַּר	E78315	1	Ashurbanipal	亞斯那巴	exlbpIDs	BP346	Asnappar	1	1	Ezra 4:10
+OT	אַשּׁוּרִים	E71064	1	Asshurites	亞書利	exlbpIDs	BP350	Asshurim	1	1	Gen 25:3
+OT	סִינִים	E75748	1	Aswan	色弗尼	exlblIDs	BL1120	Sinim/Syene	1	1	Isa 49:12
+OT	אֲתָרִים	E72912	1	Atharim	亞他林	exlblIDs	BL117	spies	1	1	Num 21:1
+OT	עַוָּא	E75003	1	Avva	亞瓦	exlblIDs	BL123	Ava	1	1	2Kgs 17:24
+OT	אַזְנֹות תָּבֹור	E73835	1	Aznottabor	亞斯納‧他泊	exlblIDs	BL131	Aznoth-Tabor	1	1	Josh 19:34
+OT	בַּעַל חָצֹור	E74491	1	Baalhatsor	巴力‧夏瑣	exlblIDs	BL142	Baal-Hazor	1	1	2Sam 13:23
+OT	בַּת רַבִּים	E77448	1	Batrabim	巴特‧拉併	exlblIDs	BL160	Bath-Rabbim	1	1	Song 7:4
+OT	בְּכֹורַת	E74191	1	Becorath	比歌拉	exlbpIDs	BP425	Bechorath	1	1	1Sam 9:1
+OT	בְּאֵר אֵילִים	E75362	1	Beereylim	比珥‧以琳	exlblIDs	BL166	Beer-Elim	1	1	Isa 15:8
+OT	בְּנֵי בְרַק	E73855	1	Beneyberaq	比尼‧比拉	exlblIDs	BL173	Bene-Berak	1	1	Josh 19:45
+OT	בֶּן חַיִל	E79198	1	Benhayil	便‧亥伊勒	exlbpIDs	BP455	Benhail	1	1	2Chr 17:7
+OT	בְּסֹודְיָה	E78526	1	Besodeya	比所玳	exlbpIDs	BP485	Besodeiah	1	1	Neh 3:6
+OT	בֵּית עֲנֹות	E73737	1	Beytanot	伯‧亞諾	exlblIDs	BL185	Beth-Anoth	1	1	Josh 15:59
+OT	בֵּית אַרְבֵאל	E76494	1	Beytarebel	伯‧亞比勒	exlblIDs	BL189	Beth-Arbel	1	1	Hos 10:14
+OT	בֵּית בַּעַל מְעֹון	E73613	1	Beytbaalmeon	伯‧巴力‧勉	exlblIDs	BL193	Beth-Baal-Meon	1	1	Josh 13:17
+OT	בֵּית דִּבְלָתָיִם	E76132	1	Beytdiblatayim	伯‧低比拉太音	exlblIDs	BL199	Beth-Diblathaim	1	1	Jer 48:22
+OT	בֵּית גָּמוּל	E76133	1	Beytgamul	伯‧迦末	exlblIDs	BL207	Beth-Gamul	1	1	Jer 48:23
+OT	בֵּית הָעֵמֶק	E73823	1	Beythaemeq	伯‧以墨	exlblIDs	BL204	Beth-Emek	1	1	Josh 19:27
+OT	בֵּית הָאֵצֶל	E76582	1	Beythaetsel	伯‧以薛	exlblIDs	BL206	Beth-Ezel	1	1	Mic 1:11
+OT	בֵּית הַמַּרְכָּבֹות	E73784	1	Beythamarkabot	伯‧瑪加博	exlblIDs	BL222	Beth-Marcaboth	1	1	Josh 19:5
+OT	בֵּית חָנָן	E74663	1	Beythanans	以倫‧伯‧哈南	exlblIDs	BL374	Elon-Beth-Hanan	1	1	1Kgs 4:9
+OT	בֵּית הָרָן	E73123	1	Beytharan	伯‧哈蘭	exlblIDs	BL212	Beth-Haran	1	1	Num 32:36
+OT	בֵּית הַשִּׁטָּה	E73998	1	Beythasitta	伯‧哈示他	exlblIDs	BL237	Beth-Shittah	1	1	Judg 7:22
+OT	בֵּית כָּר	E74181	1	Beytkar	伯‧甲	exlblIDs	BL196	Beth-Car	1	1	1Sam 7:11
+OT	בֵּית לְבָאֹות	E73786	1	Beytlebaot	利巴勿	exlblIDs	BL217	Beth-Lebaoth	1	1	Josh 19:6
+OT	בֵּית מַרְכָּבֹות	E78815	1	Beytmarkabot	伯‧瑪加博	exlblIDs	BL222	Beth-Marcaboth	1	1	1Chr 4:31
+OT	בֵּית מְעֹון	E76134	1	Beytmeon	伯‧米恩	exlblIDs	BL223	Beth-Meon	1	1	Jer 48:23
+OT	בֵּית פַּצֵּץ	E73813	1	Beytpatsets	伯‧帕薛	exlblIDs	BL226	Beth-Pazzez	1	1	Josh 19:21
+OT	בֵּית תַּפּוּחַ	E73723	1	Beyttappuah	他普亞	exlblIDs	BL238	Beth-Tappuah	1	1	Josh 15:53
+OT	נֵיבַי	E78593	1	Bezai	比賽	exlbpIDs	BP2163	Nebai	1	1	Neh 10:19
+OT	בִּתְיָה	E78795	1	Bithiah	耶古鐵	exlbpIDs	BP836	Jekuthiel	1	1	1Chr 4:18
+OT	בִּזְיֹותְיָה	E73671	1	Biziothiah	比斯約他	exlblIDs	BL251	Bizjothjah	1	1	Josh 15:28
+NT	Βλάστος	G986	1	Blastus	伯拉士都	exlblIDs	BL1184	Tyre/Tyrus	1	1	Acts 12:20
+OT	כַּרְכַּס	E77558	1	Carkas	甲迦	exlbpIDs	BP918	Carcas	1	1	Esth 1:10
+NT	Κλαύδη, Καῦδα	G2802	1	Cauda	高大	exlblIDs	BL280	Clauda	1	1	Acts 27:16
+OT	כִּתְלִישׁ	E73700	1	Chitlish	基提利	exlblIDs	BL298	Kithlish	1	1	Josh 15:40
+NT	Κλωπᾶς	G2832	1	Clopas	革羅罷	exlbpIDs	BP950	Cleopas	1	1	John 19:25
+NT	Κολοσσαί, Κολασσαί	G2857	1	Colossae	歌羅西	exlblIDs	BL305	Colosse	1	1	Col 1:2
+NT	Κώς	G2972	1	Cos	哥士	exlblIDs	BL308	Coos	1	1	Acts 21:1
+OT	כֹּזֵבָא	E78808	1	Cozeba	哥西巴	exlblIDs	BL309	Chozeba	1	1	1Chr 4:22
+OT	כּוּן	E79088	1	Cun	均	exlblIDs	BL311	Chun	1	1	1Chr 18:8
+OT	דַּבֶּשֶׁת	E73792	1	Dabbesheth	大巴設	exlblIDs	BL318	Dabbasheth	1	1	Josh 19:11
+OT	דִּבְלָה	E76191	1	Diblata	利比拉	exlblIDs	BL1001	Riblah/Diblath	1	1	Ezek 6:14
+OT	דִּלְעָן	E73695	1	Dilan	底連	exlblIDs	BL334	Dilean	1	1	Josh 15:38
+OT	אָבֶץ	E73810	1	Ebez	亞別	exlblIDs	BL351	Abez	1	1	Josh 19:20
+OT	אַחְמְתָא	E78378	1	Ecbatana	亞馬他	exlblIDs	BL353	Achmetha	1	1	Ezra 6:2
+OT	עֶדֶר	E78962	1	Eder	亞得	exlbpIDs	BP82	Ader	1	1	1Chr 8:15
+OT	אֵלָא	E74673	1	Ela	以拉	exlbpIDs	BP1044	Elah	1	1	1Kgs 4:18
+OT	אֶלְעָדָה	E78900	1	Eleadah	以拉大	exlbpIDs	BP1042	Eladah	1	1	1Chr 7:20
+NT	Ἐλμωδάμ	G1678	1	Elmadam	以摩當	exlbpIDs	BP1175	Elmodam	1	1	Luke 3:28
+OT	אֱלוּל	E78560	1	Elul	以祿	exlblIDs	BL375	Eloth	1	1	Neh 6:15
+NT	Ἐπαίνετος	G1866	1	Epenetus	以拜尼土	exlbpIDs	BP1194	Epaenetus	1	1	Rom 16:5
+OT	אֶשְׁעָן	E73721	1	Eshan	以珊	exlblIDs	BL410	Eshean	1	1	Josh 15:52
+OT	אֶתְנָן	E78765	1	Etnan	伊提南	exlbpIDs	BP1226	Ethnan	1	1	1Chr 4:7
+OT	עֵין עֶגְלַיִם	E76439	1	Eyneglayim	隱‧以革蓮	exlblIDs	BL386	En-Eglaim	1	1	Ezek 47:10
+OT	עֵין חַדָּה	E73812	1	Eynhada	隱‧哈大	exlblIDs	BL390	En-Haddah	1	1	Josh 19:21
+OT	עֵין חָצֹור	E73842	1	Eynhatsor	隱‧夏瑣	exlblIDs	BL392	En-Hazor	1	1	Josh 19:37
+OT	עֵין תַּפּוּחַ	E73756	1	Eyntappuah	他普亞	exlblIDs	BL397	En-Tappuah	1	1	Josh 17:7
+NT	Φόρον	G5410	1	Forum	亞比烏	exlblIDs	BL427	Appii	1	1	Acts 28:15
+OT	גַּת הַחֵפֶר	E74967	1	Gathaheper	迦特‧希弗	exlblIDs	BL443	Gittah-Hepher/Gath-Hepher	1	1	2Kgs 14:25
+OT	גֵּישָׁן	E78709	1	Geshan	基珊	exlbpIDs	BP1306	Gesham	1	1	1Chr 2:47
+OT	גִּשְׁפָּא	E78622	1	Gishpa	基斯帕	exlbpIDs	BP1323	Gispa	1	1	Neh 11:21
+OT	חֲבַצִּנְיָה	E76067	1	Habazziniah	哈巴洗尼雅	exlbpIDs	BP1335	Habaziniah	1	1	Jer 35:3
+OT	הֲדַד רִמֹּון	E76715	1	Hadadrimon	哈達臨門	exlblIDs	BL501	Hadadrimmon	1	1	Zech 12:11
+OT	חֲמָת צֹובָא	E79181	1	Hamattsoba	哈馬瑣巴	exlblIDs	BL517	Hamath-Zobah	1	1	2Chr 8:3
+OT	מֹלֶכֶת	E78894	1	Hammolecheth	哈摩利吉	exlbpIDs	BP1364	Hammoleketh	1	1	1Chr 7:18
+OT	חַמּוּאֵל	E78812	1	Hammuel	哈母利	exlbpIDs	BP1366	Hamuel	1	1	1Chr 4:26
+OT	חַמֹּת דֹּאר	E73870	1	Hamotdor	哈末‧多珥	exlblIDs	BL520	Hammoth-Dor	1	1	Josh 21:32
+OT	חֲפָרַיִם	E73805	1	Hapharaim	哈弗連	exlblIDs	BL524	Haphraim	1	1	Josh 19:19
+OT	חֲצַר אַדָּר	E73163	1	Hatsaradar	哈薩‧亞達	exlblIDs	BL536	Hazar-Addar	1	1	Num 34:4
+OT	חֲצַר עֵינֹון	E76447	1	Hatsareynon	哈薩‧以難	exlblIDs	BL537	Hazar-Enan	1	1	Ezek 47:17
+OT	חֲצַר גַּדָּה	E73667	1	Hatsargada	哈薩‧迦大	exlblIDs	BL538	Hazar-Gaddah	1	1	Josh 15:27
+OT	חֲצַר סוּסָה	E73785	1	Hatsarsusa	哈薩‧蘇撒	exlblIDs	BL540	Hazar-Susah	1	1	Josh 19:5
+OT	חֲצַר סוּסִים	E78816	1	Hatsarsusim	哈薩‧蘇撒	exlblIDs	BL541	Hazar-Susim	1	1	1Chr 4:31
+OT	הַצֹּבֵבָה	E78767	1	Hatsobeba	瑣比巴	exlbpIDs	BP3100	Zobebah	1	1	1Chr 4:8
+OT	הַצְלֶלְפֹּונִי	E78756	1	Hazzelelponi	哈悉勒玻尼	exlbpIDs	BP1466	Hazelelponi	1	1	1Chr 4:3
+OT	חֵילֵךְ	E76333	1	Helech	軍隊	exlbpIDs	BP1481	Helek	1	1	Ezek 27:11
+OT	חֵלֶב	E74615	1	Heled	希立	exlbpIDs	BP1480	Heleb	1	1	2Sam 23:29
+OT	חֵלֶד	E79016	1	Heled	希立	exlbpIDs	BP1480	Heleb	1	1	1Chr 11:30
+OT	הֵלֶם	E78919	1	Helem	希連	exlbpIDs	BP1479	Heldai	1	1	1Chr 7:35
+OT	חֶלְקַת הַצּוּרִים	E74379	1	Helqathatsurim	希利甲‧哈素林	exlblIDs	BL559	Helkath-Hazzurim	1	1	2Sam 2:16
+OT	חַמְרָן	E78661	1	Hemdan	伊是班	exlbpIDs	BP1217	Eshban	1	1	1Chr 1:41
+OT	חֶפְצִי בָהּ	E75069	1	Heptsibah	協西巴	exlbpIDs	BP1499	Hephzi-bah	1	1	2Kgs 21:1
+OT	חֶרֶת	E74317	1	Hereth	哈列	exlblIDs	BL563	Hareth	1	1	1Sam 22:5
+OT	חֶצְרַי	E74629	1	Hezro	希斯萊	exlbpIDs	BP1518	Hezrai	1	1	2Sam 23:35
+OT	חִזְקִי	E78965	1	Hizki	希西基	exlbpIDs	BP1511	Hezeki	1	1	1Chr 8:17
+OT	הֹודַוְיָהוּ	E78748	1	Hodawyahu	何達威雅	exlbpIDs	BP1539	Hodaiah	1	1	1Chr 3:24
+OT	הֹודְוָה	E78569	1	Hodevah	何達威	exlbpIDs	BP512	Binnui	1	1	Neh 7:43
+OT	הֹומָם	E78658	1	Homam	荷幔	exlbpIDs	BP1487	Hemam	1	1	1Chr 1:39
+OT	חֻקֹּק	E73836	1	Huqoqa	戶割	exlblIDs	BL586	Hukkok	1	1	Josh 19:34
+OT	יִבְנִיָּה	E78997	1	Ibnijah	伊比尼雅	exlbpIDs	BP1585	Ibneiah	1	1	1Chr 9:8
+OT	אִיעֶזֶר	E73045	1	Iezer	伊以謝	exlbpIDs	BP763	Jeezer	1	1	Num 26:30
+OT	יִפְדְיָה	E78975	1	Iphdeiah	伊弗底雅	exlbpIDs	BP606	Iphedeiah	1	1	1Chr 8:25
+OT	עִיר שֶׁמֶשׁ	E73847	1	Irsames	伊珥‧示麥	exlblIDs	BL600	Ir-Shemesh	1	1	Josh 19:41
+OT	אִישְׁהֹוד	E78895	1	Ishhod	伊施荷	exlbpIDs	BP638	Ishod	1	1	1Chr 7:18
+OT	יִשְׁפָּה	E78963	1	Ishpah	伊施巴	exlbpIDs	BP644	Ispah	1	1	1Chr 8:16
+OT	יִשִּׁיָּהוּ	E79058	1	Isshiah	耶西亞	exlbpIDs	BP900	Jesiah	1	1	1Chr 12:6
+OT	יִתְלָה	E73849	1	Ithlah	伊提拉	exlblIDs	BL602	Jethlah	1	1	Josh 19:42
+OT	יִתְרָא	E74523	1	Ithra	以特拉	exlbpIDs	BP907	Jether	1	1	2Sam 17:25
+OT	יִזְלִיאָה	E78967	1	Izliah	伊斯利亞	exlbpIDs	BP1609	Jezliah	1	1	1Chr 8:18
+OT	יִזִּיָּה	E78484	1	Izziah	耶西雅	exlbpIDs	BP901	Jesiah	1	1	Ezra 10:25
+OT	יַעֲרֶשְׁיָה	E78978	1	Jaareshiah	雅利西	exlbpIDs	BP731	Jaresiah	1	1	1Chr 8:27
+OT	יַעְכָּן	E78840	1	Jacan	雅干	exlbpIDs	BP678	Jachan	1	1	1Chr 5:13
+OT	יַחְזְיָה	E78476	1	Jahzeiah	雅哈謝	exlbpIDs	BP695	Jahaziah	1	1	Ezra 10:15
+OT	יַחֲצִיאֵל	E78890	1	Jahziel	雅薛	exlbpIDs	BP706	Jahzeel	1	1	1Chr 7:13
+OT	יְאָתְרַי	E78853	1	Jeatherai	耶特賴	exlbpIDs	BP746	Jeaterai	1	1	1Chr 6:21
+OT	יְבֶרֶכְיָהוּ	E75240	1	Jeberekiah	耶比利家	exlbpIDs	BP747	Jeberechiah	1	1	Isa 8:2
+OT	יְכָנְיָהוּ	E76017	1	Jeconiah	耶哥尼雅	exlbpIDs	BP791	Jehoiachin	1	1	Jer 24:1
+OT	יְכֹונְיָה	E76031	1	Jeconiah	耶哥尼雅	exlbpIDs	BP791	Jehoiachin	1	1	Jer 27:20
+OT	יְרִיָּה	E79151	1	Jerijah	耶利雅	exlbpIDs	BP860	Jeriah	1	1	1Chr 26:31
+OT	יְזַנְיָהוּ	E76109	1	Jezaniah	耶撒尼亞	exlbpIDs	BP667	Jaazaniah	1	1	Jer 40:8
+OT	יְזַנְיָה	E76112	1	Jezaniah	耶撒尼亞	exlbpIDs	BP667	Jaazaniah	1	1	Jer 42:1
+NT	Ἰωδά	G6043	1	Joda	猶大	exlbpIDs	BP1750	Juda	1	1	Luke 3:26
+NT	Ἰωνάν	G2494	1	Jonam	約南	exlbpIDs	BP1690	Jonan	1	1	Luke 3:30
+NT	Ἰωσήχ	G6044	1	Josech	約瑟	exlbpIDs	BP1717	Joseph	1	1	Luke 3:26
+OT	יֹושִׁבְיָה	E78823	1	Joshibiah	約示比	exlbpIDs	BP1732	Josibiah	1	1	1Chr 4:35
+OT	יוּכַל	E76092	1	Jucal	猶甲	exlbpIDs	BP822	Jehucal	1	1	Jer 38:1
+OT	קָמֹון	E74039	1	Kamon	加們	exlblIDs	BL665	Camon	1	1	Judg 10:5
+OT	קִרְיַת חֻצֹות	E72966	1	Kiriath-huzoth	基列‧胡瑣	exlblIDs	BL700	Kirjath-Huzoth	1	1	Num 22:39
+OT	קִרְיַת	E73781	1	Kiriath-jearim	基列	exlblIDs	BL475	Gilead	1	1	Josh 18:28
+OT	קִרְיַת סַנָּה	E73714	1	Kiriath-sannah	基列‧薩拿	exlblIDs	BL702	Kirjath-Sannah	1	1	Josh 15:49
+OT	לַחְמָס	E73699	1	Lahmas	拉幔	exlblIDs	BL712	Lahmam	1	1	Josh 15:40
+OT	לַקּוּם	E73834	1	Lakkum	拉共	exlblIDs	BL715	Lakum	1	1	Josh 19:33
+OT	לַפִּידֹות	E73928	1	Lappidoth	拉比多	exlbpIDs	BP1810	Lapidoth	1	1	Judg 4:4
+OT	לֵכָה	E78804	1	Lecah	利迦	exlbpIDs	BP2405	Rechah	1	1	1Chr 4:21
+OT	לְטוּשִׁים	E71065	1	Letushites	利都是	exlbpIDs	BP1818	Letushim	1	1	Gen 25:3
+OT	לְאֻמִּים	E71066	1	Leummites	利烏米	exlbpIDs	BP1819	Leummim	1	1	Gen 25:3
+OT	מַעֲכָת	E73612	1	Maacath	瑪迦	exlbpIDs	BP1840	Maachah	1	1	Josh 13:13
+OT	מַעְשַׂי	E78999	1	Maasai	瑪賽	exlbpIDs	BP1870	Maasiai	1	1	1Chr 9:12
+NT	Μαγδαλά, Μαγαδάν	G3093	1	Magadan	馬加丹	exlblIDs	BL753	Magdala	1	1	Matt 15:39
+NT	Μαλελεήλ	G3121	1	Mahalalel	瑪勒列	exlbpIDs	BP1886	Mahalaleel	1	1	Luke 3:37
+NT	Μελίτη	G3194	1	Malta	馬耳他	exlblIDs	BL761	Melita	1	1	Acts 28:1
+OT	מַר	E71170	1	Mara	瑪拉	exlbpIDs	BP1884	Mahalah	1	1	Ruth 1:20
+OT	מַתַּתָּה	E78500	1	Mattattah	瑪達他	exlbpIDs	BP1961	Mattatha	1	1	Ezra 10:33
+OT	מְכֹנָה	E78625	1	Meconah	米哥拿	exlblIDs	BL774	Mekonah	1	1	Neh 11:28
+OT	מְלִיכוּ	E78638	1	Meliku	瑪鹿	exlbpIDs	BP1920	Malluch	1	1	Neh 12:14
+NT	Μαϊνάν	G3104	1	Menna	買南	exlbpIDs	BP1997	Menan	1	1	Luke 3:31
+OT	מֹורֶשֶׁת גַּת	E76586	1	Moresetgat	摩利設‧迦特	exlblIDs	BL820	Moresheth-Gath	1	1	Mic 1:14
+NT	Ναγγαί	G3477	1	Naggai	拿該	exlbpIDs	BP2132	Nagge	1	1	Luke 3:25
+OT	נְבוּשַׁזְבָּן	E76105	1	Nebushazban	尼布沙斯班	exlbpIDs	BP2168	Nebushasban	1	1	Jer 39:13
+OT	נְפוּשְׁסִים	E78570	1	Nepisesim	尼普心	exlbpIDs	BP2180	Nephusim	1	1	Neh 7:52
+OT	נְתַן מֶלֶךְ	E75091	1	Netanmelek	拿單‧米勒	exlbpIDs	BP2159	Nathan-melech	1	1	2Kgs 23:11
+OT	פַּדָּן	E71090	1	Paddan	巴旦	exlblIDs	BL915	Padan	1	1	Gen 48:7
+OT	פָּעִי	E78663	1	Pau	巴伊	exlblIDs	BL917	Pai	1	1	1Chr 1:50
+OT	פְּרִידָא	E78571	1	Perida	比路大	exlbpIDs	BP2318	Peruda	1	1	Neh 7:57
+OT	פְּעֻלְּתַי	E79143	1	Peullethai	毗烏利太	exlbpIDs	BP2324	Peulthai	1	1	1Chr 26:5
+NT	Φοίβη	G5402	1	Phoebe	非比	exlbpIDs	BP2340	Phebe	1	1	Rom 16:1
+NT	Φύγελλος	G5436	1	Phygelus	腓吉路	exlbpIDs	BP2356	Phygellus	1	1	2Tim 1:15
+OT	פִּישֹׁון	E70147	1	Pishon	比遜	exlblIDs	BL951	Pison	1	1	Gen 2:11
+NT	Πύρρος	G6077	1	Pyrrhus	畢羅斯	exlblIDs	BL108	Asia/Achaia	1	1	Acts 20:4
+NT	Κυρήνιος	G2958	1	Quirinius	居里扭	exlbpIDs	BP967	Cyrenius	1	1	Luke 2:2
+OT	רַעַמְיָה	E78563	1	Raamiah	拉米	exlbpIDs	BP2394	Ramiah	1	1	Neh 7:7
+OT	רָכָל	E74365	1	Racal	拉哈勒	exlblIDs	BL968	Rachal	1	1	1Sam 30:29
+NT	Ῥαχάβ	G4477	1	Rahab	喇合	exlbpIDs	BP2385	Rachab	1	1	Matt 1:5
+OT	בַּעֲלַת בְּאֵר	E73789	1	Ramah	巴拉‧比珥	exlblIDs	BL138	Baalath-Beer	1	1	Josh 19:8
+OT	רֵכָה	E78777	1	Recah	利迦	exlbpIDs	BP2405	Rechah	1	1	1Chr 4:12
+OT	רֶגֶם מֶלֶךְ	E76698	1	Regemmelek	利堅米勒	exlbpIDs	BP2408	Regem-melech	1	1	Zech 7:2
+OT	רִמֹּונֹו	E78874	1	Rimmono	臨摩挪	exlblIDs	BL649	Jokneam	1	1	1Chr 6:77
+OT	רִצְיָא	E78936	1	Rizia	利寫	exlbpIDs	BP2434	Rezia	1	1	1Chr 7:39
+OT	דֹּדָנִים	E70498	1	Rodanites	羅單	exlbpIDs	BP1018	Dodanim	1	1	Gen 10:4
+OT	סְבָאִים	E75724	1	Sabeans	西巴	exlblIDs	BL1037	Seba	1	1	Isa 45:14
+OT	שָׂכְיָה	E78954	1	Sachia	沙迦	exlbpIDs	BP2512	Shachia	1	1	1Chr 8:10
+OT	שַׁלּוּן	E78539	1	Salun	沙崙	exlbpIDs	BP2527	Shallun	1	1	Neh 3:15
+OT	סַמְגַּר נְבוּ	E76101	1	Samgarnebu	三甲‧尼波	exlbpIDs	BP2466	Samgar-nebo	1	1	Jer 39:3
+NT	Σαμοθρᾴκη	G4543	1	Samothrace	撒摩特喇	exlblIDs	BL1025	Samothracia	1	1	Acts 16:11
+OT	סַרְגֹון	E75426	1	Sargon	撒珥根	exlbpIDs	BP2830	Tartan	1	1	Isa 20:1
+OT	שְׂבָם	E73110	1	Sebam	示班	exlblIDs	BL1038	Shebam	1	1	Num 32:3
+OT	שֶׂכוּ	E74295	1	Secu	西沽	exlblIDs	BL1041	Sechu	1	1	1Sam 19:22
+OT	שַׁעֲלִים	E74194	1	Shaalim	沙琳	exlblIDs	BL1054	Shalim	1	1	1Sam 9:4
+OT	שַׁמֹּות	E79013	1	Shammoth	沙瑪	exlbpIDs	BP2538	Shammah	1	1	1Chr 11:27
+OT	שָׁפִיר	E76580	1	Shaphir	沙斐	exlblIDs	BL854	Shapher	1	1	Mic 1:11
+OT	שֶׁאֱרָה	E78902	1	Sheerah	舍伊拉	exlbpIDs	BP2666	Sherah	1	1	1Chr 7:24
+OT	שֶׁמֶד	E78959	1	Shemed	沙麥	exlbpIDs	BP2532	Shamed	1	1	1Chr 8:12
+OT	שֶׁנְאַצַּר	E78738	1	Shenazzar	示拿薩	exlbpIDs	BP2655	Shenazar	1	1	1Chr 3:18
+OT	שְׁפוּפָם	E73073	1	Shephupham	母平	exlbpIDs	BP2115	Muppim	1	1	Num 26:39
+OT	שִׁמְאָם	E79007	1	Shimeam	示米暗	exlbpIDs	BP2682	Shimeah	1	1	1Chr 9:38
+OT	שׁוּחָה	E78771	1	Shuhah	書哈	exlbpIDs	BP2729	Shuah	1	1	1Chr 4:11
+OT	שִׁיחֹור לִבְנָת	E73822	1	Sihorlibnat	希曷‧立納	exlblIDs	BL1077	Shihor-Libnath	1	1	Josh 19:26
+OT	שִׁמְרֹון מְראֹון	E73592	1	Simronmeron	伸崙‧米崙	exlblIDs	BL1083	Shimron-Meron	1	1	Josh 12:20
+OT	סִתְרִי	E71908	1	Sithri	西提利	exlbpIDs	BP3096	Zithri	1	1	Exod 6:22
+NT	Σώπατρος	G4986	1	Sopater	所巴特	exlbpIDs	BP2479	Saul / Paul	1	1	Acts 20:4
+OT	סוּחַ	E78924	1	Suah	書亞	exlbpIDs	BP2727	Shuah	1	1	1Chr 7:36
+OT	תַּאֲנַת שִׁלֹה	E73750	1	Taanatsilo	他納‧示羅	exlblIDs	BL1125	Taanath-Shiloh	1	1	Josh 16:6
+OT	תַּחַשׁ	E70994	1	Tahash	他轄	exlbpIDs	BP2845	Thahash	1	1	Gen 22:24
+OT	תַּחְתִּים חָדְשִׁי	E74637	1	Tahtimhodsi	他停‧合示	exlblIDs	BL662	Tahtim-Hodshi	1	1	2Sam 24:6
+OT	תִּמְנַת חֶרֶס	E73900	1	Timnatheres	亭拿‧希烈	exlblIDs	BL1166	Timnath-Heres	1	1	Judg 2:9
+OT	טֹוב אֲדֹנִיָּה	E79200	1	Tobadoniya	駝‧巴多尼雅	exlbpIDs	BP2870	Tobadonijah	1	1	2Chr 17:8
+OT	תָּקְהַת	E79230	1	Tokhath	特瓦	exlbpIDs	BP2856	Tikvah	1	1	2Chr 34:22
+OT	צָעִיר	E74921	1	Tsaira	撒益	exlblIDs	BL1236	Zair	1	1	2Kgs 8:21
+NT	Τύριος	G5183	1	Tyrian	推羅	exlblIDs	BL1184	Tyre/Tyrus	1	1	Acts 12:20
+NT	Οὐρβανός	G3773	1	Urbanus	耳巴奴	exlbpIDs	BP2894	Urbane	1	1	Rom 16:9
+OT	וַיְזָתָא	E77614	1	Vaizatha	瓦耶撒他	exlbpIDs	BP2935	Vajezatha	1	1	Esth 9:9
+OT	ושׁני	E78860	1	Vashni	瓦示尼	exlbpIDs	BP1647	Joel	1	1	1Chr 6:28
+OT	יָעִיר	E79094	1	Yair	雅雷俄珥金	exlbpIDs	BP664	Jair	1	1	1Chr 20:5
+OT	יַרְקֹון	E73857	1	Yarqon	美‧耶昆	exlblIDs	BL778	Me-Jarkon	1	1	Josh 19:46
+OT	יָשֻׁבִי לָחֶם	E78810	1	Yasubilahem	雅叔比利恆	exlblIDs	BL725	Jashubi-Lehem	1	1	1Chr 4:22
+OT	יֶעְדֹּו	E79184	1	Yedo	易多	exlbpIDs	BP1593	Iddo	1	1	2Chr 9:29
+OT	יְקוּתִיאֵל	E78793	1	Yequtiel	耶古鐵	exlbpIDs	BP836	Jekuthiel	1	1	1Chr 4:18
+OT	יִשְׁמַעְיָה	E79051	1	Yismaya	伊施瑪雅	exlbpIDs	BP636	Ishmaiah	1	1	1Chr 12:4
+OT	יוּשַׁב חֶסֶד	E78744	1	Yusabhesed	于沙‧希悉	exlbpIDs	BP1765	Jushab-hesed	1	1	1Chr 3:20
+OT	זֵכֶר	E78979	1	Zecher	撒迦	exlbpIDs	BP2972	Zacher	1	1	1Chr 8:31
+OT	זִפְרֹון	E73167	1	Ziprona	西斐崙	exlblIDs	BL1268	Ziphron	1	1	Num 34:9
+OT	וְדָן	E76345	1	casks	威但	exlbpIDs	BP973	Dan	1	1	Ezek 27:19

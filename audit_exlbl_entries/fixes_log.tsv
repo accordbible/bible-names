@@ -1,0 +1,279 @@
+file	WordID	Book	Chapter	Verse	Lexeme	EnglishName	column	old_value	new_value	reason
+rebuild_v2/word_name_map.tsv	16598	1	31	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	19098	1	35	3	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	19193	1	35	7	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	112036	5	32	44	הֹושֵׁעַ	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(5,32,44) maps Hoshea/Joshua son of Nun to BP1727 (not BP1729)
+rebuild_v2/word_name_map.tsv	123155	6	18	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	123168	6	18	13	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists Josh 18:13 exclusively under BL733
+rebuild_v2/word_name_map.tsv	138145	7	17	7	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	138165	7	17	8	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	138195	7	17	9	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	139051	7	18	30	מְנַשֶּׁה	Moses	exlbpID	BP2108	BP1929	exlb3.data bcv(7,18,30) maps Manasseh to BP1929 (not BP2108 Moses)
+rebuild_v2/word_name_map.tsv	139109	7	19	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	139123	7	19	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	139520	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	139532	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	141015	7	21	2	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	355808	8	1	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	355839	8	1	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	144333	9	6	9	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v2/word_name_map.tsv	144410	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v2/word_name_map.tsv	144431	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v2/word_name_map.tsv	144433	9	6	13	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v2/word_name_map.tsv	148191	9	13	18	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Sam 13:18 exclusively under BL214
+rebuild_v2/word_name_map.tsv	148361	9	14	3	אֲחִיָּה	Ahijah	exlbpID	BP163	BP126	exlb3.data bcv(9,14,3) maps Ahijah son of Ahitub to BP126 (Ahiah), not BP163 (Ahitub)
+rebuild_v2/word_name_map.tsv	151012	9	17	12	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	162961	10	5	2	יִשְׂרָאֵל	Israel	exlbpID	BP1324	BP682	2Sam 5:2 Israel mis-tagged with BP1324 (God); should be BP682 (Jacob / Israel)
+rebuild_v2/word_name_map.tsv	173440	10	20	14	אָבֵל	Beth-maacah	exlblID	BL221	BL4	exlb3.data cr(100,20,14) maps Abel to BL4, not BL221 (Beth-Maachah)
+rebuild_v2/word_name_map.tsv	174269	10	21	21	שִׁמְעָה	Shimei	exlbpID	BP2686	BP2700	2Sam 21:21 David's brother Shimeah is BP2700 (Shimma), not BP2686 (Shimei son of Pedaiah)
+rebuild_v2/word_name_map.tsv	187050	11	13	10	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	187057	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	187076	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	192007	11	20	5	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	192108	11	20	9	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	192296	11	20	16	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	192648	11	20	30	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	192733	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	192741	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v2/word_name_map.tsv	195781	12	2	23	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	210764	12	23	33	נְכֹה	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(12,23,33) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v2/word_name_map.tsv	210854	12	23	35	נְכֹה	Neco	exlbpID	BP2334	BP2337	2Kgs 23:35 Neco is BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v2/word_name_map.tsv	392016	13	2	16	צְרוּיָה	Zeruiah	exlbpID	BP50	BP3055	exlb3.data bcv(13,2,16) maps Zeruiah to BP3055, not BP50 (Abishai)
+rebuild_v2/word_name_map.tsv	392364	13	2	42	מֵישָׁע	Mesha	exlbpID		BP2010	exlb3.data bcv(13,2,42) explicitly maps Mesha (son of Caleb) to BP2010
+rebuild_v2/word_name_map.tsv	392473	13	2	51	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	392510	13	2	54	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	392713	13	3	17	אַסִּר	Asir	exlbpID	BP351,BP352		BP351=Korahite (Exod 6:24) & BP352=Abiasaphite (1Chr 6:23); no exlb3.data entry for 1Chr 3:17
+rebuild_v2/word_name_map.tsv	392794	13	3	24	הֹודַוְיָהוּ	Hodawyahu	exlbpID	BP1540,BP1541,BP1542	BP1539	exlb3.data bcv(13,3,24) explicitly maps to BP1539 (Hodaiah)
+rebuild_v2/word_name_map.tsv	392864	13	4	4	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	394540	13	6	59	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v2/word_name_map.tsv	394724	13	6	68	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Chr 6:68 exclusively under BL214
+rebuild_v2/word_name_map.tsv	394736	13	6	69	גַּת רִמֹּון	Gath-rimmon	exlblID	BL444,BL445	BL444	exlb3.data Occurences lists 1Chr 6:69 exclusively under BL444 (Danite city)
+rebuild_v2/word_name_map.tsv	395047	13	7	6	בֶּלַע	Bela	exlbpID	BP463	BP436	exlb3.data bcv(13,7,6) maps Bela to BP436 (Belah), not BP463 (Benjamin)
+rebuild_v2/word_name_map.tsv	410663	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+rebuild_v2/word_name_map.tsv	410668	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+rebuild_v2/word_name_map.tsv	419156	14	25	11	שֵׂעִיר	Seir	exlblID	BL1215	BL1042	exlb3.data cr(140,25,11) maps Seir to BL1042, not BL1215 (Salt)
+rebuild_v2/word_name_map.tsv	420597	14	28	12	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2017	BP2018	Swapped ID: exlb3.data bcv(14,28,12) father of Berechiah is BP2018 (Meshillemoth)
+rebuild_v2/word_name_map.tsv	378593	15	2	21	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	388812	16	10	19	נֵיבַי	Bezai	exlbpID	BP488,BP489	BP2163	exlb3.data bcv(16,10,19) maps to BP2163 (Nebai); BP488/489 are Bezai from English Neh 10:18
+rebuild_v2/word_name_map.tsv	389381	16	11	8	סַלַּי	Sallai	exlbpID	BP1260	BP2458	exlb3.data bcv(16,11,8) maps Sallai to BP2458, not BP1260 (Gabbai)
+rebuild_v2/word_name_map.tsv	389467	16	11	13	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2018	BP2017	Swapped ID: Neh 11:13 son of Immer is BP2017 (Meshillemith/Meshillemoth)
+rebuild_v2/word_name_map.tsv	389804	16	12	7	סַלַּי	Sallu	exlbpID	BP2460	BP2461	exlb3.data bcv(16,12,7) maps Sallu to BP2461 (not BP2460)
+rebuild_v2/word_name_map.tsv	389889	16	12	14	שְׁבַנְיָה	Shebaniah	exlbpID	BP1713	BP2574	exlb3.data bcv(16,12,14) maps Shebaniah to BP2574 (not BP1713 Joseph)
+rebuild_v2/word_name_map.tsv	389925	16	12	20	סַלַּי	Sallai	exlbpID	BP2458	BP2461	exlb3.data bcv(16,12,20) maps Sallai/Sallu to BP2461 (same priest as Neh 12:7)
+rebuild_v2/word_name_map.tsv	320251	19	60	1	אֲרַם נַהֲרַיִם	Aram-zobah	exlblID	BL85	BL790	Ps 60:1 Aram-naharaim should be BL790 (Mesopotamia); BL85 (Aramzobah) belongs to next phrase
+rebuild_v2/word_name_map.tsv	251474	24	32	1	צִדְקִיָּהוּ	Zedekiah	exlbpID	BP1750	BP3031	Jer 32:1 Zedekiah mis-tagged with BP1750 (Juda) -> BP3031 (Zedekiah)
+rebuild_v2/word_name_map.tsv	259713	24	46	2	נְכֹו	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(24,46,2) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v2/word_name_map.tsv	293559	28	12	4	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	297406	30	7	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v2/word_name_map.tsv	300601	33	5	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v2/word_name_map.tsv	21581	41	6	3	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v2/word_name_map.tsv	25413	41	10	48	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Mark 10:48 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+rebuild_v2/word_name_map.tsv	29186	41	15	40	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v2/word_name_map.tsv	29306	41	15	47	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v2/word_name_map.tsv	32175	42	3	29	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1709	exlb3.data bcv(42,3,29) maps son of Eliezer to BP1709 (Jose, 1st occ Luke 3:29)
+rebuild_v2/word_name_map.tsv	44285	42	18	39	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Luke 18:39 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+rebuild_v2/word_name_map.tsv	69228	44	7	45	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(44,7,45) maps Joshua son of Nun to BP1727 (not BP1729)
+rebuild_v2/word_name_map.tsv	87116	45	9	10	Ῥεβέκκα	Rebekah	exlbpID		BP2401	exlb3.data bcv(45,9,10) explicitly maps Rebekah to BP2401
+rebuild_v2/word_name_map.tsv	116614	58	4	8	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	Heb 4:8 refers to Joshua son of Nun (BP1727, not BP1729)
+rebuild_v2/name_master.tsv		OT			בֶּלַע	Bela	exlbpIDs	BP434;BP435;BP436;BP463	BP434;BP435;BP436	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			שֵׂעִיר	Seir	exlblIDs	BL1042;BL1215;BL852;BL853	BL1042;BL852;BL853	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			אֲרַם נַהֲרַיִם	Aram-naharaim	exlblIDs	BL790;BL85	BL790	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			יִשְׂרָאֵל	Israel	exlbpIDs	BP1324;BP682	BP682	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			מְנַשֶּׁה	Manasseh	exlbpIDs	BP1929;BP1930;BP1931;BP2108	BP1929;BP1930;BP1931	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			הֹושֵׁעַ	Hoshea	exlbpIDs	BP1555;BP1559;BP1560;BP1561;BP1729	BP1555;BP1559;BP1560;BP1561;BP1727	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblIDs	BL234;BL235;BL236;BL557	BL234;BL235;BL236	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			אֲחִיָּה	Ahijah	exlbpIDs	BP126;BP127;BP128;BP135;BP136;BP137;BP138;BP139;BP140;BP163	BP126;BP127;BP128;BP135;BP136;BP137;BP138;BP139;BP140	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			צְרוּיָה	Zeruiah	exlbpIDs	BP3055;BP50	BP3055	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			שִׁמְעָה	Shimeah	exlbpIDs	BP2682;BP2686	BP2682;BP2700	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			אָבֵל	Abel	exlblIDs	BL221;BL4	BL4	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			צִדְקִיָּהוּ	Zedekiah	exlbpIDs	BP1750;BP3031	BP3031	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			נְכֹה	Neco	exlbpIDs	BP2334;BP2337	BP2337	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			מֵישָׁע	Mesha	exlbpIDs		BP2010	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			אַסִּר	Asir	exlbpIDs	BP351;BP352		Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			הֹודַוְיָהוּ	Hodawyahu	exlbpIDs	BP1540;BP1541;BP1542	BP1539	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			נְכֹו	Neco	exlbpIDs	BP2334;BP2337	BP2337	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			שְׁבַנְיָה	Shebaniah	exlbpIDs	BP1713;BP2572;BP2574	BP2572;BP2574	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			נֵיבַי	Bezai	exlbpIDs	BP488;BP489	BP2163	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		OT			סַלַּי	Sallai	exlbpIDs	BP1260;BP2458;BP2460	BP2458;BP2461	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		NT			Ἰησοῦς	Jesus	exlbpIDs	BP1729;BP7200;BP904	BP1709;BP1727;BP7200;BP904	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		NT			Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpIDs	BP7200;BP994	BP994	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		NT			Ἰωσῆς	Joses	exlbpIDs		BP1721	Rebuilt from updated word_name_map.tsv
+rebuild_v2/name_master.tsv		NT			Ῥεβέκκα	Rebekah	exlbpIDs		BP2401	Rebuilt from updated word_name_map.tsv
+rebuild_v1/word_name_map.tsv	16598	1	31	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	19098	1	35	3	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	19193	1	35	7	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	112036	5	32	44	הֹושֵׁעַ	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(5,32,44) maps Hoshea/Joshua son of Nun to BP1727 (not BP1729)
+rebuild_v1/word_name_map.tsv	123155	6	18	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	123168	6	18	13	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists Josh 18:13 exclusively under BL733
+rebuild_v1/word_name_map.tsv	138145	7	17	7	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	138165	7	17	8	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	138195	7	17	9	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	139051	7	18	30	מְנַשֶּׁה	Moses	exlbpID	BP2108	BP1929	exlb3.data bcv(7,18,30) maps Manasseh to BP1929 (not BP2108 Moses)
+rebuild_v1/word_name_map.tsv	139109	7	19	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	139123	7	19	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	139520	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	139532	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	141015	7	21	2	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	355808	8	1	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	355839	8	1	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	144333	9	6	9	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v1/word_name_map.tsv	144410	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v1/word_name_map.tsv	144431	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v1/word_name_map.tsv	144433	9	6	13	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v1/word_name_map.tsv	148191	9	13	18	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Sam 13:18 exclusively under BL214
+rebuild_v1/word_name_map.tsv	148361	9	14	3	אֲחִיָּה	Ahijah	exlbpID	BP163	BP126	exlb3.data bcv(9,14,3) maps Ahijah son of Ahitub to BP126 (Ahiah), not BP163 (Ahitub)
+rebuild_v1/word_name_map.tsv	151012	9	17	12	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	162961	10	5	2	יִשְׂרָאֵל	Israel	exlbpID	BP1324	BP682	2Sam 5:2 Israel mis-tagged with BP1324 (God); should be BP682 (Jacob / Israel)
+rebuild_v1/word_name_map.tsv	173440	10	20	14	אָבֵל	Beth-maacah	exlblID	BL221	BL4	exlb3.data cr(100,20,14) maps Abel to BL4, not BL221 (Beth-Maachah)
+rebuild_v1/word_name_map.tsv	174269	10	21	21	שִׁמְעָה	Shimei	exlbpID	BP2686	BP2700	2Sam 21:21 David's brother Shimeah is BP2700 (Shimma), not BP2686 (Shimei son of Pedaiah)
+rebuild_v1/word_name_map.tsv	187050	11	13	10	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	187057	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	187076	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	192007	11	20	5	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	192108	11	20	9	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	192296	11	20	16	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	192648	11	20	30	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	192733	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	192741	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+rebuild_v1/word_name_map.tsv	195781	12	2	23	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	210764	12	23	33	נְכֹה	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(12,23,33) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v1/word_name_map.tsv	210854	12	23	35	נְכֹה	Neco	exlbpID	BP2334	BP2337	2Kgs 23:35 Neco is BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v1/word_name_map.tsv	392016	13	2	16	צְרוּיָה	Zeruiah	exlbpID	BP50	BP3055	exlb3.data bcv(13,2,16) maps Zeruiah to BP3055, not BP50 (Abishai)
+rebuild_v1/word_name_map.tsv	392364	13	2	42	מֵישָׁע	Mesha	exlbpID		BP2010	exlb3.data bcv(13,2,42) explicitly maps Mesha (son of Caleb) to BP2010
+rebuild_v1/word_name_map.tsv	392473	13	2	51	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	392510	13	2	54	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	392713	13	3	17	אַסִּר	Asir	exlbpID	BP351,BP352		BP351=Korahite (Exod 6:24) & BP352=Abiasaphite (1Chr 6:23); no exlb3.data entry for 1Chr 3:17
+rebuild_v1/word_name_map.tsv	392794	13	3	24	הֹודַוְיָהוּ	Hodawyahu	exlbpID	BP1540,BP1541,BP1542	BP1539	exlb3.data bcv(13,3,24) explicitly maps to BP1539 (Hodaiah)
+rebuild_v1/word_name_map.tsv	392864	13	4	4	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	394540	13	6	59	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+rebuild_v1/word_name_map.tsv	394724	13	6	68	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Chr 6:68 exclusively under BL214
+rebuild_v1/word_name_map.tsv	394736	13	6	69	גַּת רִמֹּון	Gath-rimmon	exlblID	BL444,BL445	BL444	exlb3.data Occurences lists 1Chr 6:69 exclusively under BL444 (Danite city)
+rebuild_v1/word_name_map.tsv	395047	13	7	6	בֶּלַע	Bela	exlbpID	BP463	BP436	exlb3.data bcv(13,7,6) maps Bela to BP436 (Belah), not BP463 (Benjamin)
+rebuild_v1/word_name_map.tsv	410663	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+rebuild_v1/word_name_map.tsv	410668	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+rebuild_v1/word_name_map.tsv	419156	14	25	11	שֵׂעִיר	Seir	exlblID	BL1215	BL1042	exlb3.data cr(140,25,11) maps Seir to BL1042, not BL1215 (Salt)
+rebuild_v1/word_name_map.tsv	420597	14	28	12	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2017	BP2018	Swapped ID: exlb3.data bcv(14,28,12) father of Berechiah is BP2018 (Meshillemoth)
+rebuild_v1/word_name_map.tsv	378593	15	2	21	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	388812	16	10	19	נֵיבַי	Bezai	exlbpID	BP488,BP489	BP2163	exlb3.data bcv(16,10,19) maps to BP2163 (Nebai); BP488/489 are Bezai from English Neh 10:18
+rebuild_v1/word_name_map.tsv	389381	16	11	8	סַלַּי	Sallai	exlbpID	BP1260	BP2458	exlb3.data bcv(16,11,8) maps Sallai to BP2458, not BP1260 (Gabbai)
+rebuild_v1/word_name_map.tsv	389467	16	11	13	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2018	BP2017	Swapped ID: Neh 11:13 son of Immer is BP2017 (Meshillemith/Meshillemoth)
+rebuild_v1/word_name_map.tsv	389804	16	12	7	סַלַּי	Sallu	exlbpID	BP2460	BP2461	exlb3.data bcv(16,12,7) maps Sallu to BP2461 (not BP2460)
+rebuild_v1/word_name_map.tsv	389889	16	12	14	שְׁבַנְיָה	Shebaniah	exlbpID	BP1713	BP2574	exlb3.data bcv(16,12,14) maps Shebaniah to BP2574 (not BP1713 Joseph)
+rebuild_v1/word_name_map.tsv	389925	16	12	20	סַלַּי	Sallai	exlbpID	BP2458	BP2461	exlb3.data bcv(16,12,20) maps Sallai/Sallu to BP2461 (same priest as Neh 12:7)
+rebuild_v1/word_name_map.tsv	320251	19	60	1	אֲרַם נַהֲרַיִם	Aram-zobah	exlblID	BL85	BL790	Ps 60:1 Aram-naharaim should be BL790 (Mesopotamia); BL85 (Aramzobah) belongs to next phrase
+rebuild_v1/word_name_map.tsv	251474	24	32	1	צִדְקִיָּהוּ	Zedekiah	exlbpID	BP1750	BP3031	Jer 32:1 Zedekiah mis-tagged with BP1750 (Juda) -> BP3031 (Zedekiah)
+rebuild_v1/word_name_map.tsv	259713	24	46	2	נְכֹו	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(24,46,2) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+rebuild_v1/word_name_map.tsv	293559	28	12	4	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	297406	30	7	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+rebuild_v1/word_name_map.tsv	300601	33	5	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+rebuild_v1/word_name_map.tsv	21581	41	6	3	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v1/word_name_map.tsv	25413	41	10	48	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Mark 10:48 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+rebuild_v1/word_name_map.tsv	29186	41	15	40	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v1/word_name_map.tsv	29306	41	15	47	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+rebuild_v1/word_name_map.tsv	32175	42	3	29	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1709	exlb3.data bcv(42,3,29) maps son of Eliezer to BP1709 (Jose, 1st occ Luke 3:29)
+rebuild_v1/word_name_map.tsv	44285	42	18	39	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Luke 18:39 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+rebuild_v1/word_name_map.tsv	69228	44	7	45	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(44,7,45) maps Joshua son of Nun to BP1727 (not BP1729)
+rebuild_v1/word_name_map.tsv	87116	45	9	10	Ῥεβέκκα	Rebekah	exlbpID		BP2401	exlb3.data bcv(45,9,10) explicitly maps Rebekah to BP2401
+rebuild_v1/word_name_map.tsv	116614	58	4	8	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	Heb 4:8 refers to Joshua son of Nun (BP1727, not BP1729)
+rebuild_v1/name_master.tsv		OT			בֶּלַע	Bela	exlbpIDs	BP434;BP435;BP436;BP463	BP434;BP435;BP436	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			שֵׂעִיר	Seir	exlblIDs	BL1042;BL1215;BL852;BL853	BL1042;BL852;BL853	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			אֲרַם נַהֲרַיִם	Aram-naharaim	exlblIDs	BL790;BL85	BL790	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			יִשְׂרָאֵל	Israel	exlbpIDs	BP1324;BP682	BP682	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			מְנַשֶּׁה	Manasseh	exlbpIDs	BP1929;BP1930;BP1931;BP2108	BP1929;BP1930;BP1931	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			הֹושֵׁעַ	Hoshea	exlbpIDs	BP1555;BP1559;BP1560;BP1561;BP1729	BP1555;BP1559;BP1560;BP1561;BP1727	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblIDs	BL234;BL235;BL236;BL557	BL234;BL235;BL236	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			אֲחִיָּה	Ahijah	exlbpIDs	BP126;BP127;BP128;BP135;BP136;BP137;BP138;BP139;BP140;BP163	BP126;BP127;BP128;BP135;BP136;BP137;BP138;BP139;BP140	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			צְרוּיָה	Zeruiah	exlbpIDs	BP3055;BP50	BP3055	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			שִׁמְעָה	Shimeah	exlbpIDs	BP2682;BP2686	BP2682;BP2700	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			אָבֵל	Abel	exlblIDs	BL221;BL4	BL4	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			צִדְקִיָּהוּ	Zedekiah	exlbpIDs	BP1750;BP3031	BP3031	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			נְכֹה	Neco	exlbpIDs	BP2334;BP2337	BP2337	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			מֵישָׁע	Mesha	exlbpIDs		BP2010	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			אַסִּר	Asir	exlbpIDs	BP351;BP352		Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			הֹודַוְיָהוּ	Hodawyahu	exlbpIDs	BP1540;BP1541;BP1542	BP1539	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			נְכֹו	Neco	exlbpIDs	BP2334;BP2337	BP2337	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			שְׁבַנְיָה	Shebaniah	exlbpIDs	BP1713;BP2572;BP2574	BP2572;BP2574	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			נֵיבַי	Bezai	exlbpIDs	BP488;BP489	BP2163	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		OT			סַלַּי	Sallai	exlbpIDs	BP1260;BP2458;BP2460	BP2458;BP2461	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		NT			Ἰησοῦς	Jesus	exlbpIDs	BP1729;BP7200;BP904	BP1709;BP1727;BP7200;BP904	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		NT			Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpIDs	BP7200;BP994	BP994	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		NT			Ἰωσῆς	Joses	exlbpIDs		BP1721	Rebuilt from updated word_name_map.tsv
+rebuild_v1/name_master.tsv		NT			Ῥεβέκκα	Rebekah	exlbpIDs		BP2401	Rebuilt from updated word_name_map.tsv
+word_name_map_master_v6.tsv	16598	1	31	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	19098	1	35	3	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	19193	1	35	7	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	112036	5	32	44	הֹושֵׁעַ	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(5,32,44) maps Hoshea/Joshua son of Nun to BP1727 (not BP1729)
+word_name_map_master_v6.tsv	123155	6	18	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	123168	6	18	13	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists Josh 18:13 exclusively under BL733
+word_name_map_master_v6.tsv	138145	7	17	7	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	138165	7	17	8	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	138195	7	17	9	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	139051	7	18	30	מְנַשֶּׁה	Moses	exlbpID	BP2108	BP1929	exlb3.data bcv(7,18,30) maps Manasseh to BP1929 (not BP2108 Moses)
+word_name_map_master_v6.tsv	139109	7	19	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	139123	7	19	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	139520	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	139532	7	19	18	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	141015	7	21	2	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	355808	8	1	1	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	355839	8	1	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	144333	9	6	9	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+word_name_map_master_v6.tsv	144410	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+word_name_map_master_v6.tsv	144431	9	6	12	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+word_name_map_master_v6.tsv	144433	9	6	13	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+word_name_map_master_v6.tsv	148191	9	13	18	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Sam 13:18 exclusively under BL214
+word_name_map_master_v6.tsv	148361	9	14	3	אֲחִיָּה	Ahijah	exlbpID	BP163	BP126	exlb3.data bcv(9,14,3) maps Ahijah son of Ahitub to BP126 (Ahiah), not BP163 (Ahitub)
+word_name_map_master_v6.tsv	151012	9	17	12	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	162961	10	5	2	יִשְׂרָאֵל	Israel	exlbpID	BP1324	BP682	2Sam 5:2 Israel mis-tagged with BP1324 (God); should be BP682 (Jacob / Israel)
+word_name_map_master_v6.tsv	173440	10	20	14	אָבֵל	Beth-maacah	exlblID	BL221	BL4	exlb3.data cr(100,20,14) maps Abel to BL4, not BL221 (Beth-Maachah)
+word_name_map_master_v6.tsv	174269	10	21	21	שִׁמְעָה	Shimei	exlbpID	BP2686	BP2700	2Sam 21:21 David's brother Shimeah is BP2700 (Shimma), not BP2686 (Shimei son of Pedaiah)
+word_name_map_master_v6.tsv	187050	11	13	10	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	187057	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	187076	11	13	11	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	192007	11	20	5	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	192108	11	20	9	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	192296	11	20	16	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	192648	11	20	30	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	192733	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	192741	11	20	33	בֶּן הֲדַד	Ben-hadad	exlbpID	BP452,BP453,BP454	BP452	exlb3.data bcv() confirms all 6 1Kgs 20 occurrences belong to BP452 (Ben-hadad I)
+word_name_map_master_v6.tsv	195781	12	2	23	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	210764	12	23	33	נְכֹה	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(12,23,33) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+word_name_map_master_v6.tsv	210854	12	23	35	נְכֹה	Neco	exlbpID	BP2334	BP2337	2Kgs 23:35 Neco is BP2337 (Necho), not BP2334 (Pharaoh)
+word_name_map_master_v6.tsv	392016	13	2	16	צְרוּיָה	Zeruiah	exlbpID	BP50	BP3055	exlb3.data bcv(13,2,16) maps Zeruiah to BP3055, not BP50 (Abishai)
+word_name_map_master_v6.tsv	392364	13	2	42	מֵישָׁע	Mesha	exlbpID		BP2010	exlb3.data bcv(13,2,42) explicitly maps Mesha (son of Caleb) to BP2010
+word_name_map_master_v6.tsv	392473	13	2	51	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	392510	13	2	54	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	392713	13	3	17	אַסִּר	Asir	exlbpID	BP351,BP352		BP351=Korahite (Exod 6:24) & BP352=Abiasaphite (1Chr 6:23); no exlb3.data entry for 1Chr 3:17
+word_name_map_master_v6.tsv	392794	13	3	24	הֹודַוְיָהוּ	Hodawyahu	exlbpID	BP1540,BP1541,BP1542	BP1539	exlb3.data bcv(13,3,24) explicitly maps to BP1539 (Hodaiah)
+word_name_map_master_v6.tsv	392864	13	4	4	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	394540	13	6	59	בֵּית שֶׁמֶשׁ	Beth-shemesh	exlblID	BL234,BL235,BL236,BL557	BL234	exlb3.data Occurences lists 1Sam 6:9,12,13 and 1Chr 6:59 exclusively under BL234
+word_name_map_master_v6.tsv	394724	13	6	68	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL214	exlb3.data Occurences lists 1Chr 6:68 exclusively under BL214
+word_name_map_master_v6.tsv	394736	13	6	69	גַּת רִמֹּון	Gath-rimmon	exlblID	BL444,BL445	BL444	exlb3.data Occurences lists 1Chr 6:69 exclusively under BL444 (Danite city)
+word_name_map_master_v6.tsv	395047	13	7	6	בֶּלַע	Bela	exlbpID	BP463	BP436	exlb3.data bcv(13,7,6) maps Bela to BP436 (Belah), not BP463 (Benjamin)
+word_name_map_master_v6.tsv	410663	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+word_name_map_master_v6.tsv	410668	14	8	5	בֵּית חֹורֹון	Beth-horon	exlblID	BL1188,BL214,BL733,BL734	BL733	exlb3.data Occurences lists 2Chr 8:5 exclusively under BL733
+word_name_map_master_v6.tsv	419156	14	25	11	שֵׂעִיר	Seir	exlblID	BL1215	BL1042	exlb3.data cr(140,25,11) maps Seir to BL1042, not BL1215 (Salt)
+word_name_map_master_v6.tsv	420597	14	28	12	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2017	BP2018	Swapped ID: exlb3.data bcv(14,28,12) father of Berechiah is BP2018 (Meshillemoth)
+word_name_map_master_v6.tsv	378593	15	2	21	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	388812	16	10	19	נֵיבַי	Bezai	exlbpID	BP488,BP489	BP2163	exlb3.data bcv(16,10,19) maps to BP2163 (Nebai); BP488/489 are Bezai from English Neh 10:18
+word_name_map_master_v6.tsv	389381	16	11	8	סַלַּי	Sallai	exlbpID	BP1260	BP2458	exlb3.data bcv(16,11,8) maps Sallai to BP2458, not BP1260 (Gabbai)
+word_name_map_master_v6.tsv	389467	16	11	13	מְשִׁלֵּמֹות	Meshillemoth	exlbpID	BP2018	BP2017	Swapped ID: Neh 11:13 son of Immer is BP2017 (Meshillemith/Meshillemoth)
+word_name_map_master_v6.tsv	389804	16	12	7	סַלַּי	Sallu	exlbpID	BP2460	BP2461	exlb3.data bcv(16,12,7) maps Sallu to BP2461 (not BP2460)
+word_name_map_master_v6.tsv	389889	16	12	14	שְׁבַנְיָה	Shebaniah	exlbpID	BP1713	BP2574	exlb3.data bcv(16,12,14) maps Shebaniah to BP2574 (not BP1713 Joseph)
+word_name_map_master_v6.tsv	389925	16	12	20	סַלַּי	Sallai	exlbpID	BP2458	BP2461	exlb3.data bcv(16,12,20) maps Sallai/Sallu to BP2461 (same priest as Neh 12:7)
+word_name_map_master_v6.tsv	320251	19	60	1	אֲרַם נַהֲרַיִם	Aram-zobah	exlblID	BL85	BL790	Ps 60:1 Aram-naharaim should be BL790 (Mesopotamia); BL85 (Aramzobah) belongs to next phrase
+word_name_map_master_v6.tsv	251474	24	32	1	צִדְקִיָּהוּ	Zedekiah	exlbpID	BP1750	BP3031	Jer 32:1 Zedekiah mis-tagged with BP1750 (Juda) -> BP3031 (Zedekiah)
+word_name_map_master_v6.tsv	259713	24	46	2	נְכֹו	Neco	exlbpID	BP2334	BP2337	exlb3.data bcv(24,46,2) maps Neco to BP2337 (Necho), not BP2334 (Pharaoh)
+word_name_map_master_v6.tsv	293559	28	12	4	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	297406	30	7	13	בֵּית אֵל	Bethel	exlblID	BL202,BL203	BL202	exlb3.data confirms central Palestine Bethel (BL202), not southern Judah town (BL203)
+word_name_map_master_v6.tsv	300601	33	5	2	בֵּית לֶחֶם	Bethlehem	exlblID	BL218,BL219	BL218	exlb3.data confirms Bethlehem of Judah (BL218), not Bethlehem of Zebulun (BL219)
+word_name_map_master_v6.tsv	21581	41	6	3	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+word_name_map_master_v6.tsv	25413	41	10	48	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Mark 10:48 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+word_name_map_master_v6.tsv	29186	41	15	40	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+word_name_map_master_v6.tsv	29306	41	15	47	Ἰωσῆς	Joses	exlbpID		BP1721	exlb3.data bcv() explicitly maps all 3 Mark occurrences (6:3, 15:40, 15:47) to BP1721 (Joses)
+word_name_map_master_v6.tsv	32175	42	3	29	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1709	exlb3.data bcv(42,3,29) maps son of Eliezer to BP1709 (Jose, 1st occ Luke 3:29)
+word_name_map_master_v6.tsv	44285	42	18	39	Δαυείδ, Δαυίδ, Δαβίδ	David	exlbpID	BP7200	BP994	Luke 18:39 'Son of David' bleed: BP7200 (Jesus) -> BP994 (David)
+word_name_map_master_v6.tsv	69228	44	7	45	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	exlb3.data bcv(44,7,45) maps Joshua son of Nun to BP1727 (not BP1729)
+word_name_map_master_v6.tsv	87116	45	9	10	Ῥεβέκκα	Rebekah	exlbpID		BP2401	exlb3.data bcv(45,9,10) explicitly maps Rebekah to BP2401
+word_name_map_master_v6.tsv	116614	58	4	8	Ἰησοῦς	Joshua	exlbpID	BP1729	BP1727	Heb 4:8 refers to Joshua son of Nun (BP1727, not BP1729)
+rebuild_v1/word_name_map.tsv	19895	1	36	22	הֵימָם	Hemam	exlbpID	BP1488,BP1489,BP1490	BP1487	exlb3.data bcv(1,36,22) maps Hemam to BP1487 (matches v2; BP1488-1490 are Heman)
+rebuild_v1/name_master.tsv		OT			הֵימָם	Hemam	exlbpIDs	BP1488;BP1489;BP1490	BP1487	Rebuilt from updated word_name_map.tsv
