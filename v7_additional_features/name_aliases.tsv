@@ -1,0 +1,40 @@
+LexicalEntry	alias_group	note	testament	lexeme	ABT_EN
+E70602	abram-abraham	Gen 17:5 renaming	OT	אַבְרָם	Abram
+E70807	abram-abraham	Gen 17:5 renaming	OT	אַבְרָהָם	Abraham
+E70608	sarai-sarah	Gen 17:15 renaming	OT	שָׂרַי	Sarai
+E70817	sarai-sarah	Gen 17:15 renaming	OT	שָׂרָה	Sarah
+E71102	jacob-israel	Gen 32:28 renaming; both continue in use	OT	יַעֲקֹב	Jacob
+E71341;E78355	jacob-israel	Gen 32:28 renaming; both continue in use	OT	יִשְׂרָאֵל	Israel
+G2384	jacob-israel	Gen 32:28 renaming; both continue in use	NT	Ἰακώβ	Jacob
+G2475	jacob-israel	Gen 32:28 renaming; both continue in use	NT	Ἰσραηλίτης	Israel
+G4613	simon-peter-cephas	Simon Peter; Cephas = Aramaic for Peter	NT	Σίμων	Simon
+G4074	simon-peter-cephas	Simon Peter; Cephas = Aramaic for Peter	NT	Πέτρος	Peter
+G2786	simon-peter-cephas	Simon Peter; Cephas = Aramaic for Peter	NT	Κηφᾶς	Cephas
+G2381	thomas-didymus	Didymus = Greek for Thomas (twin)	NT	Θωμᾶς	Thomas
+G1324	thomas-didymus	Didymus = Greek for Thomas (twin)	NT	Δίδυμος	Didymus
+G4549	saul-paul	Saul of Tarsus, also Paul	NT	Σαούλ	Saul
+G3972	saul-paul	Saul of Tarsus, also Paul	NT	Παῦλος	Paul
+G3156	matthew-levi	Levi the son of Alphaeus = Matthew	NT	Ματθαῖος	Matthew
+G3017	matthew-levi	Levi the son of Alphaeus = Matthew	NT	Λευΐ	Levi
+G5000	tabitha-dorcas	Tabitha (Aramaic) = Dorcas (Greek)	NT	Ταβιθά	Tabitha
+G1393	tabitha-dorcas	Tabitha (Aramaic) = Dorcas (Greek)	NT	Δορκάς	Dorcas
+G4609	silas-silvanus	Silas = Silvanus	NT	Σίλας	Silas
+G4610	silas-silvanus	Silas = Silvanus	NT	Σιλουανός	Silvanus
+G918	bartholomew-nathanael	commonly identified in the Fourth Gospel	NT	Βαρθολομαῖος	Bartholomew
+G3482	bartholomew-nathanael	commonly identified in the Fourth Gospel	NT	Ναθαναήλ	Nathanael
+G2491	john-mark	John Mark	NT	Ἰωάννης	John
+G3138	john-mark	John Mark	NT	Μάρκος	Mark
+E77572	esther-hadassah	Hadassah = Esther’s Hebrew name	OT	אֶסְתֵּר	Esther
+E77571	esther-hadassah	Hadassah = Esther’s Hebrew name	OT	הֲדַסָּה	Hadassah
+E76226;E77693	daniel-belteshazzar	Dan 1:7 court name	OT	דָּנִיֵּאל	Daniel
+E77620;E77747	daniel-belteshazzar	Dan 1:7 court name	OT	בֵּלְטְשַׁאצַּר	Belteshazzar
+E76074	hananiah-shadrach	Dan 1:7 court name	OT	חֲנַנְיָהוּ	Hananiah
+E77621;E77842	hananiah-shadrach	Dan 1:7 court name	OT	שַׁדְרַךְ	Shadrach
+E71906;E77710	mishael-meshach	Dan 1:7 court name	OT	מִישָׁאֵל	Mishael
+E77622;E77843	mishael-meshach	Dan 1:7 court name	OT	מֵישַׁךְ	Meshach
+E74964;E77711	azariah-abednego	Dan 1:7 court name	OT	עֲזַרְיָה	Azariah
+E77623;E77844	azariah-abednego	Dan 1:7 court name	OT	עֲבֵד נְגֹו	Abednego
+E73983	gideon-jerubbaal	Judg 6:32	OT	גִּדְעֹון	Gideon
+E73987	gideon-jerubbaal	Judg 6:32	OT	יְרֻבַּעַל	Jerubbaal
+E74417	solomon-jedidiah	2 Sam 12:24–25	OT	שְׁלֹמֹה	Solomon
+E74478	solomon-jedidiah	2 Sam 12:24–25	OT	יְדִידְיָהּ	Jedidiah

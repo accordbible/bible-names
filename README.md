@@ -87,6 +87,18 @@ Building on v5, [`v6_fixes/`](v6_fixes/) resolves **`56` OT lexemes** (`1,484` c
 
 ---
 
+## 🛠️ v7 fixes — `Didumos` → `Didymus` & `exlbp`/`exlbl` ID disambiguation (2026-12-25)
+
+Building on v6 (and including the `2026-12-22` [`audit_exlbl_entries/`](audit_exlbl_entries/) pass), [`v7_fixes/`](v7_fixes/) corrects the English spelling of `Δίδυμος` (`G1324`, `BP2851`, `多馬`; John 11:16, 20:24, 21:2) from `Didumos` to **`Didymus`** (`3` rows changed vs. `v6`).
+
+- Full summary: [`v7_fixes/README.md`](v7_fixes/README.md)
+- Enrichment tables: [`v7_additional_features/`](v7_additional_features/)
+- Recommended deliverable: **`word_name_map_master_v7.tsv`** (`38,537 × 24`; `word_multi_ids=0`, `word_both=0`).
+
+**Published**: download `word_name_map_master_v7.tsv` from the GitHub release **[v7.0](https://github.com/accordbible/bible-names/releases/tag/v7.0)** (2026-12-25) — same file as here, published so translation pipelines can pin to a release instead of the working tree.
+
+---
+
 ## Issues Report: `translators_notes/names_master.tsv`
 
 > **Status: RESOLVED (2026-12-17).** Every issue catalogued in this section was subsequently fixed by the word-aligned rebuild in [`rebuild_v1_with_v3_fixes_applied/`](rebuild_v1_with_v3_fixes_applied/) / [`rebuild_v2_with_v3_fixes_applied/`](rebuild_v2_with_v3_fixes_applied/) — the audit's own recommendations were executed in full (see "How the issues were fixed" below). The report is retained verbatim as the record of why the rebuild was necessary, not as outstanding work.
